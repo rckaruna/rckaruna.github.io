@@ -79,6 +79,7 @@ website:
 format:
   html:
     theme: theme.scss
+    canonical-url: true
     toc: false
     grid:
       body-width: 980px
