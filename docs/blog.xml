@@ -17,7 +17,125 @@
 <width>144</width>
 </image>
 <generator>quarto-1.8.27</generator>
-<lastBuildDate>Fri, 27 Nov 2026 08:00:00 GMT</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 08:00:00 GMT</lastBuildDate>
+<item>
+  <title>What Ontario’s public data say about credit-granting private schools</title>
+  <dc:creator>Ruwan C. Karunanayaka</dc:creator>
+  <link>https://rckaruna.ca/posts/ontario-private-school-credits/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>On November 28, the Globe and Mail reported that some for-profit private schools in Ontario gave marks in the 90s to students who had failed the same courses days earlier at their regular schools [1]. On November 30 it reported that the Ministry of Education is inspecting hundreds of these schools, and that the sector had been overseen by four full-time and two part-time inspectors [2].</p>
+<p>The Globe’s findings rest on anonymized records it obtained. I wanted to know what the public record states. I downloaded every open file on private schools from the Ontario Data Catalogue and worked through them.</p>
+<p>The answer has two parts. The open files describe the shape of the sector well. They say nothing about marks. Nothing in this post confirms or contradicts the Globe’s findings about grades.</p>
+<section id="the-sector-in-october-2026" class="level2">
+<h2 class="anchored" data-anchor-id="the-sector-in-october-2026">The sector in October 2026</h2>
+<p>The ministry’s private school contact file is dated October 2, 2026 [3]. It lists 1,645 private schools in Ontario. Of these, 672 offer credits toward the Ontario Secondary School Diploma, 48 have applied to offer them, and 925 offer none.</p>
+<p>The file records how each school says it delivers its program. Credit-granting schools differ sharply from the rest.</p>
+<div id="tbl-delivery" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-delivery-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;1: Private schools by delivery mode, October 2, 2026. The 48 applicants are not shown.
+</figcaption>
+<div aria-describedby="tbl-delivery-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th></th>
+<th style="text-align: right;">Offer credits</th>
+<th style="text-align: right;">Offer no credits</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Online only</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">24</td>
+</tr>
+<tr class="even">
+<td>Online and site</td>
+<td style="text-align: right;">295</td>
+<td style="text-align: right;">76</td>
+</tr>
+<tr class="odd">
+<td>Site only</td>
+<td style="text-align: right;">287</td>
+<td style="text-align: right;">825</td>
+</tr>
+<tr class="even">
+<td>All</td>
+<td style="text-align: right;">672</td>
+<td style="text-align: right;">925</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Online delivery is reported by 385 of the 672 credit-granting schools (57.3%), and by 100 of the 925 schools that offer no credits (10.8%).</p>
+<p>The file also carries a code for schools that operate all year. Among credit-granting schools, 307 have it: 71 of the 90 online-only schools, 178 of the 295 online-and-site schools, and 58 of the 287 site-only schools. Among the 925 schools that offer no credits, one has it.</p>
+<p>Schools report these fields themselves. The file is a complete list and not a sample, so these are counts and not estimates.</p>
+</section>
+<section id="which-schools-were-on-the-books-before-2020" class="level2">
+<h2 class="anchored" data-anchor-id="which-schools-were-on-the-books-before-2020">Which schools were on the books before 2020</h2>
+<p>The ministry also published enrolment for each private school, by year, from 2014-15 to 2019-20 [4]. A school appears in a year’s file if it reported students enrolled with it as their main school on October 31.</p>
+<p>Of the 672 credit-granting schools in the 2026 list, 237 appear in none of the six files.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://rckaruna.ca/posts/ontario-private-school-credits/credit-schools-by-delivery.png" class="img-fluid figure-img" alt="Stacked horizontal bar chart. Online only: 19 schools in the earlier files and 71 not, for 90. Online and site: 169 and 126, for 295. Site only: 247 and 40, for 287."></p>
+<figcaption>Credit-granting private schools in October 2026, by delivery mode. Blue is the number that appear in at least one enrolment file from 2014-15 to 2019-20. Orange is the number that appear in none.</figcaption>
+</figure>
+</div>
+<p>For online-only schools the figure is 71 of 90. For site-only schools it is 40 of 287.</p>
+<p>This needs care. A school that is missing from all six files either began after 2019-20, or existed and reported no main-school students in those years. The files cannot separate the two. A school that only sells single courses to students registered elsewhere could fall in the second group.</p>
+</section>
+<section id="what-the-public-record-leaves-out" class="level2">
+<h2 class="anchored" data-anchor-id="what-the-public-record-leaves-out">What the public record leaves out</h2>
+<p>Four gaps matter for the question the Globe raised.</p>
+<ol type="1">
+<li><strong>No marks.</strong> No open file reports a mark for any school, public or private. The catalogue lists the student achievement dataset as restricted for privacy, and notes that aggregate data may be available [5].</li>
+<li><strong>No count of the credits in question.</strong> When a student registered in a public school earns a credit at a private school, the public school records it on the transcript with a “P” [6]. No open file counts these credits.</li>
+<li><strong>Private enrolment stops at 2019-20.</strong> In that year, private schools with a secondary level had between 57,927 and 65,625 secondary students. The range is wide because counts under 10 are suppressed. The figure counts only students whose main school was the private school. A student buying one course is not in it. Nothing has been published for the years since.</li>
+<li><strong>No inspection records.</strong> The catalogue lists the private school inspection and revocation datasets as under review, with no files.</li>
+</ol>
+<p>One number I could not reconcile. The Globe reports about 779 private schools authorized to grant the diploma [2]. The October 2 contact file has 672 in Ontario and 19 overseas, which is 691, or 739 with the 48 applicants. The difference may come from the date of the count or from how schools with several locations are counted. I do not know which.</p>
+</section>
+<section id="what-would-settle-it" class="level2">
+<h2 class="anchored" data-anchor-id="what-would-settle-it">What would settle it</h2>
+<p>The ministry told the Globe it is now seeking to conduct “analysis to look at average marks specifically for Private Online schools” [2]. An average would not be enough. Four tables would be, and none needs a student’s record to leave the ministry.</p>
+<ol type="1">
+<li>The number of “P” credits by course and year, beside the number of credits earned in public day school, summer school, night school, and online learning.</li>
+<li>The distribution of final marks for each of those sources, in ten-point bands.</li>
+<li>For students who repeated a course, the first mark against the second, by where the second attempt was taken, with the number of days between the two. Students who repeat a course in public summer school are the comparison group. Some gain on a second attempt is expected anywhere.</li>
+<li>For each private school, the number of these credits and the mean and spread of the marks.</li>
+</ol>
+<p>The first three tables show whether the pattern the Globe found is common or rare. The fourth shows how much of the variation in marks belongs to the school that issued the credit.</p>
+<p>I have prepared a request to the ministry for these tables and will write again if they are released. The R scripts and source files behind every number in this post are available on request. If you find an error, please <a href="mailto:consulting@rckaruna.ca">tell me</a>.</p>
+</section>
+<section id="references" class="level2">
+<h2 class="anchored" data-anchor-id="references">References</h2>
+<ol type="1">
+<li>Robertson G. <a href="https://www.theglobeandmail.com/canada/article-ontario-for-profit-school-system-online-courses-teachers-education/">“The marks don’t make sense”: Teachers say Ontario’s for-profit school problem has gotten out of control</a>. The Globe and Mail, November 28, 2026.</li>
+<li>Robertson G. <a href="https://www.theglobeandmail.com/canada/article-ontario-ministry-of-education-investigate-for-profit-schools-oversight/">Ontario Education Ministry races to investigate problems with for-profit schools amid oversight gaps</a>. The Globe and Mail, November 30, 2026.</li>
+<li>Ontario Ministry of Education. <a href="https://data.ontario.ca/dataset/private-school-contact-information">Private school contact information</a>. Ontario Data Catalogue, file dated October 2, 2026, retrieved November 28, 2026.</li>
+<li>Ontario Ministry of Education. <a href="https://data.ontario.ca/dataset/private-school-enrolment-by-gender">Private school enrolment by gender</a>, 2014-15 to 2019-20. Ontario Data Catalogue.</li>
+<li>Ontario Ministry of Education. <a href="https://data.ontario.ca/en/dataset/student-enrolment-and-achievement-in-secondary-school">Student enrolment and achievement in secondary school</a>. Ontario Data Catalogue, listed as restricted.</li>
+<li>Ontario Ministry of Education. <a href="https://www.ontario.ca/document/ontario-schools-kindergarten-grade-12-policy-and-program-requirements/additional-course-and-program-delivery-options"><em>Ontario Schools, Kindergarten to Grade 12: Policy and Program Requirements</em>, section 10</a>.</li>
+</ol>
+
+
+</section>
+
+ ]]></description>
+  <category>education</category>
+  <category>measurement</category>
+  <category>open data</category>
+  <guid>https://rckaruna.ca/posts/ontario-private-school-credits/</guid>
+  <pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate>
+  <media:content url="https://rckaruna.ca/posts/ontario-private-school-credits/credit-schools-by-delivery.png" medium="image" type="image/png" height="68" width="144"/>
+</item>
 <item>
   <title>Will we be able to tell what ending safe supply did?</title>
   <dc:creator>Ruwan C. Karunanayaka</dc:creator>
@@ -1562,35 +1680,6 @@ font-style: inherit;">VarCorr</span>(fit)</span></code></pre></div></div>
   <category>measurement</category>
   <guid>https://rckaruna.ca/posts/leaderboard-noise/</guid>
   <pubDate>Wed, 22 Jul 2026 07:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Building this site: Quarto, GitHub Pages, and a win-probability worm</title>
-  <dc:creator>Ruwan C. Karunanayaka</dc:creator>
-  <link>https://rckaruna.ca/posts/welcome/</link>
-  <description><![CDATA[ 
-
-
-
-
-<p>I wanted a single place to publish my work: my consulting practice, the interactive tools I build, and writeups of the research behind them. A few constraints made the choice easy.</p>
-<p>Everything I do already lives in R and LaTeX. I’m deepening Git this sabbatical, so a plain-text site under version control is a feature, not a chore. And I didn’t want a monthly bill for a CMS I’d have to wrestle. <strong>Quarto on GitHub Pages</strong> ticks all three: posts are <code>.qmd</code> files, the whole site is a git repository I own, and hosting is free.</p>
-<section id="the-worm" class="level2">
-<h2 class="anchored" data-anchor-id="the-worm">The worm</h2>
-<p>The graphic on the projects page is a <em>win-probability worm</em> — the line that swings across the 50% mark as a chase unfolds. On the site it’s a lightweight SVG widget: between matches it replays recent internationals from precomputed model output, and during a live game it updates as the match unfolds.</p>
-</section>
-<section id="whats-next" class="level2">
-<h2 class="anchored" data-anchor-id="whats-next">What’s next</h2>
-<p>More tools are on the way — tennis and soccer forecasters are in final development — along with methodology posts on how to design studies and trust measurements.</p>
-<p>More soon.</p>
-
-
-</section>
-
- ]]></description>
-  <category>sports</category>
-  <category>cricket</category>
-  <guid>https://rckaruna.ca/posts/welcome/</guid>
-  <pubDate>Sat, 13 Jun 2026 07:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>
