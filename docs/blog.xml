@@ -17,7 +17,269 @@
 <width>144</width>
 </image>
 <generator>quarto-1.8.27</generator>
-<lastBuildDate>Mon, 30 Nov 2026 08:00:00 GMT</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 08:00:00 GMT</lastBuildDate>
+<item>
+  <title>A record wait, or sampling noise? What 909 survey responses can support</title>
+  <dc:creator>Ruwan C. Karunanayaka</dc:creator>
+  <link>https://rckaruna.ca/posts/record-wait-or-noise/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>On November 17, the Fraser Institute reported that Canadians waited a median of 30.7 weeks from GP referral to treatment in 2026, up from 28.6 weeks in 2025. It called this the longest wait ever recorded. The figure comes from a mail survey that 909 specialists answered this year, a 7.4% response rate.</p>
+<p>I took the tables published in the <a href="https://www.fraserinstitute.org/studies/waiting-your-turn-wait-times-for-health-care-in-canada-2026">2022 to 2026 editions of <em>Waiting Your Turn</em></a> and asked one question: how far do these numbers move from sampling alone? At the national level the answer is between one and a half and two weeks from one year to the next. For provinces and specialties it is much more.</p>
+<p>The 2.1-week rise from 2025 and the 0.7-week margin over the previous high (30.0 weeks in 2024) both sit inside that range. The survey cannot tell us whether waits in 2026 were longer than in 2024 or 2025.</p>
+<p>This is not an argument that waits are short. British Columbia’s own records show one scheduled surgery in ten taking 30 weeks or more after booking. The argument is narrower: a number reported to one decimal place, with no margin of error, is being asked to carry more than it can.</p>
+<section id="the-claim-and-the-survey-behind-it" class="level2">
+<h2 class="anchored" data-anchor-id="the-claim-and-the-survey-behind-it">The claim, and the survey behind it</h2>
+<p>The Fraser Institute’s annual <em>Waiting Your Turn</em> report estimates the median wait from GP referral to treatment across 12 specialties and 10 provinces [1]. The 2026 edition puts the national figure at 30.7 weeks: 17.0 weeks from referral to the specialist, and 13.7 weeks from the specialist to treatment.</p>
+<p>The news release calls this “the longest ever recorded”, ahead of 30.0 weeks in 2024 [2]. In a Toronto Sun column, the authors put the margin over that earlier high at five days [3]. The report ranks the provinces from Ontario (22.1 weeks) to New Brunswick (64.4 weeks), and the record was reported as such in the trade press [4].</p>
+<p>The figures come from a questionnaire mailed to specialists in the first half of each year.</p>
+<p><em>Questionnaires mailed and responses received, selected editions. Source: Table 1 of each report [1, 5].</em></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Edition</th>
+<th>Mailed</th>
+<th>Responses</th>
+<th>Response rate</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2016</td>
+<td>11,387</td>
+<td>2,357</td>
+<td>21%</td>
+</tr>
+<tr class="even">
+<td>2019</td>
+<td>10,845</td>
+<td>1,844</td>
+<td>17%</td>
+</tr>
+<tr class="odd">
+<td>2022</td>
+<td>11,971</td>
+<td>855</td>
+<td>7.1%</td>
+</tr>
+<tr class="even">
+<td>2023</td>
+<td>12,364</td>
+<td>1,269</td>
+<td>10.3%</td>
+</tr>
+<tr class="odd">
+<td>2024</td>
+<td>11,580</td>
+<td>1,973</td>
+<td>17.0%</td>
+</tr>
+<tr class="even">
+<td>2025</td>
+<td>12,037</td>
+<td>1,577</td>
+<td>13.1%</td>
+</tr>
+<tr class="odd">
+<td>2026</td>
+<td>12,301</td>
+<td>909</td>
+<td>7.4%</td>
+</tr>
+</tbody>
+</table>
+<p>The 2026 edition rests on fewer than half the responses of the 2016 edition. The report advises caution for the Atlantic provinces, Quebec, and Prince Edward Island because of low response counts, and it points readers to its table of responses. It gives no margin of error for any figure, and it sets no minimum number of responses for publishing a median.</p>
+</section>
+<section id="how-one-national-number-is-built-from-about-a-hundred-small-ones" class="level2">
+<h2 class="anchored" data-anchor-id="how-one-national-number-is-built-from-about-a-hundred-small-ones">How one national number is built from about a hundred small ones</h2>
+<p>Each physician reports the waits patients can currently expect: the wait for a first consultation, and the wait for each procedure in the specialty. For each specialty in each province, the report takes the median of those answers. That gives up to 120 specialty-by-province cells [1].</p>
+<p>The cell medians are then weighted by procedure volumes into ten provincial figures and one national figure.</p>
+<p>Two things follow from this design. A cell median is only as steady as the number of physicians behind it. A cell with a large weight, such as a high-volume specialty in a large province, can move a provincial or national figure by itself.</p>
+<p>The report publishes the number of respondents in every cell. That makes it possible to study the sampling noise in the published figures without access to the individual responses, which is what I do here.</p>
+</section>
+<section id="most-published-medians-rest-on-a-handful-of-physicians" class="level2">
+<h2 class="anchored" data-anchor-id="most-published-medians-rest-on-a-handful-of-physicians">Most published medians rest on a handful of physicians</h2>
+<p>The 2026 report publishes a total wait for 98 specialty-by-province cells. The median cell has six respondents. Sixteen cells rest on one physician, 40 on fewer than five, and 65 on fewer than ten.</p>
+<p>The longest wait in the report, 315.2 weeks for plastic surgery in Saskatchewan, is one physician’s answer. So are the 112.3 weeks for neurosurgery in New Brunswick and the 100.3 weeks for otolaryngology in Prince Edward Island.</p>
+<p>A cell’s weight in a provincial figure depends on procedure volume, not on how many physicians answered. New Brunswick’s 64.4 weeks, the longest in the country, comes from 40 physicians spread over nine specialties. Prince Edward Island’s figure comes from four physicians.</p>
+</section>
+<section id="the-fewer-the-respondents-the-bigger-the-swing" class="level2">
+<h2 class="anchored" data-anchor-id="the-fewer-the-respondents-the-bigger-the-swing">The fewer the respondents, the bigger the swing</h2>
+<p>If the published medians were steady measurements, a cell’s change from one year to the next would not depend on how many physicians answered. It does.</p>
+<p>I took every cell with a published total wait in two consecutive years, 394 pairs from 2022 to 2026, and measured each change relative to the typical change that year.</p>
+<p><em>One-year change in a cell’s median total wait, by number of respondents. 394 cell-pairs, 2022 to 2026.</em></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Respondents in the cell (harmonic mean of the two years)</th>
+<th>Cell-pairs</th>
+<th>Typical one-year change</th>
+<th>Doubled or halved, or more</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>up to 2</td>
+<td>75</td>
+<td>45%</td>
+<td>25%</td>
+</tr>
+<tr class="even">
+<td>2 to 5</td>
+<td>74</td>
+<td>57%</td>
+<td>31%</td>
+</tr>
+<tr class="odd">
+<td>5 to 10</td>
+<td>90</td>
+<td>31%</td>
+<td>19%</td>
+</tr>
+<tr class="even">
+<td>10 to 20</td>
+<td>75</td>
+<td>21%</td>
+<td>12%</td>
+</tr>
+<tr class="odd">
+<td>over 20</td>
+<td>80</td>
+<td>15%</td>
+<td>2%</td>
+</tr>
+</tbody>
+</table>
+<p>More than one cell in four with five or fewer respondents doubled or halved in a single year. Among the 80 cells with more than twenty respondents, two did.</p>
+<p><img src="https://rckaruna.ca/posts/record-wait-or-noise/fig-swings-by-respondents.png" class="img-fluid" alt="Scatter plot: the one-year change in each cell median narrows as the number of responding physicians grows."></p>
+<p><em>One-year change in each specialty-by-province median total wait, against the number of physicians responding. Each point is one cell and one pair of years, 2022 to 2026. The shaded band is the range a sampling-noise model expects for 95% of cells. Source: Waiting Your Turn, 2022 to 2026, Tables 1 to 4; author’s calculations.</em></p>
+<p>The pattern is not a small-province effect. It survives when cells are compared only within the same province, the same specialty, or the same year (permutation p below 0.0001 in each case). The correlation has the same sign inside each of BC, Alberta, Ontario, and Quebec taken alone.</p>
+<p>Sampling theory makes a sharper prediction than “fewer respondents, more noise”. The spread of a sample median should grow with the square root of its sampling factor, which is a slope of 0.5 on the log scale. The estimated slope is 0.47 (95% CI 0.36 to 0.58). With province, specialty, and year held fixed it is 0.55 (0.32 to 0.78).</p>
+<p>A variance model that separates sampling noise from everything else assigns almost all of the cell-level movement to sampling. It implies that one physician’s reported wait typically differs from the median of the cell by a factor of about 2.3. The report’s own table of individual responses (Table 7) shows a spread of the same order.</p>
+</section>
+<section id="the-national-rise-is-the-size-that-sampling-produces" class="level2">
+<h2 class="anchored" data-anchor-id="the-national-rise-is-the-size-that-sampling-produces">The national rise is the size that sampling produces</h2>
+<p>Carrying the cell-level noise through the report’s weighting gives the 2026 national figure a sampling standard deviation of about 1.5 weeks. Sampling alone puts the 30.7 weeks anywhere from 27.9 to 33.9 (95% range).</p>
+<p><img src="https://rckaruna.ca/posts/record-wait-or-noise/fig-canada-noise.png" class="img-fluid" alt="The national median wait for 2024, 2025, and 2026, with overlapping sampling ranges."></p>
+<p><em>The published national median wait for 2024, 2025, and 2026, with the 95% range that sampling noise alone can produce. Non-response bias is not included. Source: Waiting Your Turn, 2024 to 2026; author’s calculations.</em></p>
+<p><strong>The rise from 2025.</strong> The published rise is 2.1 weeks. The sampling standard deviation of a one-year change is about 2.0 weeks. Sampling alone produces a change at least that large about 27% of the time.</p>
+<p>Two checks that do not use the variance model point the same way.</p>
+<ul>
+<li><em>Placebo years.</em> I let each cell move the way cells of its size actually moved in 2022 to 2025, with no common shift. The national figure then changes by 2.0 weeks (standard deviation), and 28% of placebo years show a change at least as large as the one published.</li>
+<li><em>The published series itself.</em> The year-to-year roughness of the national figure since 2019 implies a noise standard deviation of about 1.4 weeks for a one-year change. On that lower figure, the 2.1-week rise is 1.5 standard deviations, which sampling produces about 13% of the time. The series was smoother in the 2010s (about 1.0 week), when the survey drew roughly twice as many responses as in 2026.</li>
+</ul>
+<p>A rise of this size is also ordinary in the series. Four of the 23 one-year changes since 2003 were 2.1 weeks or more in size.</p>
+<p><strong>The record.</strong> The margin over 2024 is 0.7 weeks. That is 0.4 to 0.5 standard deviations on any of these estimates. Sampling alone produces a gap that large roughly 60% to 70% of the time.</p>
+<p><strong>How wrong would the noise estimate have to be?</strong> For the 2.1-week rise to stand out at the usual 95% level, physicians within a cell would have to agree with each other to within a factor of about 1.6. The data put that factor at 2.3 (95% CI 2.1 to 2.5).</p>
+<p>On this evidence, the survey does not distinguish 2026 from 2024, and it does not clearly distinguish 2026 from 2025. Waits may have risen. The survey as published cannot tell.</p>
+</section>
+<section id="most-provincial-changes-and-ranks-are-not-resolved" class="level2">
+<h2 class="anchored" data-anchor-id="most-provincial-changes-and-ranks-are-not-resolved">Most provincial changes and ranks are not resolved</h2>
+<p>Provincial figures rest on far fewer responses than the national one, and their sampling ranges are wide. New Brunswick’s 64.4 weeks carries a 95% range of 45.9 to 93.5 weeks. Nova Scotia’s 51.8 weeks runs from 35.1 to 83.4. Prince Edward Island’s 46.2 weeks runs from 22.2 to 109.6.</p>
+<p><img src="https://rckaruna.ca/posts/record-wait-or-noise/fig-provinces-noise.png" class="img-fluid" alt="Provincial median waits for 2026 with wide sampling ranges, and the 2025 values for comparison."></p>
+<p><em>Provincial and national median waits for 2026 (filled) and 2025 (open), with the 95% sampling range for 2026. The number of physicians responding in 2026 is in parentheses. Source: Waiting Your Turn, 2025 and 2026; author’s calculations.</em></p>
+<p><strong>Changes from 2025.</strong> Of the ten provincial changes, only Alberta’s (36.0 to 50.0 weeks) stands apart from the noise, at 2.0 standard deviations. With ten provinces examined, one change of that size is not far from what chance delivers. British Columbia’s rise from 32.2 to 35.0 weeks is 0.6 standard deviations.</p>
+<p><strong>Ranks.</strong> Ontario has the shortest wait with about 84% probability. Quebec ranks between seventh and tenth longest, and BC between fifth and ninth. The order of the other seven provinces is open: New Brunswick, ranked longest, holds that rank with about 55% probability, and Nova Scotia’s rank could be anywhere from first to seventh.</p>
+</section>
+<section id="one-specialty-carries-the-2026-increase" class="level2">
+<h2 class="anchored" data-anchor-id="one-specialty-carries-the-2026-increase">One specialty carries the 2026 increase</h2>
+<p>The report notes that urology had the largest increase of any specialty, 14.1 weeks nationally [1]. It does not say, as far as I can find, how much of the national rise that one specialty accounts for. With the report’s weights rebuilt from its own tables, the answer is nearly all of it.</p>
+<p>The rebuilt national figure rises by 1.9 weeks (published: 2.1). Urology contributes 1.8 weeks. The other specialties offset one another: general surgery adds 1.1 weeks and orthopaedics 0.8, while ophthalmology subtracts 0.8 and neurosurgery 0.4. With urology held at its 2025 values, the rebuilt national figure for 2026 is 29.0 weeks instead of 31.0.</p>
+<p>Two cells do most of the work.</p>
+<ul>
+<li><strong>Ontario urology.</strong> The total wait went from 14.6 to 28.8 weeks, on 27 respondents in 2025 and 21 in 2026.</li>
+<li><strong>BC urology.</strong> The total wait went from 37.5 to 94.4 weeks, as respondents fell from 21 to 9. The reported wait to see a urologist rose from 31 to 84 weeks.</li>
+</ul>
+<p>The BC urology cell alone adds about five weeks to the provincial figure. Without it, BC’s rebuilt figure would have fallen from 32.8 to 30.1 weeks. With it, the figure rises to 35.7.</p>
+<p>There are two readings. Each of these two changes is about 2.3 sampling standard deviations, and among roughly 95 cells two or three changes of that size are expected by chance. A real lengthening of urology referral waits is also possible. The survey cannot separate the two readings. Ontario measures the wait from referral to a first specialist appointment administratively [6], so the Ontario half of the question can be checked.</p>
+</section>
+<section id="against-bcs-own-records-the-survey-orders-procedures-well-but-its-changes-do-not-follow" class="level2">
+<h2 class="anchored" data-anchor-id="against-bcs-own-records-the-survey-orders-procedures-well-but-its-changes-do-not-follow">Against BC’s own records, the survey orders procedures well, but its changes do not follow</h2>
+<p>British Columbia publishes the median and 90th percentile wait for scheduled surgery, by procedure and fiscal year [7]. I matched 30 procedures in the survey’s BC tables to BC’s procedure groups (23 are close matches, seven approximate) for 2022 to 2026.</p>
+<p><strong>Ordering.</strong> The two sources agree on which procedures have long waits. The rank correlation across procedures is between 0.75 and 0.91 in each of the five years. The survey carries real information.</p>
+<p><strong>Level.</strong> The survey’s median is about twice the administrative median (1.6 to 2.2 times, by year). This gap is not evidence against the survey. BC starts its clock when the health authority receives the booking form, the survey starts at the specialist appointment, and the survey asks for the wait a patient seen now can expect. The report argues that booking-based clocks understate waits [1].</p>
+<p><img src="https://rckaruna.ca/posts/record-wait-or-noise/fig-bc-levels.png" class="img-fluid" alt="BC procedures: survey median wait against administrative median wait, 2026."></p>
+<p><em>British Columbia, 2026: the survey’s median wait by procedure against the administrative median for cases completed in 2025/26. The solid line marks equal values, and the dashed line marks a survey value twice the administrative one. Sources: Waiting Your Turn 2026, Tables 5A to 5L; BC Surgical Wait Times.</em></p>
+<p><strong>Change.</strong> Here the two sources part. Over 119 procedure-pairs, the typical one-year change is 25% in the survey and 9% in the administrative data. Half of the survey’s procedure medians move by more than 25% in a year, against 16% of the administrative medians. The correlation between the two sets of changes is 0.13 (p = 0.15). By pair of years it ranges from -0.09 to 0.62. If the survey is allowed to lead the administrative record by a year, the correlation is -0.07.</p>
+<p><img src="https://rckaruna.ca/posts/record-wait-or-noise/fig-bc-changes.png" class="img-fluid" alt="BC procedures: one-year changes in the survey against one-year changes in the administrative record."></p>
+<p><em>British Columbia: one-year change in the survey’s procedure medians against the change in the administrative medians, 2022 to 2026. Each point is one procedure and one pair of years. Sources: Waiting Your Turn, 2022 to 2026; BC Surgical Wait Times, 2021/22 to 2025/26.</em></p>
+<p>Province-wide, BC’s administrative median for scheduled surgery was 6.6, 6.4, 6.3, and 6.0 weeks in the four fiscal years to 2025/26. The survey’s BC figure for the same segment was 13.7, 14.4, 12.4, and 13.7 weeks over the matching survey years.</p>
+<p>The survey tells us which procedures have long waits. Its year-to-year movements at this level behave like noise.</p>
+</section>
+<section id="what-this-does-not-show" class="level2">
+<h2 class="anchored" data-anchor-id="what-this-does-not-show">What this does not show</h2>
+<p><strong>It does not show that waits are short.</strong> BC’s own records put one completed surgery in ten at about 30 weeks or more after booking, with close to 98,000 cases waiting at the end of 2025/26. Nothing here disputes that Canadians wait a long time for care.</p>
+<p><strong>It does not show that waits did not rise in 2026.</strong> They may have. The claim here is that this survey, as published, cannot establish it.</p>
+<p><strong>It concerns sampling noise only.</strong> A 7.4% response rate also leaves room for non-response bias, in either direction. Nothing in the published tables measures that, and nothing here does.</p>
+<p><strong>It is not a case against the survey.</strong> Few provinces publish an administrative measure of the wait from GP referral to the specialist, and the survey covers it. That is a reason to report it with its uncertainty, not a reason to discard it.</p>
+<p><strong>The noise estimate has limits of its own.</strong> The respondent counts in the report are upper bounds, because not every physician answers every item, so the true noise is at least as large as estimated on that account. The model treats cells as independent. The weights are rebuilt from the report’s tables and reproduce the published national figure to within half a week. The check against the national series suggests the model may overstate national noise by up to a third. None of these changes the reading of the record claim.</p>
+<p>I take no position here on how health care should be organized or funded.</p>
+</section>
+<section id="what-would-settle-it" class="level2">
+<h2 class="anchored" data-anchor-id="what-would-settle-it">What would settle it</h2>
+<p>The authors hold the individual responses, so each of these is within their reach.</p>
+<ol type="1">
+<li><strong>Publish a margin of error with every figure.</strong> A bootstrap over the responding physicians gives one directly, for each cell, each province, and the national figure.</li>
+<li><strong>Report the year-over-year change with its interval.</strong> A record is a claim about a difference. It should be made when the interval for that difference excludes zero.</li>
+<li><strong>Set a minimum cell size, or pool years for small cells.</strong> A median of one answer is that physician’s answer. Pooling two or three years would steady the small cells at little cost.</li>
+<li><strong>Publish respondent counts per question,</strong> or release the anonymized responses. Either would let others replace the model used here with exact standard errors.</li>
+</ol>
+<p>Two checks are open to anyone. Ontario’s administrative data on the wait from referral to a first specialist appointment can test the urology jump there [6]. The Canadian Institute for Health Information’s series for priority procedures offers a national administrative comparison [8], and I have not yet lined it up against the survey.</p>
+<p>If you find an error in this analysis, please <a href="mailto:consulting@rckaruna.ca">tell me</a>.</p>
+</section>
+<section id="how-i-checked-this" class="level2">
+<h2 class="anchored" data-anchor-id="how-i-checked-this">How I checked this</h2>
+<p><strong>Data.</strong> I transcribed Table 1 (questionnaires mailed and responses) and Tables 2 to 4 (median waits by specialty and province) from the 2022 to 2026 editions, Table 12 (procedures waiting) from the 2024 to 2026 editions, and the BC column of Tables 5A to 5L.</p>
+<p>The transcription passed five checks.</p>
+<ul>
+<li>Every row and column total in Table 1 matches the printed total.</li>
+<li>The total wait equals the sum of its two segments in all 523 provincial cells.</li>
+<li>No cell with zero respondents carries a published wait.</li>
+<li>A second, independent read of the BC procedure values agreed in 131 of 131 cases.</li>
+<li>The six national changes by specialty that the report states in its text match the transcribed tables to the decimal.</li>
+</ul>
+<p><strong>Measure.</strong> For each cell and pair of years, the change is the log ratio of the two medians, less the median change across cells that year.</p>
+<p><strong>Model.</strong> The variance of a cell’s change is modelled as</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Coperatorname%7BVar%7D(%5CDelta)%20=%20a%20+%20%5Csigma%5E2%20%5Cleft%5B%20c(n_t)%20+%20c(n_%7Bt-1%7D)%20%5Cright%5D%0A"></p>
+<p>where <img src="https://latex.codecogs.com/png.latex?n"> is the number of respondents and <img src="https://latex.codecogs.com/png.latex?c(n)"> is the variance of the median of <img src="https://latex.codecogs.com/png.latex?n"> independent standard normal values. A single-respondent cell is given the factor for two respondents, because such cells swing less than pure sampling predicts. For the total wait, the estimate of <img src="https://latex.codecogs.com/png.latex?%5Csigma%5E2"> is 0.70 (95% CI 0.58 to 0.85). Across six variants, including a fit on the four largest provinces alone, it stays between 0.63 and 0.78.</p>
+<p><strong>Headline noise.</strong> I rebuilt the report’s weights by dividing Table 12 by Table 4. They reproduce the published national figure to within 0.5 weeks. Cell noise was simulated 20,000 times and carried through the weights. An analytic calculation, and an independent re-implementation in Python, gave the same answer: 2.0 weeks for the 2025-to-2026 change.</p>
+<p><strong>Break-even.</strong> The 2.1-week rise reaches 1.96 sampling standard deviations only if <img src="https://latex.codecogs.com/png.latex?%5Csigma%5E2"> is 0.22 or less. The lowest 95% bound across all variants is 0.51.</p>
+<p><strong>BC comparison.</strong> Survey year Y is paired with fiscal year (Y-1)/Y, which ends during the survey’s collection window. The mapping of procedures is mine, and the approximate matches are marked in the data.</p>
+<p>The R scripts, the transcribed tables, and the output tables are available on request.</p>
+</section>
+<section id="references" class="level2">
+<h2 class="anchored" data-anchor-id="references">References</h2>
+<ol type="1">
+<li>Moir, M., and Esmail, N. <a href="https://www.fraserinstitute.org/studies/waiting-your-turn-wait-times-for-health-care-in-canada-2026"><em>Waiting Your Turn: Wait Times for Health Care in Canada, 2026 Report</em></a>. Fraser Institute, November 17, 2026.</li>
+<li>Fraser Institute. <a href="https://www.fraserinstitute.org/sites/default/files/2026-11/waiting-your-turn-2026-newsrelease.pdf">“Canada’s median health-care wait time hits 30.7 weeks—longest ever recorded”</a>. News release, November 17, 2026.</li>
+<li>Moir, M., and Esmail, N. <a href="https://www.fraserinstitute.org/commentary/wait-times-get-longer-despite-massive-health-care-bill">“Wait times get longer despite massive health-care bill”</a>. Toronto Sun, reprinted by the Fraser Institute, December 2, 2026.</li>
+<li>HRD Canada. <a href="https://www.hcamag.com/ca/specialization/benefits/record-307-week-health-care-waits-leave-employers-carrying-cost-report/597882">“Record 30.7-week health-care waits leave employers carrying cost: report”</a>. November 2026.</li>
+<li>Earlier editions of <em>Waiting Your Turn</em>, Fraser Institute: <a href="https://www.fraserinstitute.org/sites/default/files/2025-12/waiting-your-turn-2025-17913.pdf">2025</a> (Moir and Esmail), <a href="https://www.fraserinstitute.org/sites/default/files/2024-12/waiting-your-turn-2024.pdf">2024</a> (Moir and Barua), <a href="https://www.fraserinstitute.org/sites/default/files/waiting-your-turn-2023.pdf">2023</a> (Moir and Barua, with Wannamaker), <a href="https://www.fraserinstitute.org/sites/default/files/waiting-your-turn-2022.pdf">2022</a> (Moir and Barua), <a href="https://www.fraserinstitute.org/studies/waiting-your-turn-wait-times-for-health-care-in-canada-2019">2019</a> (Barua and Moir), and <a href="https://www.cp24.com/polopoly_fs/1.3173475!/httpFile/file.pdf">2016</a> (Barua and Ren; copy hosted by CP24).</li>
+<li>Government of Ontario. <a href="https://www.ontario.ca/page/wait-times-see-specialist-and-surgery">“Wait times to see a specialist and for surgery”</a>.</li>
+<li>BC Ministry of Health. <a href="https://catalogue.data.gov.bc.ca/dataset/bc-surgical-wait-times"><em>BC Surgical Wait Times</em></a>, annual file, 2009/10 to 2025/26. BC Data Catalogue, Open Government Licence - British Columbia. Definitions: <a href="https://swt.hlth.gov.bc.ca/faces/WaitTimeDefinitions.xhtml">swt.hlth.gov.bc.ca</a>.</li>
+<li>Canadian Institute for Health Information. <a href="https://www.cihi.ca/en/wait-times-in-canada-2026"><em>Wait times in Canada, 2026</em></a>. June 25, 2026.</li>
+</ol>
+
+
+</section>
+
+ ]]></description>
+  <category>public data</category>
+  <category>health</category>
+  <category>measurement</category>
+  <category>methodology</category>
+  <guid>https://rckaruna.ca/posts/record-wait-or-noise/</guid>
+  <pubDate>Sun, 06 Dec 2026 08:00:00 GMT</pubDate>
+</item>
 <item>
   <title>What Ontario’s public data say about credit-granting private schools</title>
   <dc:creator>Ruwan C. Karunanayaka</dc:creator>
@@ -1651,43 +1913,6 @@ font-style: inherit;">VarCorr</span>(fit)</span></code></pre></div></div>
   <category>design of experiments</category>
   <guid>https://rckaruna.ca/posts/sample-size/</guid>
   <pubDate>Wed, 19 Aug 2026 07:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Your leaderboard gap is probably noise</title>
-  <dc:creator>Ruwan C. Karunanayaka</dc:creator>
-  <link>https://rckaruna.ca/posts/leaderboard-noise/</link>
-  <description><![CDATA[ 
-
-
-
-
-<p>Somewhere right now, a team is choosing which AI model to build on because it sits one place higher on a leaderboard. The gap might be two points of win rate, or a handful of Elo. Here’s the uncomfortable question a statistician has to ask: is that gap a fact about the models, or a fact about the sample?</p>
-<section id="a-two-minute-calculation" class="level2">
-<h2 class="anchored" data-anchor-id="a-two-minute-calculation">A two-minute calculation</h2>
-<p>Suppose model A beats model B in 62% of head-to-head comparisons, and model B wins 60% of its own matchups, each measured over 500 votes. Two points apart — feels decisive on a ranking table.</p>
-<p>The standard error of a proportion around 0.6 on 500 votes is <img src="https://latex.codecogs.com/png.latex?%5Csqrt%7B0.6%20%5Ctimes%200.4%20/%20500%7D%20%5Capprox%200.022"> — about 2.2 percentage points <em>per model</em>. The uncertainty on the <em>difference</em> between them is larger still, roughly <img src="https://latex.codecogs.com/png.latex?%5Csqrt%7B2%7D%20%5Ctimes%202.2%20%5Capprox%203.1"> points. A 2-point observed gap against ~3 points of noise, before any multiple-comparison correction, isn’t evidence of a real difference. It’s a tie wearing a trophy.</p>
-<p>This isn’t a contrived example. Public arena leaderboards now publish confidence intervals precisely because the intervals at the top routinely overlap — the rank order among the leading models is partly an artifact of sampling. And the problem compounds: with ten models, there are forty-five pairwise comparisons, so a few “significant-looking” gaps will appear by chance even if nothing real separates anyone.</p>
-</section>
-<section id="the-deeper-problem-rankings-are-measurements" class="level2">
-<h2 class="anchored" data-anchor-id="the-deeper-problem-rankings-are-measurements">The deeper problem: rankings are measurements</h2>
-<p>A leaderboard is a measurement instrument, and instruments have reliability. The question that matters isn’t only “is this gap significant today?” but “if we collected the same number of votes again, would the ranking come back the same?” Those are different questions. A gap can clear a significance test while the <em>ranking</em> built from many such gaps remains unstable — flip a few hundred votes and third place becomes sixth.</p>
-<p>Measurement theory has a name for this and a toolbox for it: you decompose the variation in observed scores into the part that reflects real differences between the things being ranked and the part that’s occasion-to-occasion noise, then compute how many observations you’d need before the ranking is dependable at the level you care about. The recurring finding, in domain after domain, is that the number is larger than people expect — often much larger than the data anyone has.</p>
-</section>
-<section id="how-to-read-a-leaderboard-without-fooling-yourself" class="level2">
-<h2 class="anchored" data-anchor-id="how-to-read-a-leaderboard-without-fooling-yourself">How to read a leaderboard without fooling yourself</h2>
-<p>Ask for the interval, not the point: if the intervals of two entries overlap, treat them as tied, whatever the rank order says. Ask for the <em>n</em> behind each comparison — a rating built on 80 matchups and one built on 8,000 do not deserve the same trust. Be most suspicious exactly where the stakes feel highest, at the top, where entries are closest and gaps are smallest relative to noise. And if a decision genuinely hangs on the comparison — which model to license, which system to ship — run your own evaluation on your own task distribution, sized in advance so the answer will be reliable. That last step is a sample-size calculation, and it’s cheaper than choosing the wrong model.</p>
-<p>None of this is exotic statistics. It’s the same discipline clinical trials have used for decades, pointed at a new kind of scoreboard. The scoreboards are new; the arithmetic isn’t.</p>
-<p><em>I consult on exactly these questions — evaluation design, the reliability of ranking and judging pipelines, and how much data a trustworthy verdict needs. If your team is making decisions off a leaderboard, <a href="../../consulting.html">let’s talk</a>.</em></p>
-
-
-</section>
-
- ]]></description>
-  <category>AI</category>
-  <category>methodology</category>
-  <category>measurement</category>
-  <guid>https://rckaruna.ca/posts/leaderboard-noise/</guid>
-  <pubDate>Wed, 22 Jul 2026 07:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>
