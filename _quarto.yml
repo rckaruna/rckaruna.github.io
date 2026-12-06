@@ -38,27 +38,25 @@ website:
           - text: "---"
           - text: "Preparing for a consultation"
             href: preparing.qmd
-      - text: "Projects"
-        href: projects.qmd
-      - text: "Research"
-        href: research.qmd
-      - text: "Teaching"
-        href: teaching.qmd
       - text: "Blog"
         href: blog.qmd
+      - text: "Projects"
+        href: projects.qmd
+      - text: "About"
+        menu:
+          - text: "About me"
+            href: about.qmd
+          - text: "---"
+          - text: "Research"
+            href: research.qmd
+          - text: "Teaching"
+            href: teaching.qmd
     right:
       - text: "Contact"
-        href: consulting.qmd#start-a-conversation
-      - icon: github
-        href: https://github.com/rckaruna
-        aria-label: GitHub
+        href: contact.qmd
       - icon: linkedin
         href: https://www.linkedin.com/in/rckaruna
         aria-label: LinkedIn
-      - text: "ORCID"
-        href: https://orcid.org/0009-0008-2459-1569
-      - text: "ResearchGate"
-        href: https://www.researchgate.net/profile/Ruwan-Karunanayaka
 
   page-footer:
     left: "© 2026 Ruwan C. Karunanayaka, Ph.D., P.Stat. · Associate Professor, University of the Fraser Valley. Consulting is a private practice, separate from my university role."

@@ -1,0 +1,39 @@
+---
+title: "Contact"
+subtitle: "For statistical consulting enquiries."
+body-classes: page
+description: "Contact Ruwan C. Karunanayaka, Ph.D., P.Stat., for statistical consulting: what to include in a first message, and how soon to expect a reply."
+---
+
+Tell me what you're working on and where you are in it: designing a study, stuck on an analysis, or needing a dashboard built. The earlier in a project I'm involved, the more I can help.
+
+A useful first message covers five things:
+
+1. The question you are trying to answer.
+2. Where the data stands: planned, being collected, or in hand.
+3. Your deadline.
+4. Who will use the result: a thesis committee, a journal, a funder, or a management team.
+5. Whether an ethics board or a grant is involved.
+
+The email button opens a message with these headings already in place. I usually reply within two working days. If you want to prepare further, see [Preparing for a consultation](preparing.qmd).
+
+[Email me →](mailto:consulting@rckaruna.ca?subject=Statistical%20consulting%20enquiry&body=1.%20The%20question%20I%20am%20trying%20to%20answer%3A%0A%0A%0A2.%20The%20data%20%28planned%2C%20being%20collected%2C%20or%20in%20hand%29%3A%0A%0A%0A3.%20My%20deadline%3A%0A%0A%0A4.%20Who%20will%20use%20the%20result%20%28committee%2C%20journal%2C%20funder%2C%20management%29%3A%0A%0A%0A5.%20Ethics%20board%20or%20grant%20involved%20%28yes%20or%20no%29%3A%0A%0A){.btn-cta .primary}
+```{=html}
+<button id="copyEmail" class="btn-cta ghost"
+        style="background:transparent; cursor:pointer;">Copy email address</button>
+<script>
+document.getElementById("copyEmail").addEventListener("click", function () {
+  var b = this;
+  navigator.clipboard.writeText("consulting@rckaruna.ca").then(function () {
+    var t = b.textContent; b.textContent = "Copied \u2713";
+    setTimeout(function () { b.textContent = t; }, 2000);
+  });
+});
+</script>
+```
+
+::: {.figure-caption style="margin-top:1rem"}
+consulting@rckaruna.ca · Fraser Valley, British Columbia
+
+Consulting is a private practice and is separate from my role at the University of the Fraser Valley.
+:::

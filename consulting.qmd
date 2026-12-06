@@ -8,28 +8,10 @@ toc-title: "On this page"
 description: "Statistical consulting services in BC and remote: experimental design, sample size and power, mixed models, measurement reliability, AI and machine-learning evaluation audits, test design for statistical software, and interactive dashboards."
 ---
 
-I'm a PhD statistician (Simon Fraser University, 2018) and Associate Professor at the University of the Fraser Valley, working with researchers, teams, and organizations that need statistical work done carefully, from the design stage through to a result that holds up to review. I hold the P.Stat. (Professional Statistician) designation from the Statistical Society of Canada. I'm based in the Fraser Valley, British Columbia, and work with clients across Canada and remotely worldwide.
+I'm a PhD statistician (Simon Fraser University, 2018) and Associate Professor at the University of the Fraser Valley, working with researchers, teams, and organizations that need statistical work done carefully, from the design stage through to a result that holds up to review. I hold the P.Stat. (Professional Statistician) designation from the Statistical Society of Canada. I'm based in the Fraser Valley, British Columbia, and work with clients across Canada and remotely worldwide. My training and research are on the [About](about.qmd) page.
 
 [Email me →](mailto:consulting@rckaruna.ca?subject=Statistical%20consulting%20enquiry&body=1.%20The%20question%20I%20am%20trying%20to%20answer%3A%0A%0A%0A2.%20The%20data%20%28planned%2C%20being%20collected%2C%20or%20in%20hand%29%3A%0A%0A%0A3.%20My%20deadline%3A%0A%0A%0A4.%20Who%20will%20use%20the%20result%20%28committee%2C%20journal%2C%20funder%2C%20management%29%3A%0A%0A%0A5.%20Ethics%20board%20or%20grant%20involved%20%28yes%20or%20no%29%3A%0A%0A){.btn-cta .primary}
 [How an engagement works](#how-an-engagement-works){.btn-cta .ghost}
-
-::: {.eyebrow}
-About
-:::
-
-## Who you'd be working with
-
-::: {.about-grid}
-![](assets/ruwan.jpg){.headshot fig-alt="Ruwan C. Karunanayaka"}
-
-::: {}
-I'm an Associate Professor in the Department of Mathematics and Statistics at the University of the Fraser Valley, where I've taught since 2019. I hold a PhD in Statistics from Simon Fraser University (2018), an MS in Statistics from Sam Houston State University (2014), and a BSc in Mathematics from the University of Kelaniya, Sri Lanka (2009).
-
-I am on sabbatical from September 2026 through August 2027. For November and December 2026 I hold an honorary appointment as Visiting Professor at the Centre for Health Economics Research and Evaluation (CHERE), University of Technology Sydney, working with colleagues there remotely.
-
-My research runs along two connected lines. In statistical design theory, I develop fractional-factorial and computer-experiment designs under the baseline parameterization, with a focus on efficiency and robustness; current work extends toward space-filling and screening designs. In applied statistics, I work on measurement and prediction in sport, applying generalizability theory and machine learning to large-scale team-performance data. The common thread is measurement you can trust: designing studies so the data can answer the question, and quantifying how reliable the answer is. That thread is exactly what I bring to consulting.
-:::
-:::
 
 ::: {.eyebrow}
 Who I work with

@@ -10,7 +10,7 @@ format:
         <div class="post-footer">
           <a href="/blog.html">&larr; All posts</a>
           <a href="/consulting.html">Statistical consulting</a>
-          <a href="/consulting.html#start-a-conversation">Get in touch</a>
+          <a href="/contact.html">Get in touch</a>
         </div>
         <script>
         document.addEventListener("DOMContentLoaded", function () {

@@ -247,19 +247,19 @@ thead th { border-bottom: 2px solid $ink; }
 .page #title-block-header .description { display: none; }
 
 // "Contact" in the top bar reads as a button
-.navbar .nav-link[href*="start-a-conversation"] {
+.navbar .nav-link[href$="contact.html"] {
   border: 1.5px solid rgba(255,255,255,0.55);
   border-radius: 2px;
   padding: 0.25rem 0.8rem !important;
   margin-right: 0.4rem;
   color: #fff !important;
 }
-.navbar .nav-link[href*="start-a-conversation"]:hover { background: #fff; color: $twilight !important; text-decoration: none; }
+.navbar .nav-link[href$="contact.html"]:hover { background: #fff; color: $twilight !important; text-decoration: none; }
 
 // ---- Phones ----
 .nav-footer .footer-items { flex-wrap: wrap; justify-content: center; row-gap: 0.2rem; }
 @media (max-width: 991.98px) {
-  .navbar .nav-link[href*="start-a-conversation"] { display: inline-block; margin: 0.4rem 0; }
+  .navbar .nav-link[href$="contact.html"] { display: inline-block; margin: 0.4rem 0; }
 }
 @media (max-width: 700px) {
   .navbar-brand { font-size: 0.86rem; white-space: normal; line-height: 1.2; }

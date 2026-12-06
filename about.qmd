@@ -1,0 +1,62 @@
+---
+title: "About"
+subtitle: "Statistician, consultant, and Associate Professor at the University of the Fraser Valley."
+body-classes: page
+description: "About Ruwan C. Karunanayaka, Ph.D., P.Stat.: Associate Professor of Statistics at the University of the Fraser Valley and statistical consultant. Training, research, and accreditation."
+---
+
+::: {.about-grid}
+![](assets/ruwan.jpg){.headshot fig-alt="Ruwan C. Karunanayaka"}
+
+::: {}
+I'm an Associate Professor in the Department of Mathematics and Statistics at the University of the Fraser Valley, where I've taught since 2019. I hold a PhD in Statistics from Simon Fraser University (2018), an MS in Statistics from Sam Houston State University (2014), and a BSc in Mathematics from the University of Kelaniya, Sri Lanka (2009).
+
+I am on sabbatical from September 2026 through August 2027. For November and December 2026 I hold an honorary appointment as Visiting Professor at the Centre for Health Economics Research and Evaluation (CHERE), University of Technology Sydney, working with colleagues there remotely.
+
+My research runs along two connected lines. In statistical design theory, I develop fractional-factorial and computer-experiment designs under the baseline parameterization, with a focus on efficiency and robustness; current work extends toward space-filling and screening designs. In applied statistics, I work on measurement and prediction in sport, applying generalizability theory and machine learning to large-scale team-performance data. The common thread is measurement you can trust: designing studies so the data can answer the question, and quantifying how reliable the answer is. That thread is exactly what I bring to consulting.
+:::
+:::
+
+::: {.eyebrow}
+Accreditation
+:::
+
+## P.Stat.
+
+I hold the P.Stat. (Professional Statistician) designation, accredited by the Statistical Society of Canada, and have been an SSC member since 2017. [What P.Stat. means for a client](posts/what-pstat-means/index.qmd) explains the designation.
+
+::: {.eyebrow}
+More
+:::
+
+## Research, teaching, and consulting
+
+::: {.cols-3}
+::: {.card-plain}
+### Research
+Published work in experimental design and applied statistics, with an active research program in measurement reliability.
+[Publications →](research.qmd)
+:::
+::: {.card-plain}
+### Teaching
+Applied statistics and statistical computing at the University of the Fraser Valley.
+[Courses →](teaching.qmd)
+:::
+::: {.card-plain}
+### Consulting
+Study design, modelling and analysis, and interactive tools.
+[Services →](consulting.qmd)
+:::
+:::
+
+::: {.eyebrow}
+Elsewhere
+:::
+
+## Profiles
+
+[LinkedIn](https://www.linkedin.com/in/rckaruna) · [GitHub](https://github.com/rckaruna) · [ORCID](https://orcid.org/0009-0008-2459-1569) · [ResearchGate](https://www.researchgate.net/profile/Ruwan-Karunanayaka)
+
+::: {.figure-caption style="margin-top:1rem"}
+Consulting is a private practice and is separate from my role at the University of the Fraser Valley. For consulting enquiries, see [Contact](contact.qmd).
+:::
