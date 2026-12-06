@@ -2,7 +2,7 @@
 title: "What does \"one in three cannot read\" measure?"
 description: "The provincial figures behind the claim use different tests, different years, and different denominators. The pandemic drop is real where it can be measured."
 date: 2026-11-26
-categories: [education, measurement, methodology]
+categories: [public data, education, measurement, methodology]
 image: bc-fsa-grade4.png
 image-alt: "Line chart of BC Grade 4 reading results, participation, and on-track shares, 2017-18 to 2025-26"
 ---

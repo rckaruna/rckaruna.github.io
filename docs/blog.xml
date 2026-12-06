@@ -129,6 +129,7 @@ Table&nbsp;1: Private schools by delivery mode, October 2, 2026. The 48 applican
 </section>
 
  ]]></description>
+  <category>public data</category>
   <category>education</category>
   <category>measurement</category>
   <category>open data</category>
@@ -268,6 +269,7 @@ Table&nbsp;1: Published death rates used in this post. The first is 207 deaths o
 </section>
 
  ]]></description>
+  <category>public data</category>
   <category>public health</category>
   <category>measurement</category>
   <category>methodology</category>
@@ -452,6 +454,7 @@ Table&nbsp;2: Ontario Grade 3 reading, share meeting the provincial standard, En
 </section>
 
  ]]></description>
+  <category>public data</category>
   <category>education</category>
   <category>measurement</category>
   <category>methodology</category>
@@ -573,6 +576,7 @@ Table&nbsp;1: PISA reading, Canada. Level 2 is the OECD’s baseline of proficie
 </section>
 
  ]]></description>
+  <category>public data</category>
   <category>education</category>
   <category>measurement</category>
   <category>methodology</category>
@@ -808,11 +812,13 @@ Table&nbsp;1: PISA reading, Canada. Level 2 is the OECD’s baseline of proficie
 </section>
 
  ]]></description>
+  <category>public data</category>
   <category>health</category>
   <category>measurement</category>
   <category>methodology</category>
   <guid>https://rckaruna.ca/posts/waiting-list-deaths/</guid>
   <pubDate>Wed, 25 Nov 2026 08:00:00 GMT</pubDate>
+  <media:content url="https://rckaruna.ca/posts/waiting-list-deaths/fig-rates-as-ages.png" medium="image" type="image/png" height="128" width="144"/>
 </item>
 <item>
   <title>Is a striker who beats his xG a good finisher?</title>

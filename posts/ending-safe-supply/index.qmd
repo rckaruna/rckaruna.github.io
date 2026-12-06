@@ -2,7 +2,7 @@
 title: "Will we be able to tell what ending safe supply did?"
 description: "British Columbia is ending its prescribed safer supply program. The monthly death count can detect a change of about 18 percent. The main published estimate of the program's benefit implies a change of 3 to 5 percent."
 date: 2026-11-27
-categories: [public health, measurement, methodology]
+categories: [public data, public health, measurement, methodology]
 image: detectable-vs-expected.png
 image-alt: "Chart comparing the 3 to 5 percent change in deaths implied by the BMJ 2024 estimate with the 17 to 18 percent change that the monthly death count can detect"
 draft: false

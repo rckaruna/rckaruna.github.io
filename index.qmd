@@ -2,6 +2,32 @@
 pagetitle: "Statistical Consulting, Fraser Valley, BC"
 image: assets/social-card-v2.png
 page-layout: full
+listing:
+  - id: graph-posts
+    contents: posts
+    sort: "date desc"
+    template: _slides.ejs
+  - id: latest-sport
+    contents: posts
+    include:
+      categories: "sports"
+    sort: ["date desc", "title asc"]
+    max-items: 1
+    template: _latest.ejs
+  - id: latest-public
+    contents: posts
+    include:
+      categories: "public data"
+    sort: ["date desc", "title asc"]
+    max-items: 1
+    template: _latest.ejs
+  - id: latest-methods
+    contents: posts
+    exclude:
+      categories: "{sports,public data,consulting}"
+    sort: ["date desc", "title asc"]
+    max-items: 1
+    template: _latest.ejs
 description: "Statistical consulting by Ruwan C. Karunanayaka, Ph.D., P.Stat.: study design, measurement reliability, AI evaluation audits, and R/Shiny dashboards. Associate Professor of Statistics, University of the Fraser Valley, BC."
 ---
 
@@ -37,49 +63,6 @@ A sound answer, not just a number: the right design for the question, methods ch
 :::
 :::
 
-::: {.band .dark}
-::: {.eyebrow}
-Credentials
-:::
-## Grounded in peer-reviewed work.
-
-::: {.cols-3}
-::: {.card-plain}
-### Training & position
-PhD in Statistics (Simon Fraser University, 2018). Associate Professor, Department of Mathematics & Statistics, University of the Fraser Valley. Honorary Visiting Professor, Centre for Health Economics Research and Evaluation, University of Technology Sydney (2026).
-:::
-::: {.card-plain}
-### Published methods
-Peer-reviewed research in experimental design and applied statistics, with methods independently cited across textile engineering, food science, hydrology, and mining research.
-:::
-::: {.card-plain}
-### Accreditation
-P.Stat. (Professional Statistician), accredited by the Statistical Society of Canada. SSC member since 2017.
-:::
-:::
-:::
-
-::: {.band}
-::: {.eyebrow}
-What I help with
-:::
-## Three services, one standard.
-
-::: {.cols-3}
-::: {.card-plain}
-### Study & experiment design
-Sample size and power, randomization, factorial and fractional-factorial designs, including the baseline parameterization, so the data you collect can answer your question.
-:::
-::: {.card-plain}
-### Modelling & analysis
-Mixed-effects and generalized linear models, measurement reliability, calibration and validation. Documented, reproducible, reviewable.
-:::
-::: {.card-plain}
-### Tools & dashboards
-Interactive R / Shiny applications that put your model in front of the people who need to act on it. See a [live example](projects.qmd).
-:::
-:::
-:::
 
 ::: {.band}
 ::: {.eyebrow}
@@ -109,55 +92,61 @@ See what to bring to a first conversation. <span class="go">→</span>](preparin
 :::
 :::
 
+::: {.band}
+::: {#graph-posts}
+:::
+
+::: {.eyebrow style="margin-top:2.6rem"}
+Latest writing
+:::
+
+::: {.cols-3 .latest}
+::: {.card-plain}
+### Sport
+::: {#latest-sport}
+:::
+:::
+::: {.card-plain}
+### Numbers in the news
+::: {#latest-public}
+:::
+:::
+::: {.card-plain}
+### Design and measurement
+::: {#latest-methods}
+:::
+:::
+:::
+
+[All posts →](blog.qmd){.btn-cta .ghost style="margin-top:1.4rem"}
+:::
+
 ::: {.band .dark}
 ::: {.eyebrow}
-Statistics for the AI era
+Track record
 :::
-## Your AI is only as good as its evaluation.
-
-Benchmark scores drift with the test harness, top-of-leaderboard gaps sit inside statistical noise, and most evaluation pipelines are never checked for reliability. Before an AI number drives a decision, such as which model to buy or whether a system is ready to ship, someone should ask whether the measurement itself can be trusted. That's measurement science, and it's what I do.
+## Selected work.
 
 ::: {.cols-3}
 ::: {.card-plain}
-### Evaluation design & audit
-Design AI evaluations that answer the question, with proper sampling, contamination control, and uncertainty on every comparison. Or audit the one you have.
+### Shot selection in elite handball
+Sole statistician on a seven-author team across Norway, Iceland, and Sweden. A mixed-effects logistic regression on six seasons of Icelandic top-division data (1,410 games), published in the *International Journal of Sports Science & Coaching* (2025).
 :::
 ::: {.card-plain}
-### Reliability of judgments
-Human raters and LLM-as-judge pipelines are measurement instruments. I quantify their dependability and tell you how many judgments a trustworthy verdict needs.
+### Making a clinical analysis defensible
+Advised a multi-modal intervention study in frontotemporal dementia on which analyses its design could support, so the conclusions claimed no more than the data could bear.
 :::
 ::: {.card-plain}
-### Experiments that respect your budget
-When every evaluation run costs money, designed experiments get you more answer per dollar than one-at-a-time testing of prompts, configurations, and models.
+### Statistics that fit the certification
+Advised the design of *Statistics for Electronics* for UFV's Automation & Robotics program, mapped to what the technologist certification examines.
 :::
 :::
 
-[AI services in detail →](consulting.qmd#statistics-for-ai-systems){.btn-cta .primary style="margin-top:1.4rem"}
+[More on these →](consulting.qmd#selected-work){.btn-cta .primary style="margin-top:1.4rem"}
 :::
 
-::: {.band}
-::: {.eyebrow}
-Beyond consulting
-:::
-## Research, software, and teaching.
-
-::: {.cols-3}
-::: {.card-plain}
-### Projects
-A live forecasting tool and open-source software: working demonstrations of the tools I build.
-[Explore →](projects.qmd)
-:::
-::: {.card-plain}
-### Research
-Published work in experimental design and applied statistics, with an active research program in measurement reliability.
-[Publications →](research.qmd)
-:::
-::: {.card-plain}
-### Blog
-Short posts on how to design studies, measure reliably, and trust the numbers.
-[All posts →](blog.qmd)
-:::
-:::
+::: {.cred-strip}
+PhD in Statistics, Simon Fraser University (2018) · Associate Professor, University of the Fraser Valley · P.Stat., Statistical Society of Canada · [About →](about.qmd)
 :::
 
 ::: {.band .dark .cta-band}

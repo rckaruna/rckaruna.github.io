@@ -2,7 +2,13 @@
 title: "What does a count of 29,000 waiting-list deaths tell us?"
 description: "A report that at least 29,000 Canadians died while waiting for care made national news. The count has no ages and no benchmark, and its reported 17.5% rise in surgical deaths comes from one health region."
 date: 2026-11-25
-categories: [health, measurement, methodology]
+categories: [public data, health, measurement, methodology]
+image: fig-rates-as-ages.png
+image-alt: "Dot plot of deaths recorded per 100 person-years on surgical waiting lists. British Columbia, Alberta, and Saskatchewan sit near 1.0, between the general-population rates at ages 65 and 70. Ontario is at 0.60 and New Brunswick at 0.43, below the rate at age 60. Three Quebec regions are between 1.2 and 1.6."
+open-graph:
+  image: social-card.png
+twitter-card:
+  image: social-card.png
 ---
 
 **Update, December 4, 2026.** A brief based on this analysis is now published by the House of Commons Standing Committee on Health, under its study on [Diagnostic Imaging Capacity](https://www.ourcommons.ca/committees/en/HESA/StudyActivity?studyActivityId=13632808): [read the brief (PDF)](https://www.ourcommons.ca/Content/Committee/451/HESA/Brief/BR14391260/br-external/KarunanayakaRuwanC-e.pdf) [11].

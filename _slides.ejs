@@ -1,0 +1,69 @@
+```{=html}
+<%
+// Posts that set `image:` in their front matter become slides, newest first.
+// A post with `slide-order: 1` comes before the others.
+const slides = items.filter(i => i.image)
+  .sort((a, b) => (Number(a['slide-order']) || 99) - (Number(b['slide-order']) || 99))
+  .slice(0, 6);
+%>
+<div class="slideshow" id="post-slides" role="region" aria-roledescription="carousel" aria-label="Posts with graphs">
+  <div class="slides">
+<% slides.forEach((item, k) => { %>
+    <div class="slide<%= k === 0 ? ' is-active' : '' %>" role="group" aria-roledescription="slide" aria-label="<%= k + 1 %> of <%= slides.length %>">
+      <a class="slide-fig" href="<%- item.path %>"><img src="<%- item.image %>" alt="<%= item['image-alt'] || item.title %>"<%- k === 0 ? '' : ' loading="lazy"' %>></a>
+      <div class="slide-text">
+        <div class="eyebrow">From the blog</div>
+        <h2 class="slide-title"><a href="<%- item.path %>"><%= item.title %></a></h2>
+        <p><%= item.description %></p>
+        <a class="btn-cta primary" href="<%- item.path %>">Read the post →</a>
+      </div>
+    </div>
+<% }) %>
+  </div>
+  <div class="slide-controls">
+    <button type="button" class="slide-prev" aria-label="Previous post">←</button>
+    <span class="slide-dots">
+<% slides.forEach((item, k) => { %>
+      <button type="button" class="slide-dot" aria-label="Show post <%= k + 1 %> of <%= slides.length %>"<%- k === 0 ? ' aria-current="true"' : '' %>></button>
+<% }) %>
+    </span>
+    <button type="button" class="slide-next" aria-label="Next post">→</button>
+    <button type="button" class="slide-pause">Pause</button>
+  </div>
+</div>
+<script>
+(function () {
+  var root = document.getElementById("post-slides");
+  if (!root) return;
+  var slides = [].slice.call(root.querySelectorAll(".slide"));
+  var dots = [].slice.call(root.querySelectorAll(".slide-dot"));
+  var pauseBtn = root.querySelector(".slide-pause");
+  if (slides.length < 2) { root.querySelector(".slide-controls").style.display = "none"; return; }
+  var i = 0, timer = null, hovering = false;
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var playing = !reduce;               // no automatic movement if the visitor asked for less motion
+  function show(n) {
+    i = (n + slides.length) % slides.length;
+    slides.forEach(function (s, k) {
+      var on = k === i;
+      s.classList.toggle("is-active", on);
+      s.setAttribute("aria-hidden", on ? "false" : "true");
+      [].forEach.call(s.querySelectorAll("a"), function (a) { a.tabIndex = on ? 0 : -1; });
+    });
+    dots.forEach(function (d, k) { if (k === i) d.setAttribute("aria-current", "true"); else d.removeAttribute("aria-current"); });
+  }
+  function tick() { clearInterval(timer); timer = null; if (playing && !hovering && !document.hidden) timer = setInterval(function () { show(i + 1); }, 7000); }
+  function setPlaying(p) { playing = p; pauseBtn.textContent = p ? "Pause" : "Play"; tick(); }
+  root.querySelector(".slide-prev").addEventListener("click", function () { show(i - 1); setPlaying(false); });
+  root.querySelector(".slide-next").addEventListener("click", function () { show(i + 1); setPlaying(false); });
+  dots.forEach(function (d, k) { d.addEventListener("click", function () { show(k); setPlaying(false); }); });
+  pauseBtn.addEventListener("click", function () { setPlaying(!playing); });
+  root.addEventListener("mouseenter", function () { hovering = true; tick(); });
+  root.addEventListener("mouseleave", function () { hovering = false; tick(); });
+  root.addEventListener("focusin", function () { hovering = true; tick(); });
+  root.addEventListener("focusout", function () { hovering = false; tick(); });
+  document.addEventListener("visibilitychange", tick);
+  show(0); setPlaying(playing);
+})();
+</script>
+```

@@ -1,0 +1,9 @@
+```{=html}
+<% for (const item of items) { %>
+<a class="post-card" href="<%- item.path %>">
+  <span class="post-card-title"><%= item.title %></span>
+  <span class="post-card-desc"><%= item.description %></span>
+  <span class="post-card-date"><%= item.date %></span>
+</a>
+<% } %>
+```

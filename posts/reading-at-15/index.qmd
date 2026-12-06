@@ -2,8 +2,9 @@
 title: "Reading at 15 fell twice, and the second fall was different"
 description: "Canada's PISA reading score fell 13 points from 2018 to 2022 and 17 more by 2025. The first drop hit the weakest readers. The second reached everyone."
 date: 2026-11-26
-categories: [education, measurement, methodology]
+categories: [public data, education, measurement, methodology]
 image: pisa-percentiles.png
+slide-order: 1
 image-alt: "Bar chart of the change in Canada's PISA reading scores at five percentiles, 2018 to 2022 and 2022 to 2025"
 ---
 

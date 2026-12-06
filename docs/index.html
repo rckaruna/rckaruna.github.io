@@ -31,6 +31,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
 <link href="./assets/favicon.png" rel="icon" type="image/png">
+<script src="site_libs/quarto-listing/list.min.js"></script>
+<script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
@@ -41,7 +43,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-72ed6bc24164debcbbe5ff6fce37c57a.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-670193d6d101d84ab12b8a89c0f36372.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-63b1688afece6b837bb95bcfc5910d4b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -69,6 +71,119 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-graph-posts .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-project','listing-resources','listing-website','listing-format','listing-execute','listing-language','listing-author','listing-freeze','listing-title','listing-description','listing-date','listing-categories','listing-path','listing-outputHref','listing-date-modified','listing-filename','listing-file-modified','listing-reading-time','listing-word-count','listing-image','listing-image-alt','listing-draft','listing-open-graph','listing-twitter-card','listing-slide-order',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      
+      searchColumns: ["listing-project","listing-resources","listing-website","listing-format","listing-execute","listing-language","listing-author","listing-freeze","listing-title","listing-description","listing-date","listing-categories","listing-path","listing-outputHref","listing-date-modified","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-image","listing-image-alt","listing-draft","listing-open-graph","listing-twitter-card","listing-slide-order"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-graph-posts'] = new List('listing-graph-posts', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-latest-sport .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-project','listing-resources','listing-website','listing-format','listing-execute','listing-language','listing-author','listing-freeze','listing-title','listing-description','listing-date','listing-categories','listing-path','listing-outputHref','listing-date-modified','listing-filename','listing-file-modified','listing-reading-time','listing-word-count',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      
+      searchColumns: ["listing-project","listing-resources","listing-website","listing-format","listing-execute","listing-language","listing-author","listing-freeze","listing-title","listing-description","listing-date","listing-categories","listing-path","listing-outputHref","listing-date-modified","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-latest-sport'] = new List('listing-latest-sport', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-latest-public .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-project','listing-resources','listing-website','listing-format','listing-execute','listing-language','listing-author','listing-freeze','listing-title','listing-description','listing-date','listing-categories','listing-image','listing-image-alt','listing-draft','listing-path','listing-outputHref','listing-date-modified','listing-filename','listing-file-modified','listing-reading-time','listing-word-count','listing-open-graph','listing-twitter-card','listing-slide-order',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      
+      searchColumns: ["listing-project","listing-resources","listing-website","listing-format","listing-execute","listing-language","listing-author","listing-freeze","listing-title","listing-description","listing-date","listing-categories","listing-image","listing-image-alt","listing-draft","listing-path","listing-outputHref","listing-date-modified","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-open-graph","listing-twitter-card","listing-slide-order"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-latest-public'] = new List('listing-latest-public', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-latest-methods .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-project','listing-resources','listing-website','listing-format','listing-execute','listing-language','listing-author','listing-freeze','listing-title','listing-description','listing-date','listing-categories','listing-path','listing-outputHref','listing-date-modified','listing-filename','listing-file-modified','listing-reading-time','listing-word-count',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      
+      searchColumns: ["listing-project","listing-resources","listing-website","listing-format","listing-execute","listing-language","listing-author","listing-freeze","listing-title","listing-description","listing-date","listing-categories","listing-path","listing-outputHref","listing-date-modified","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-latest-methods'] = new List('listing-latest-methods', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  </script>
 <style>html{ scroll-behavior: smooth; }</style>
 <script>
 window.addEventListener("DOMContentLoaded", function () {
@@ -154,6 +269,35 @@ window.addEventListener("DOMContentLoaded", function () {
 }
 </script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <meta property="og:title" content="Statistical Consulting, Fraser Valley, BC">
 <meta property="og:description" content="Statistical consulting by Ruwan C. Karunanayaka, Ph.D., P.Stat.: study design, measurement reliability, AI evaluation audits, and R/Shiny dashboards. Associate Professor of Statistics, University of the Fraser Valley, BC.">
@@ -307,50 +451,6 @@ window.addEventListener("DOMContentLoaded", function () {
 </div>
 </div>
 </div>
-<div class="band dark">
-<div class="eyebrow">
-<p>Credentials</p>
-</div>
-<section id="grounded-in-peer-reviewed-work." class="level2">
-<h2 class="anchored" data-anchor-id="grounded-in-peer-reviewed-work.">Grounded in peer-reviewed work.</h2>
-<div class="cols-3">
-<section id="training-position" class="level3 card-plain">
-<h3 class="anchored" data-anchor-id="training-position">Training &amp; position</h3>
-<p>PhD in Statistics (Simon Fraser University, 2018). Associate Professor, Department of Mathematics &amp; Statistics, University of the Fraser Valley. Honorary Visiting Professor, Centre for Health Economics Research and Evaluation, University of Technology Sydney (2026).</p>
-</section>
-<section id="published-methods" class="level3 card-plain">
-<h3 class="anchored" data-anchor-id="published-methods">Published methods</h3>
-<p>Peer-reviewed research in experimental design and applied statistics, with methods independently cited across textile engineering, food science, hydrology, and mining research.</p>
-</section>
-<section id="accreditation" class="level3 card-plain">
-<h3 class="anchored" data-anchor-id="accreditation">Accreditation</h3>
-<p>P.Stat. (Professional Statistician), accredited by the Statistical Society of Canada. SSC member since 2017.</p>
-</section>
-</div>
-</section>
-</div>
-<div class="band">
-<div class="eyebrow">
-<p>What I help with</p>
-</div>
-<section id="three-services-one-standard." class="level2">
-<h2 class="anchored" data-anchor-id="three-services-one-standard.">Three services, one standard.</h2>
-<div class="cols-3">
-<section id="study-experiment-design" class="level3 card-plain">
-<h3 class="anchored" data-anchor-id="study-experiment-design">Study &amp; experiment design</h3>
-<p>Sample size and power, randomization, factorial and fractional-factorial designs, including the baseline parameterization, so the data you collect can answer your question.</p>
-</section>
-<section id="modelling-analysis" class="level3 card-plain">
-<h3 class="anchored" data-anchor-id="modelling-analysis">Modelling &amp; analysis</h3>
-<p>Mixed-effects and generalized linear models, measurement reliability, calibration and validation. Documented, reproducible, reviewable.</p>
-</section>
-<section id="tools-dashboards" class="level3 card-plain">
-<h3 class="anchored" data-anchor-id="tools-dashboards">Tools &amp; dashboards</h3>
-<p>Interactive R / Shiny applications that put your model in front of the people who need to act on it. See a <a href="./projects.html">live example</a>.</p>
-</section>
-</div>
-</section>
-</div>
 <div class="band">
 <div class="eyebrow">
 <p>Who I work with</p>
@@ -373,51 +473,190 @@ See what to bring to a first conversation. <span class="go">→</span></a></p>
 </div>
 </section>
 </div>
+<div class="band">
+<div id="listing-graph-posts" class="quarto-listing quarto-listing-container-custom">
+
+<div class="slideshow" id="post-slides" role="region" aria-roledescription="carousel" aria-label="Posts with graphs">
+  <div class="slides">
+
+    <div class="slide is-active" role="group" aria-roledescription="slide" aria-label="1 of 5">
+      <a class="slide-fig" href="./posts/reading-at-15/index.html"><img src="./posts/reading-at-15/pisa-percentiles.png" alt="Bar chart of the change in Canada's PISA reading scores at five percentiles, 2018 to 2022 and 2022 to 2025"></a>
+      <div class="slide-text">
+        <div class="eyebrow">From the blog</div>
+        <h2 class="slide-title anchored"><a href="./posts/reading-at-15/index.html">Reading at 15 fell twice, and the second fall was different</a></h2>
+        <p>Canada's PISA reading score fell 13 points from 2018 to 2022 and 17 more by 2025. The first drop hit the weakest readers. The second reached everyone.</p>
+        <a class="btn-cta primary" href="./posts/reading-at-15/index.html">Read the post →</a>
+      </div>
+    </div>
+
+    <div class="slide" role="group" aria-roledescription="slide" aria-label="2 of 5">
+      <a class="slide-fig" href="./posts/ontario-private-school-credits/index.html"><img src="./posts/ontario-private-school-credits/credit-schools-by-delivery.png" alt="Stacked bar chart of Ontario's 672 credit-granting private schools by delivery mode, split by whether the school appears in the 2014-15 to 2019-20 enrolment files" loading="&quot;lazy&quot;"></a>
+      <div class="slide-text">
+        <div class="eyebrow">From the blog</div>
+        <h2 class="slide-title anchored"><a href="./posts/ontario-private-school-credits/index.html">What Ontario's public data say about credit-granting private schools</a></h2>
+        <p>The province's open files describe the sector's shape in detail. They contain no marks, and no count of the credits public-school students earn at private schools.</p>
+        <a class="btn-cta primary" href="./posts/ontario-private-school-credits/index.html">Read the post →</a>
+      </div>
+    </div>
+
+    <div class="slide" role="group" aria-roledescription="slide" aria-label="3 of 5">
+      <a class="slide-fig" href="./posts/ending-safe-supply/index.html"><img src="./posts/ending-safe-supply/detectable-vs-expected.png" alt="Chart comparing the 3 to 5 percent change in deaths implied by the BMJ 2024 estimate with the 17 to 18 percent change that the monthly death count can detect" loading="&quot;lazy&quot;"></a>
+      <div class="slide-text">
+        <div class="eyebrow">From the blog</div>
+        <h2 class="slide-title anchored"><a href="./posts/ending-safe-supply/index.html">Will we be able to tell what ending safe supply did?</a></h2>
+        <p>British Columbia is ending its prescribed safer supply program. The monthly death count can detect a change of about 18 percent. The main published estimate of the program's benefit implies a change of 3 to 5 percent.</p>
+        <a class="btn-cta primary" href="./posts/ending-safe-supply/index.html">Read the post →</a>
+      </div>
+    </div>
+
+    <div class="slide" role="group" aria-roledescription="slide" aria-label="4 of 5">
+      <a class="slide-fig" href="./posts/one-in-three-cannot-read/index.html"><img src="./posts/one-in-three-cannot-read/bc-fsa-grade4.png" alt="Line chart of BC Grade 4 reading results, participation, and on-track shares, 2017-18 to 2025-26" loading="&quot;lazy&quot;"></a>
+      <div class="slide-text">
+        <div class="eyebrow">From the blog</div>
+        <h2 class="slide-title anchored"><a href="./posts/one-in-three-cannot-read/index.html">What does "one in three cannot read" measure?</a></h2>
+        <p>The provincial figures behind the claim use different tests, different years, and different denominators. The pandemic drop is real where it can be measured.</p>
+        <a class="btn-cta primary" href="./posts/one-in-three-cannot-read/index.html">Read the post →</a>
+      </div>
+    </div>
+
+    <div class="slide" role="group" aria-roledescription="slide" aria-label="5 of 5">
+      <a class="slide-fig" href="./posts/waiting-list-deaths/index.html"><img src="./posts/waiting-list-deaths/fig-rates-as-ages.png" alt="Dot plot of deaths recorded per 100 person-years on surgical waiting lists. British Columbia, Alberta, and Saskatchewan sit near 1.0, between the general-population rates at ages 65 and 70. Ontario is at 0.60 and New Brunswick at 0.43, below the rate at age 60. Three Quebec regions are between 1.2 and 1.6." loading="&quot;lazy&quot;"></a>
+      <div class="slide-text">
+        <div class="eyebrow">From the blog</div>
+        <h2 class="slide-title anchored"><a href="./posts/waiting-list-deaths/index.html">What does a count of 29,000 waiting-list deaths tell us?</a></h2>
+        <p>A report that at least 29,000 Canadians died while waiting for care made national news. The count has no ages and no benchmark, and its reported 17.5% rise in surgical deaths comes from one health region.</p>
+        <a class="btn-cta primary" href="./posts/waiting-list-deaths/index.html">Read the post →</a>
+      </div>
+    </div>
+
+  </div>
+  <div class="slide-controls">
+    <button type="button" class="slide-prev" aria-label="Previous post">←</button>
+    <span class="slide-dots">
+
+      <button type="button" class="slide-dot" aria-label="Show post 1 of 5" aria-current="&quot;true&quot;"></button>
+
+      <button type="button" class="slide-dot" aria-label="Show post 2 of 5"></button>
+
+      <button type="button" class="slide-dot" aria-label="Show post 3 of 5"></button>
+
+      <button type="button" class="slide-dot" aria-label="Show post 4 of 5"></button>
+
+      <button type="button" class="slide-dot" aria-label="Show post 5 of 5"></button>
+
+    </span>
+    <button type="button" class="slide-next" aria-label="Next post">→</button>
+    <button type="button" class="slide-pause">Pause</button>
+  </div>
+</div>
+<script>
+(function () {
+  var root = document.getElementById("post-slides");
+  if (!root) return;
+  var slides = [].slice.call(root.querySelectorAll(".slide"));
+  var dots = [].slice.call(root.querySelectorAll(".slide-dot"));
+  var pauseBtn = root.querySelector(".slide-pause");
+  if (slides.length < 2) { root.querySelector(".slide-controls").style.display = "none"; return; }
+  var i = 0, timer = null, hovering = false;
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var playing = !reduce;               // no automatic movement if the visitor asked for less motion
+  function show(n) {
+    i = (n + slides.length) % slides.length;
+    slides.forEach(function (s, k) {
+      var on = k === i;
+      s.classList.toggle("is-active", on);
+      s.setAttribute("aria-hidden", on ? "false" : "true");
+      [].forEach.call(s.querySelectorAll("a"), function (a) { a.tabIndex = on ? 0 : -1; });
+    });
+    dots.forEach(function (d, k) { if (k === i) d.setAttribute("aria-current", "true"); else d.removeAttribute("aria-current"); });
+  }
+  function tick() { clearInterval(timer); timer = null; if (playing && !hovering && !document.hidden) timer = setInterval(function () { show(i + 1); }, 7000); }
+  function setPlaying(p) { playing = p; pauseBtn.textContent = p ? "Pause" : "Play"; tick(); }
+  root.querySelector(".slide-prev").addEventListener("click", function () { show(i - 1); setPlaying(false); });
+  root.querySelector(".slide-next").addEventListener("click", function () { show(i + 1); setPlaying(false); });
+  dots.forEach(function (d, k) { d.addEventListener("click", function () { show(k); setPlaying(false); }); });
+  pauseBtn.addEventListener("click", function () { setPlaying(!playing); });
+  root.addEventListener("mouseenter", function () { hovering = true; tick(); });
+  root.addEventListener("mouseleave", function () { hovering = false; tick(); });
+  root.addEventListener("focusin", function () { hovering = true; tick(); });
+  root.addEventListener("focusout", function () { hovering = false; tick(); });
+  document.addEventListener("visibilitychange", tick);
+  show(0); setPlaying(playing);
+})();
+</script>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+<div class="eyebrow" style="margin-top:2.6rem">
+<p>Latest writing</p>
+</div>
+<div class="cols-3 latest">
+<section id="sport" class="level3 card-plain">
+<h3 class="anchored" data-anchor-id="sport">Sport</h3>
+<div id="listing-latest-sport" class="quarto-listing quarto-listing-container-custom">
+
+<a class="post-card" href="./posts/finishing-skill-xg/index.html">
+  <span class="post-card-title">Is a striker who beats his xG a good finisher?</span>
+  <span class="post-card-desc">A striker who scores more goals than his expected goals looks like a good finisher. Simple arithmetic shows how much of that gap one season of shots can explain by chance.</span>
+  <span class="post-card-date">Nov 23, 2026</span>
+</a>
+
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</section>
+<section id="numbers-in-the-news" class="level3 card-plain">
+<h3 class="anchored" data-anchor-id="numbers-in-the-news">Numbers in the news</h3>
+<div id="listing-latest-public" class="quarto-listing quarto-listing-container-custom">
+
+<a class="post-card" href="./posts/ontario-private-school-credits/index.html">
+  <span class="post-card-title">What Ontario's public data say about credit-granting private schools</span>
+  <span class="post-card-desc">The province's open files describe the sector's shape in detail. They contain no marks, and no count of the credits public-school students earn at private schools.</span>
+  <span class="post-card-date">Nov 30, 2026</span>
+</a>
+
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</section>
+<section id="design-and-measurement" class="level3 card-plain">
+<h3 class="anchored" data-anchor-id="design-and-measurement">Design and measurement</h3>
+<div id="listing-latest-methods" class="quarto-listing quarto-listing-container-custom">
+
+<a class="post-card" href="./posts/valuing-health-states/index.html">
+  <span class="post-card-title">How do you put a number on a health state?</span>
+  <span class="post-card-desc">Funding decisions for new treatments rest on numbers that say how good or bad a state of health is. Those numbers come from choice experiments, and the statistics behind them matter.</span>
+  <span class="post-card-date">Nov 22, 2026</span>
+</a>
+
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</section>
+</div>
+<p><a href="./blog.html" class="btn-cta ghost" style="margin-top:1.4rem">All posts →</a></p>
+</div>
 <div class="band dark">
 <div class="eyebrow">
-<p>Statistics for the AI era</p>
+<p>Track record</p>
 </div>
-<section id="your-ai-is-only-as-good-as-its-evaluation." class="level2">
-<h2 class="anchored" data-anchor-id="your-ai-is-only-as-good-as-its-evaluation.">Your AI is only as good as its evaluation.</h2>
-<p>Benchmark scores drift with the test harness, top-of-leaderboard gaps sit inside statistical noise, and most evaluation pipelines are never checked for reliability. Before an AI number drives a decision, such as which model to buy or whether a system is ready to ship, someone should ask whether the measurement itself can be trusted. That’s measurement science, and it’s what I do.</p>
+<section id="selected-work." class="level2">
+<h2 class="anchored" data-anchor-id="selected-work.">Selected work.</h2>
 <div class="cols-3">
-<section id="evaluation-design-audit" class="level3 card-plain">
-<h3 class="anchored" data-anchor-id="evaluation-design-audit">Evaluation design &amp; audit</h3>
-<p>Design AI evaluations that answer the question, with proper sampling, contamination control, and uncertainty on every comparison. Or audit the one you have.</p>
+<section id="shot-selection-in-elite-handball" class="level3 card-plain">
+<h3 class="anchored" data-anchor-id="shot-selection-in-elite-handball">Shot selection in elite handball</h3>
+<p>Sole statistician on a seven-author team across Norway, Iceland, and Sweden. A mixed-effects logistic regression on six seasons of Icelandic top-division data (1,410 games), published in the <em>International Journal of Sports Science &amp; Coaching</em> (2025).</p>
 </section>
-<section id="reliability-of-judgments" class="level3 card-plain">
-<h3 class="anchored" data-anchor-id="reliability-of-judgments">Reliability of judgments</h3>
-<p>Human raters and LLM-as-judge pipelines are measurement instruments. I quantify their dependability and tell you how many judgments a trustworthy verdict needs.</p>
+<section id="making-a-clinical-analysis-defensible" class="level3 card-plain">
+<h3 class="anchored" data-anchor-id="making-a-clinical-analysis-defensible">Making a clinical analysis defensible</h3>
+<p>Advised a multi-modal intervention study in frontotemporal dementia on which analyses its design could support, so the conclusions claimed no more than the data could bear.</p>
 </section>
-<section id="experiments-that-respect-your-budget" class="level3 card-plain">
-<h3 class="anchored" data-anchor-id="experiments-that-respect-your-budget">Experiments that respect your budget</h3>
-<p>When every evaluation run costs money, designed experiments get you more answer per dollar than one-at-a-time testing of prompts, configurations, and models.</p>
-</section>
-</div>
-<p><a href="./consulting.html#statistics-for-ai-systems" class="btn-cta primary" style="margin-top:1.4rem">AI services in detail →</a></p>
+<section id="statistics-that-fit-the-certification" class="level3 card-plain">
+<h3 class="anchored" data-anchor-id="statistics-that-fit-the-certification">Statistics that fit the certification</h3>
+<p>Advised the design of <em>Statistics for Electronics</em> for UFV’s Automation &amp; Robotics program, mapped to what the technologist certification examines.</p>
 </section>
 </div>
-<div class="band">
-<div class="eyebrow">
-<p>Beyond consulting</p>
-</div>
-<section id="research-software-and-teaching." class="level2">
-<h2 class="anchored" data-anchor-id="research-software-and-teaching.">Research, software, and teaching.</h2>
-<div class="cols-3">
-<section id="projects" class="level3 card-plain">
-<h3 class="anchored" data-anchor-id="projects">Projects</h3>
-<p>A live forecasting tool and open-source software: working demonstrations of the tools I build. <a href="./projects.html">Explore →</a></p>
-</section>
-<section id="research" class="level3 card-plain">
-<h3 class="anchored" data-anchor-id="research">Research</h3>
-<p>Published work in experimental design and applied statistics, with an active research program in measurement reliability. <a href="./research.html">Publications →</a></p>
-</section>
-<section id="blog" class="level3 card-plain">
-<h3 class="anchored" data-anchor-id="blog">Blog</h3>
-<p>Short posts on how to design studies, measure reliably, and trust the numbers. <a href="./blog.html">All posts →</a></p>
+<p><a href="./consulting.html#selected-work" class="btn-cta primary" style="margin-top:1.4rem">More on these →</a></p>
 </section>
 </div>
-</section>
+<div class="cred-strip">
+<p>PhD in Statistics, Simon Fraser University (2018) · Associate Professor, University of the Fraser Valley · P.Stat., Statistical Society of Canada · <a href="./about.html">About →</a></p>
 </div>
 <div class="band dark cta-band">
 <div class="eyebrow">
@@ -429,6 +668,7 @@ See what to bring to a first conversation. <span class="go">→</span></a></p>
 <p><a href="mailto:consulting@rckaruna.ca?subject=Statistical%20consulting%20enquiry&amp;body=1.%20The%20question%20I%20am%20trying%20to%20answer%3A%0A%0A%0A2.%20The%20data%20%28planned%2C%20being%20collected%2C%20or%20in%20hand%29%3A%0A%0A%0A3.%20My%20deadline%3A%0A%0A%0A4.%20Who%20will%20use%20the%20result%20%28committee%2C%20journal%2C%20funder%2C%20management%29%3A%0A%0A%0A5.%20Ethics%20board%20or%20grant%20involved%20%28yes%20or%20no%29%3A%0A%0A" class="btn-cta primary">Email me →</a> <a href="./consulting.html#how-an-engagement-works" class="btn-cta ghost-light">How an engagement works</a></p>
 </section>
 </div>
+
 
 
 

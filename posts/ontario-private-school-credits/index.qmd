@@ -2,7 +2,7 @@
 title: "What Ontario's public data say about credit-granting private schools"
 description: "The province's open files describe the sector's shape in detail. They contain no marks, and no count of the credits public-school students earn at private schools."
 date: 2026-11-30
-categories: [education, measurement, open data]
+categories: [public data, education, measurement, open data]
 image: credit-schools-by-delivery.png
 image-alt: "Stacked bar chart of Ontario's 672 credit-granting private schools by delivery mode, split by whether the school appears in the 2014-15 to 2019-20 enrolment files"
 draft: false
