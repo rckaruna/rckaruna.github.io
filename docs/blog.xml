@@ -19,6 +19,161 @@
 <generator>quarto-1.8.27</generator>
 <lastBuildDate>Sun, 06 Dec 2026 08:00:00 GMT</lastBuildDate>
 <item>
+  <title>Rank 501, give or take 250: what BC’s school report card can support</title>
+  <dc:creator>Ruwan C. Karunanayaka</dc:creator>
+  <link>https://rckaruna.ca/posts/school-rank-give-or-take-250/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>In September the Fraser Institute published its 2026 report card on British Columbia’s elementary schools. It rates 1,032 schools from 0 to 10, ranks them, and gives no margin of error. I rebuilt the rating from the ministry’s open data and tested what it can support.</p>
+<section id="the-short-version" class="level2">
+<h2 class="anchored" data-anchor-id="the-short-version">The short version</h2>
+<p>The report card sorts BC elementary schools into strong and weak results dependably. It does not support the precision it prints.</p>
+<ul>
+<li>A one-year rating carries a margin of about one point on the 10-point scale.</li>
+<li>A school ranked 501st of 1,032 could sit anywhere from about 250th to 740th. For half of the schools, the data cannot say whether the school is above or below the middle.</li>
+<li>Two of the eight indicators, worth a fifth of the rating, do not repeat from one year to the next. A quarter of schools are rated without them under a rule the report card does not state.</li>
+<li>About two of every three trend flags are what chance alone produces.</li>
+<li>The report card’s own five-year rating is the better number. I tested it against results it had not seen.</li>
+</ul>
+</section>
+<section id="what-the-report-card-measures" class="level2">
+<h2 class="anchored" data-anchor-id="what-the-report-card-measures">What the report card measures</h2>
+<p>Each year the Fraser Institute rates BC elementary schools from 0 to 10 and ranks them. The <a href="https://www.fraserinstitute.org/sites/default/files/2026-08/british-columbia-elementary-school-rankings-2026.pdf">2026 edition</a> rates 1,032 schools on Foundation Skills Assessment (FSA) results from the 2024/25 school year. Students in grades 4 and 7 write the FSA each autumn.</p>
+<p>The rating combines eight indicators.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Indicator</th>
+<th style="text-align: right;">Weight</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Average score on four tests: grade 4 and grade 7, literacy and numeracy</td>
+<td style="text-align: right;">45%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Share of tests below expectations</td>
+<td style="text-align: right;">25%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Share of tests not written</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Gap between girls and boys, grade 7 literacy</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Gap between girls and boys, grade 7 numeracy</td>
+<td style="text-align: right;">10%</td>
+</tr>
+</tbody>
+</table>
+<p>Each indicator is standardized across schools, weighted, and converted to the 0-to-10 scale. Ratings are printed to one decimal and ranks to the unit. The report card gives no margin of error for either.</p>
+<p>Two facts about the inputs matter for everything below. The median school has 35 students writing each test. And every year the grade 4 and grade 7 classes are different children.</p>
+</section>
+<section id="as-a-broad-guide-the-rating-holds" class="level2">
+<h2 class="anchored" data-anchor-id="as-a-broad-guide-the-rating-holds">As a broad guide, the rating holds</h2>
+<p>The same schools get similar ratings a year apart. Across about 720 schools with grade 4 and grade 7 results, one year’s rating and the next have a correlation of 0.87.</p>
+<p>Lasting differences between schools account for 86% of the variation in a one-year composite of the four average scores. A parent who reads “top fifth” or “bottom fifth” is reading something real.</p>
+<p>I rebuilt the rating from the ministry’s open data to run these tests. Where every indicator can be rebuilt, the rebuilt rating is within 0.17 points of the published one. The claim that the rankings are mostly noise does not hold, and I do not make it.</p>
+</section>
+<section id="the-margin-on-a-rating-and-on-a-rank" class="level2">
+<h2 class="anchored" data-anchor-id="the-margin-on-a-rating-and-on-a-rank">The margin on a rating and on a rank</h2>
+<p>A one-year rating has a 95% margin of about one point. The margin is 0.7 for the largest tenth of schools and 1.6 for the smallest tenth. It describes where the school’s long-run rating could sit once this year’s particular classes are set aside.</p>
+<p>One point is a long way in the middle of the table. Between ratings of 5.0 and 7.0 the report card packs about 25 schools into each tenth of a point. A school rated 6.0 is ranked 501st, and one margin either side runs from about 250th to 740th.</p>
+<p><img src="https://rckaruna.ca/posts/school-rank-give-or-take-250/fig-rank-intervals.png" class="img-fluid" alt="For each of 756 schools, a vertical line shows the 95% interval for its long-run rank against the rank it was given. The lines are short at the top and bottom of the table and span hundreds of places in the middle."></p>
+<p>For 49% of schools the interval includes the midpoint of the table. Two mid-table schools need to be about 1.1 rating points apart before their order is 90% sure. Among the 756 schools I could test, that is 150 to 200 places.</p>
+<p>The year-to-year record agrees. Half of the schools moved by half a point or more from one year to the next, and one in four moved more than 110 places.</p>
+<p>I checked the margins on 2025/26 results, which the ministry published after the report card came out. Intervals built to cover 95% of schools covered 92%, so the margins are, if anything, slightly too narrow.</p>
+</section>
+<section id="class-size-sets-the-margin" class="level2">
+<h2 class="anchored" data-anchor-id="class-size-sets-the-margin">Class size sets the margin</h2>
+<p>The margin depends on class size and on little else. Dependability is the share of the differences between schools that would still be there with another year’s classes. It is 0.82 for a rating built on 15 students per test, 0.91 at 35 students, and 0.96 at 80.</p>
+<p><img src="https://rckaruna.ca/posts/school-rank-give-or-take-250/fig-class-size.png" class="img-fluid" alt="Dependability of a school's composite score rises with the number of students writing each test, from about 0.75 at 10 students to 0.95 at 100 for one year of results; a five-year average is above 0.93 at every size."></p>
+<p>A class is also less informative than its size suggests. If each class were a random draw of children, 35 students would produce a known amount of noise. The observed noise is 2.3 times that. Children in one class share a teacher and a room.</p>
+<p>Among public schools alone the ranking is weaker, because the spread between schools is narrower. For 59% of public schools the interval includes the midpoint.</p>
+</section>
+<section id="two-indicators-that-add-scatter" class="level2">
+<h2 class="anchored" data-anchor-id="two-indicators-that-add-scatter">Two indicators that add scatter</h2>
+<p>Two of the eight indicators are gender gaps: the difference between girls’ and boys’ average scores in grade 7 literacy and in grade 7 numeracy. A smaller gap rates higher, whichever sex is ahead. Together they carry 20% of the rating.</p>
+<p>The <a href="https://www.fraserinstitute.org/sites/default/files/bc-elementary-school-rankings-2023-15551.pdf">2023 edition</a> printed each school’s gap for five years, so the indicator can be checked against itself. Across 740 pairs of consecutive years in 124 schools, the correlation between a school’s gap and its gap the next year is 0.03. The sex that is ahead changes from one year to the next in 38% of cases.</p>
+<p><img src="https://rckaruna.ca/posts/school-rank-give-or-take-250/fig-gender-gap.png" class="img-fluid" alt="Two scatter plots, numeracy and reading or literacy. Each point is one school's grade 7 gender gap in one year against its gap the next year. The points form a round cloud with no slope."></p>
+<p>The reason is arithmetic. A class of 25 is about 12 girls and 13 boys. The difference between two averages that small has a standard error of about 36 points, and the typical printed gap is about 30.</p>
+<p>Small schools get no gap at all. Matched to ministry data, a gap was calculated in none of 35 schools with 19 or fewer grade 7 students writing, and in 63 of 67 schools with 30 or more. The pattern fits a rule of at least 10 girls and 10 boys. Neither edition I read states the rule. About a quarter of schools with both grades are rated on six indicators, and the rest on eight.</p>
+<p>Just above the line the ratings scatter most. For schools with 23 to 29 grade 7 writers, the published rating differs from the rating without the gender gaps by about half a point, up or down. A second random sample of 43 schools gave the same result.</p>
+<p><img src="https://rckaruna.ca/posts/school-rank-give-or-take-250/fig-gender-gap-class-size.png" class="img-fluid" alt="Published rating minus the rating rebuilt without the gender-gap indicators, against the number of grade 7 writers, for 194 schools. Below 23 writers the points sit close to zero. From 23 to 29 writers they spread to a point above and below."></p>
+</section>
+<section id="is-the-school-improving" class="level2">
+<h2 class="anchored" data-anchor-id="is-the-school-improving">Is the school improving?</h2>
+<p>The report card marks schools whose results trend up or down over five years, and its news releases name the fastest-improving schools. I tested change against 2025/26.</p>
+<p>A one-year change says nothing about the next. Changes over periods that share no year have correlations of -0.08, -0.10, and +0.11.</p>
+<p>Longer changes hold in part. Of a school’s change from 2021/22 to 2024/25, 67% was still there in 2025/26. About a third of the differences between schools in three-year change are lasting, and the rest belong to one unusual year.</p>
+<p>Bad years are more extreme than good ones. The tenth of schools with the largest declines recovered 0.7 of 1.7 points within a year. A large improvement is often a recovery from one bad base year.</p>
+<p><img src="https://rckaruna.ca/posts/school-rank-give-or-take-250/fig-improvers.png" class="img-fluid" alt="Average rating by year for three groups of schools. The most improved tenth rises from 4.4 to 6.2 and then slips to 5.8. The most declined tenth falls from 6.2 to 4.5 and then recovers to 5.2. Other schools stay near 6.3."></p>
+<p>Trend flags inherit the problem. A five-year trend tested at 90% confidence flags 15.2% of schools. Shuffle each school’s years, which removes any trend, and 10.1% are still flagged. About two of every three flags are chance.</p>
+<p>The five schools named in recent news releases held their level in the year after. I found no sign that a named school falls back at once.</p>
+</section>
+<section id="a-third-of-the-table-is-rated-on-two-schools" class="level2">
+<h2 class="anchored" data-anchor-id="a-third-of-the-table-is-rated-on-two-schools">A third of the table is rated on two schools</h2>
+<p>Of the 1,032 schools, 330 end before grade 7. The report card attributes to each of them the grade 7 results of its former grade 4 students, from ministry data that are not public. Those results were earned at another school, three years later.</p>
+<p>I could not rebuild these ratings, so nothing above has been tested for them. For 39 sampled schools, a rating built on the school’s own grade 4 results differed from the published rating by about 0.9 points. Parents of children in these schools should know that the number describes two schools.</p>
+</section>
+<section id="what-to-read-instead" class="level2">
+<h2 class="anchored" data-anchor-id="what-to-read-instead">What to read instead</h2>
+<p>The report card prints a five-year rating beside the one-year rating. The five-year rating is the better number, and the claim can be tested with the report card’s own figures.</p>
+<p>For 127 sampled schools I took both printed ratings and compared them with 2025/26 results, which neither had seen. The five-year rating predicted 2025/26 with a correlation of 0.89, and the one-year rating with 0.85. With both in one model the five-year rating carried three times the weight.</p>
+<p>Three rules follow for a parent.</p>
+<ol type="1">
+<li>Read the five-year rating before the one-year rating, and the rating before the rank.</li>
+<li>Treat schools within a point of each other as tied.</li>
+<li>Treat a one-year change, a trend arrow, and a “fastest-improving” label as weak evidence.</li>
+</ol>
+</section>
+<section id="what-this-analysis-cannot-say" class="level2">
+<h2 class="anchored" data-anchor-id="what-this-analysis-cannot-say">What this analysis cannot say</h2>
+<ul>
+<li>The rating measures results, not what a school adds. Nothing here separates a school’s teaching from the children it enrols.</li>
+<li>I rebuilt six of the eight indicators. For schools rated on eight, my margins leave out the gender gaps and are a little too narrow.</li>
+<li>Published ratings for 238 schools were read from the report card by a text reader. They pass a consistency check that a single misread would fail 99% of the time. I have not checked each one by eye.</li>
+<li>The printed gender gaps come from 164 schools in three stretches of the 2023 tables, all in the Lower Mainland. They are not a random sample of the province.</li>
+<li>My window for change starts in 2021/22, a year later than the report card’s. The FSA was redesigned that year, and the ministry treats results from then on as a new series.</li>
+<li>The rule of 10 girls and 10 boys is inferred from which schools have a gap. The Fraser Institute may state it somewhere I did not read.</li>
+</ul>
+</section>
+<section id="data-method-and-code" class="level2">
+<h2 class="anchored" data-anchor-id="data-method-and-code">Data, method, and code</h2>
+<p><strong>Data.</strong> FSA school results for 2021/22 to 2025/26 from the <a href="https://catalogue.data.gov.bc.ca/dataset/5554165d-e365-422f-bf85-4f6e4c9167dc">BC Data Catalogue</a>, under the Open Government Licence. Published ratings and gender gaps from the Fraser Institute’s <a href="https://www.fraserinstitute.org/sites/default/files/2026-08/british-columbia-elementary-school-rankings-2026.pdf">2026</a> and <a href="https://www.fraserinstitute.org/sites/default/files/bc-elementary-school-rankings-2023-15551.pdf">2023</a> report cards.</p>
+<p><strong>Method.</strong> I rebuilt the rating for 756 schools with grade 4 and grade 7 results and checked it against 238 published ratings. Year-specific variance comes from one-year changes in the same school, modelled as a function of class size. Margins and rank intervals follow from that model and were tested on 2025/26, a year the model had not seen. The effect of the gender-gap indicators comes from published ratings sampled at random by class size, with a second sample drawn to replicate the first result. Every headline number was recomputed independently in Python.</p>
+<p><strong>Earlier work.</strong> This is not the first analysis of its kind. Kane and Staiger (2002) made the general case for school accountability measures, and Goldstein and Spiegelhalter (1996) for league tables. What is added here is current BC data, a margin for each school, tests on a held-out year, and the report card’s own printed numbers turned on its indicators.</p>
+<p><strong>Code.</strong> The R scripts, the data files, and a table of intervals for each of the 756 schools are available on request: consulting@rckaruna.ca.</p>
+<section id="references" class="level3">
+<h3 class="anchored" data-anchor-id="references">References</h3>
+<p>Goldstein, H., and Spiegelhalter, D. J. (1996). League tables and their limitations: statistical issues in comparisons of institutional performance. <em>Journal of the Royal Statistical Society, Series A</em>, 159(3), 385-443.</p>
+<p>Kane, T. J., and Staiger, D. O. (2002). The promise and pitfalls of using imprecise school accountability measures. <em>Journal of Economic Perspectives</em>, 16(4), 91-114.</p>
+
+
+</section>
+</section>
+
+ ]]></description>
+  <category>public data</category>
+  <category>education</category>
+  <category>measurement</category>
+  <category>methodology</category>
+  <guid>https://rckaruna.ca/posts/school-rank-give-or-take-250/</guid>
+  <pubDate>Sun, 06 Dec 2026 08:00:00 GMT</pubDate>
+  <media:content url="https://rckaruna.ca/posts/school-rank-give-or-take-250/fig-rank-intervals.png" medium="image" type="image/png" height="112" width="144"/>
+</item>
+<item>
   <title>A record wait, or sampling noise? What 909 survey responses can support</title>
   <dc:creator>Ruwan C. Karunanayaka</dc:creator>
   <link>https://rckaruna.ca/posts/record-wait-or-noise/</link>
@@ -2096,44 +2251,6 @@ font-style: inherit;">VarCorr</span>(fit)</span></code></pre></div></div>
   <category>cricket</category>
   <category>measurement</category>
   <guid>https://rckaruna.ca/posts/batting-average-reliability/</guid>
-  <pubDate>Wed, 19 Aug 2026 07:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Testing one thing at a time is costing you</title>
-  <dc:creator>Ruwan C. Karunanayaka</dc:creator>
-  <link>https://rckaruna.ca/posts/ofat-vs-factorial/</link>
-  <description><![CDATA[ 
-
-
-
-
-<p>Picture a team tuning a process — a reactor, a coating line, a recipe, a web page. Three settings might matter: temperature, time, concentration. The careful-sounding plan: hold everything constant, change temperature, observe. Reset, change time, observe. Reset, change concentration, observe. One factor at a time, so you “know what caused what.”</p>
-<p>It feels rigorous. It’s actually the expensive way to learn less. This has been known since R. A. Fisher was designing agricultural experiments in the 1920s, and it still surprises people every time the arithmetic is laid out.</p>
-<section id="the-same-eight-runs-spent-two-ways" class="level2">
-<h2 class="anchored" data-anchor-id="the-same-eight-runs-spent-two-ways">The same eight runs, spent two ways</h2>
-<p>Give both strategies an identical budget: eight experimental runs, three factors, each at two levels (low/high).</p>
-<p><strong>One-factor-at-a-time (OFAT):</strong> four distinct conditions — a baseline plus one change per factor — run twice each to get some replication. Each factor’s effect is estimated by comparing two runs against two runs. Four of the eight runs sit in the baseline doing bookkeeping.</p>
-<p><strong>Factorial:</strong> run all <img src="https://latex.codecogs.com/png.latex?2%5E3%20=%208"> combinations once. Here’s the part that looks like an accounting trick and isn’t: <em>every run participates in every estimate.</em> The temperature effect is the average of the four high-temperature runs minus the average of the four low-temperature runs — and the same eight runs, regrouped, estimate the time effect and the concentration effect too. Statisticians call it hidden replication.</p>
-<p>The consequence is quantifiable: with the same eight runs, the factorial’s effect estimates have <strong>half the variance</strong> of the OFAT estimates. Same budget, twice the precision, on every factor at once — and the gap widens as factors are added.</p>
-</section>
-<section id="the-bigger-problem-interactions" class="level2">
-<h2 class="anchored" data-anchor-id="the-bigger-problem-interactions">The bigger problem: interactions</h2>
-<p>Precision is the smaller half of the argument. OFAT’s structural flaw is that it <em>cannot see interactions</em> — cases where the effect of one factor depends on the level of another. Suppose higher temperature helps at short times but hurts at long ones. OFAT tested temperature only at the baseline time, found “temperature helps,” and locked in a conclusion that’s wrong across half the operating range. Worse, OFAT’s endpoint depends on the path: change the factors in a different order and you can walk to a different “optimum,” because each step is conditioned on wherever the previous steps left you.</p>
-<p>The factorial estimates the interactions from the same eight runs — no extra budget. In real processes, interactions aren’t the exception; they’re routinely where the actual optimum hides.</p>
-</section>
-<section id="but-i-have-ten-factors" class="level2">
-<h2 class="anchored" data-anchor-id="but-i-have-ten-factors">“But I have ten factors”</h2>
-<p>The objection writes itself: <img src="https://latex.codecogs.com/png.latex?2%5E%7B10%7D"> is 1,024 runs. This is precisely what <strong>fractional factorial designs</strong> are for — carefully chosen subsets that screen many factors in few runs. Seven factors in eight runs is a standard screening design; the price is that some effects share estimates (aliasing), and the craft is choosing a fraction whose ambiguities fall on effects you’re prepared to assume away. Sorting the handful of factors that matter from the many that don’t is usually the highest-value experiment a team ever runs — then a focused follow-up study optimizes the survivors.</p>
-<p>The through-line: the runs are the expensive part, whether each one is a day of reactor time or a week of user traffic. Design is how you make each run answer several questions at once.</p>
-<p><em>Designing experiments — factorial, fractional-factorial, and screening studies for product, process, and lab work — is a core part of my <a href="../../consulting.html">consulting practice</a>. The best time to involve a statistician is before the first run.</em></p>
-
-
-</section>
-
- ]]></description>
-  <category>methodology</category>
-  <category>design of experiments</category>
-  <guid>https://rckaruna.ca/posts/ofat-vs-factorial/</guid>
   <pubDate>Wed, 19 Aug 2026 07:00:00 GMT</pubDate>
 </item>
 </channel>

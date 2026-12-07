@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.27">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Ruwan C. Karunanayaka">
+<meta name="dcterms.date" content="2026-12-06">
+<meta name="description" content="The Fraser Institute ranks 1,032 BC elementary schools to the unit and prints no margin of error. I rebuilt the rating from open data and tested it against results it had not seen.">
+
+<title>Rank 501, give or take 250: what BC’s school report card can support – Ruwan C. Karunanayaka</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<link href="../../assets/favicon.png" rel="icon" type="image/png">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-72ed6bc24164debcbbe5ff6fce37c57a.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-63b1688afece6b837bb95bcfc5910d4b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<script>
+window.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll("a[href^='http']").forEach(function (a) {
+    if (a.hostname && a.hostname !== window.location.hostname) {
+      a.setAttribute("target", "_blank");
+      a.setAttribute("rel", "noopener");
+    }
+  });
+  // Conversion events: contact intent
+  function track(name) {
+    if (window.goatcounter && window.goatcounter.count) {
+      window.goatcounter.count({ path: name, title: name, event: true });
+    }
+  }
+  document.querySelectorAll("a[href^='mailto:']").forEach(function (a) {
+    a.addEventListener("click", function () { track("contact-email-click"); });
+  });
+  var c = document.getElementById("copyEmail");
+  if (c) { c.addEventListener("click", function () { track("contact-copy-address"); }); }
+});
+</script>
+<script data-goatcounter="https://rckaruna.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://rckaruna.ca/#person",
+      "name": "Ruwan C. Karunanayaka",
+      "jobTitle": "Associate Professor of Statistics; Statistical Consultant",
+      "honorificSuffix": "Ph.D., P.Stat.",
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "name": "P.Stat. (Professional Statistician)",
+        "credentialCategory": "Professional accreditation",
+        "recognizedBy": { "@type": "Organization", "name": "Statistical Society of Canada" }
+      },
+      "worksFor": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of the Fraser Valley"
+      },
+      "alumniOf": [
+        { "@type": "CollegeOrUniversity", "name": "Simon Fraser University" },
+        { "@type": "CollegeOrUniversity", "name": "Sam Houston State University" },
+        { "@type": "CollegeOrUniversity", "name": "University of Kelaniya" }
+      ],
+      "url": "https://rckaruna.ca",
+      "image": "https://rckaruna.ca/assets/ruwan.jpg",
+      "email": "mailto:consulting@rckaruna.ca",
+      "sameAs": [
+        "https://orcid.org/0009-0008-2459-1569",
+        "https://github.com/rckaruna",
+        "https://www.linkedin.com/in/rckaruna",
+        "https://www.researchgate.net/profile/Ruwan-Karunanayaka"
+      ],
+      "knowsAbout": [
+        "statistical consulting",
+        "design of experiments",
+        "generalizability theory",
+        "measurement reliability",
+        "sample size and power analysis",
+        "AI evaluation",
+        "sports analytics",
+        "R programming"
+      ]
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://rckaruna.ca/#service",
+      "name": "Ruwan C. Karunanayaka, Statistical Consulting",
+      "founder": { "@id": "https://rckaruna.ca/#person" },
+      "url": "https://rckaruna.ca/consulting.html",
+      "description": "Statistical consulting: experimental design, sample size and power, mixed models, measurement reliability, AI and machine-learning evaluation audits, and interactive dashboards.",
+      "areaServed": [
+        { "@type": "AdministrativeArea", "name": "British Columbia" },
+        { "@type": "Country", "name": "Canada" },
+        { "@type": "Place", "name": "Remote / Worldwide" }
+      ]
+    }
+  ]
+}
+</script>
+
+
+<meta property="og:title" content="Rank 501, give or take 250: what BC’s school report card can support – Ruwan C. Karunanayaka">
+<meta property="og:description" content="The Fraser Institute ranks 1,032 BC elementary schools to the unit and prints no margin of error. I rebuilt the rating from open data and tested it against results it had not seen.">
+<meta property="og:image" content="https://rckaruna.ca/posts/school-rank-give-or-take-250/fig-rank-intervals.png">
+<meta property="og:site_name" content="Ruwan C. Karunanayaka">
+<meta property="og:image:height" content="1240">
+<meta property="og:image:width" content="1600">
+<meta name="twitter:title" content="Rank 501, give or take 250: what BC’s school report card can support – Ruwan C. Karunanayaka">
+<meta name="twitter:description" content="The Fraser Institute ranks 1,032 BC elementary schools to the unit and prints no margin of error. I rebuilt the rating from open data and tested it against results it had not seen.">
+<meta name="twitter:image" content="https://rckaruna.ca/posts/school-rank-give-or-take-250/fig-rank-intervals.png">
+<meta name="twitter:image-height" content="1240">
+<meta name="twitter:image-width" content="1600">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://rckaruna.ca/posts/school-rank-give-or-take-250/">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">Ruwan C. Karunanayaka, Ph.D., P.Stat.</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-consulting" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Consulting</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-consulting">    
+        <li>
+    <a class="dropdown-item" href="../../consulting.html">
+ <span class="dropdown-text">Consulting overview</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
+    <a class="dropdown-item" href="../../for/graduate-students-and-faculty.html">
+ <span class="dropdown-text">Graduate students and faculty</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../for/health-researchers.html">
+ <span class="dropdown-text">Health researchers</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../for/engineering-and-manufacturing.html">
+ <span class="dropdown-text">Engineering and manufacturing</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../for/sports-organizations.html">
+ <span class="dropdown-text">Sports organizations</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../for/ai-and-product-teams.html">
+ <span class="dropdown-text">AI and product teams</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
+    <a class="dropdown-item" href="../../preparing.html">
+ <span class="dropdown-text">Preparing for a consultation</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../../blog.html"> 
+<span class="menu-text">Blog</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../projects.html"> 
+<span class="menu-text">Projects</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-about" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">About</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-about">    
+        <li>
+    <a class="dropdown-item" href="../../about.html">
+ <span class="dropdown-text">About me</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
+    <a class="dropdown-item" href="../../research.html">
+ <span class="dropdown-text">Research</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../teaching.html">
+ <span class="dropdown-text">Teaching</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../contact.html"> 
+<span class="menu-text">Contact</span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/rckaruna"> <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#the-short-version" id="toc-the-short-version" class="nav-link active" data-scroll-target="#the-short-version">The short version</a></li>
+  <li><a href="#what-the-report-card-measures" id="toc-what-the-report-card-measures" class="nav-link" data-scroll-target="#what-the-report-card-measures">What the report card measures</a></li>
+  <li><a href="#as-a-broad-guide-the-rating-holds" id="toc-as-a-broad-guide-the-rating-holds" class="nav-link" data-scroll-target="#as-a-broad-guide-the-rating-holds">As a broad guide, the rating holds</a></li>
+  <li><a href="#the-margin-on-a-rating-and-on-a-rank" id="toc-the-margin-on-a-rating-and-on-a-rank" class="nav-link" data-scroll-target="#the-margin-on-a-rating-and-on-a-rank">The margin on a rating and on a rank</a></li>
+  <li><a href="#class-size-sets-the-margin" id="toc-class-size-sets-the-margin" class="nav-link" data-scroll-target="#class-size-sets-the-margin">Class size sets the margin</a></li>
+  <li><a href="#two-indicators-that-add-scatter" id="toc-two-indicators-that-add-scatter" class="nav-link" data-scroll-target="#two-indicators-that-add-scatter">Two indicators that add scatter</a></li>
+  <li><a href="#is-the-school-improving" id="toc-is-the-school-improving" class="nav-link" data-scroll-target="#is-the-school-improving">Is the school improving?</a></li>
+  <li><a href="#a-third-of-the-table-is-rated-on-two-schools" id="toc-a-third-of-the-table-is-rated-on-two-schools" class="nav-link" data-scroll-target="#a-third-of-the-table-is-rated-on-two-schools">A third of the table is rated on two schools</a></li>
+  <li><a href="#what-to-read-instead" id="toc-what-to-read-instead" class="nav-link" data-scroll-target="#what-to-read-instead">What to read instead</a></li>
+  <li><a href="#what-this-analysis-cannot-say" id="toc-what-this-analysis-cannot-say" class="nav-link" data-scroll-target="#what-this-analysis-cannot-say">What this analysis cannot say</a></li>
+  <li><a href="#data-method-and-code" id="toc-data-method-and-code" class="nav-link" data-scroll-target="#data-method-and-code">Data, method, and code</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Rank 501, give or take 250: what BC’s school report card can support</h1>
+  <div class="quarto-categories">
+    <div class="quarto-category">public data</div>
+    <div class="quarto-category">education</div>
+    <div class="quarto-category">measurement</div>
+    <div class="quarto-category">methodology</div>
+  </div>
+  </div>
+
+<div>
+  <div class="description">
+    The Fraser Institute ranks 1,032 BC elementary schools to the unit and prints no margin of error. I rebuilt the rating from open data and tested it against results it had not seen.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Ruwan C. Karunanayaka </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">December 6, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>In September the Fraser Institute published its 2026 report card on British Columbia’s elementary schools. It rates 1,032 schools from 0 to 10, ranks them, and gives no margin of error. I rebuilt the rating from the ministry’s open data and tested what it can support.</p>
+<section id="the-short-version" class="level2">
+<h2 class="anchored" data-anchor-id="the-short-version">The short version</h2>
+<p>The report card sorts BC elementary schools into strong and weak results dependably. It does not support the precision it prints.</p>
+<ul>
+<li>A one-year rating carries a margin of about one point on the 10-point scale.</li>
+<li>A school ranked 501st of 1,032 could sit anywhere from about 250th to 740th. For half of the schools, the data cannot say whether the school is above or below the middle.</li>
+<li>Two of the eight indicators, worth a fifth of the rating, do not repeat from one year to the next. A quarter of schools are rated without them under a rule the report card does not state.</li>
+<li>About two of every three trend flags are what chance alone produces.</li>
+<li>The report card’s own five-year rating is the better number. I tested it against results it had not seen.</li>
+</ul>
+</section>
+<section id="what-the-report-card-measures" class="level2">
+<h2 class="anchored" data-anchor-id="what-the-report-card-measures">What the report card measures</h2>
+<p>Each year the Fraser Institute rates BC elementary schools from 0 to 10 and ranks them. The <a href="https://www.fraserinstitute.org/sites/default/files/2026-08/british-columbia-elementary-school-rankings-2026.pdf">2026 edition</a> rates 1,032 schools on Foundation Skills Assessment (FSA) results from the 2024/25 school year. Students in grades 4 and 7 write the FSA each autumn.</p>
+<p>The rating combines eight indicators.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Indicator</th>
+<th style="text-align: right;">Weight</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Average score on four tests: grade 4 and grade 7, literacy and numeracy</td>
+<td style="text-align: right;">45%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Share of tests below expectations</td>
+<td style="text-align: right;">25%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Share of tests not written</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Gap between girls and boys, grade 7 literacy</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Gap between girls and boys, grade 7 numeracy</td>
+<td style="text-align: right;">10%</td>
+</tr>
+</tbody>
+</table>
+<p>Each indicator is standardized across schools, weighted, and converted to the 0-to-10 scale. Ratings are printed to one decimal and ranks to the unit. The report card gives no margin of error for either.</p>
+<p>Two facts about the inputs matter for everything below. The median school has 35 students writing each test. And every year the grade 4 and grade 7 classes are different children.</p>
+</section>
+<section id="as-a-broad-guide-the-rating-holds" class="level2">
+<h2 class="anchored" data-anchor-id="as-a-broad-guide-the-rating-holds">As a broad guide, the rating holds</h2>
+<p>The same schools get similar ratings a year apart. Across about 720 schools with grade 4 and grade 7 results, one year’s rating and the next have a correlation of 0.87.</p>
+<p>Lasting differences between schools account for 86% of the variation in a one-year composite of the four average scores. A parent who reads “top fifth” or “bottom fifth” is reading something real.</p>
+<p>I rebuilt the rating from the ministry’s open data to run these tests. Where every indicator can be rebuilt, the rebuilt rating is within 0.17 points of the published one. The claim that the rankings are mostly noise does not hold, and I do not make it.</p>
+</section>
+<section id="the-margin-on-a-rating-and-on-a-rank" class="level2">
+<h2 class="anchored" data-anchor-id="the-margin-on-a-rating-and-on-a-rank">The margin on a rating and on a rank</h2>
+<p>A one-year rating has a 95% margin of about one point. The margin is 0.7 for the largest tenth of schools and 1.6 for the smallest tenth. It describes where the school’s long-run rating could sit once this year’s particular classes are set aside.</p>
+<p>One point is a long way in the middle of the table. Between ratings of 5.0 and 7.0 the report card packs about 25 schools into each tenth of a point. A school rated 6.0 is ranked 501st, and one margin either side runs from about 250th to 740th.</p>
+<p><img src="fig-rank-intervals.png" class="img-fluid" alt="For each of 756 schools, a vertical line shows the 95% interval for its long-run rank against the rank it was given. The lines are short at the top and bottom of the table and span hundreds of places in the middle."></p>
+<p>For 49% of schools the interval includes the midpoint of the table. Two mid-table schools need to be about 1.1 rating points apart before their order is 90% sure. Among the 756 schools I could test, that is 150 to 200 places.</p>
+<p>The year-to-year record agrees. Half of the schools moved by half a point or more from one year to the next, and one in four moved more than 110 places.</p>
+<p>I checked the margins on 2025/26 results, which the ministry published after the report card came out. Intervals built to cover 95% of schools covered 92%, so the margins are, if anything, slightly too narrow.</p>
+</section>
+<section id="class-size-sets-the-margin" class="level2">
+<h2 class="anchored" data-anchor-id="class-size-sets-the-margin">Class size sets the margin</h2>
+<p>The margin depends on class size and on little else. Dependability is the share of the differences between schools that would still be there with another year’s classes. It is 0.82 for a rating built on 15 students per test, 0.91 at 35 students, and 0.96 at 80.</p>
+<p><img src="fig-class-size.png" class="img-fluid" alt="Dependability of a school's composite score rises with the number of students writing each test, from about 0.75 at 10 students to 0.95 at 100 for one year of results; a five-year average is above 0.93 at every size."></p>
+<p>A class is also less informative than its size suggests. If each class were a random draw of children, 35 students would produce a known amount of noise. The observed noise is 2.3 times that. Children in one class share a teacher and a room.</p>
+<p>Among public schools alone the ranking is weaker, because the spread between schools is narrower. For 59% of public schools the interval includes the midpoint.</p>
+</section>
+<section id="two-indicators-that-add-scatter" class="level2">
+<h2 class="anchored" data-anchor-id="two-indicators-that-add-scatter">Two indicators that add scatter</h2>
+<p>Two of the eight indicators are gender gaps: the difference between girls’ and boys’ average scores in grade 7 literacy and in grade 7 numeracy. A smaller gap rates higher, whichever sex is ahead. Together they carry 20% of the rating.</p>
+<p>The <a href="https://www.fraserinstitute.org/sites/default/files/bc-elementary-school-rankings-2023-15551.pdf">2023 edition</a> printed each school’s gap for five years, so the indicator can be checked against itself. Across 740 pairs of consecutive years in 124 schools, the correlation between a school’s gap and its gap the next year is 0.03. The sex that is ahead changes from one year to the next in 38% of cases.</p>
+<p><img src="fig-gender-gap.png" class="img-fluid" alt="Two scatter plots, numeracy and reading or literacy. Each point is one school's grade 7 gender gap in one year against its gap the next year. The points form a round cloud with no slope."></p>
+<p>The reason is arithmetic. A class of 25 is about 12 girls and 13 boys. The difference between two averages that small has a standard error of about 36 points, and the typical printed gap is about 30.</p>
+<p>Small schools get no gap at all. Matched to ministry data, a gap was calculated in none of 35 schools with 19 or fewer grade 7 students writing, and in 63 of 67 schools with 30 or more. The pattern fits a rule of at least 10 girls and 10 boys. Neither edition I read states the rule. About a quarter of schools with both grades are rated on six indicators, and the rest on eight.</p>
+<p>Just above the line the ratings scatter most. For schools with 23 to 29 grade 7 writers, the published rating differs from the rating without the gender gaps by about half a point, up or down. A second random sample of 43 schools gave the same result.</p>
+<p><img src="fig-gender-gap-class-size.png" class="img-fluid" alt="Published rating minus the rating rebuilt without the gender-gap indicators, against the number of grade 7 writers, for 194 schools. Below 23 writers the points sit close to zero. From 23 to 29 writers they spread to a point above and below."></p>
+</section>
+<section id="is-the-school-improving" class="level2">
+<h2 class="anchored" data-anchor-id="is-the-school-improving">Is the school improving?</h2>
+<p>The report card marks schools whose results trend up or down over five years, and its news releases name the fastest-improving schools. I tested change against 2025/26.</p>
+<p>A one-year change says nothing about the next. Changes over periods that share no year have correlations of -0.08, -0.10, and +0.11.</p>
+<p>Longer changes hold in part. Of a school’s change from 2021/22 to 2024/25, 67% was still there in 2025/26. About a third of the differences between schools in three-year change are lasting, and the rest belong to one unusual year.</p>
+<p>Bad years are more extreme than good ones. The tenth of schools with the largest declines recovered 0.7 of 1.7 points within a year. A large improvement is often a recovery from one bad base year.</p>
+<p><img src="fig-improvers.png" class="img-fluid" alt="Average rating by year for three groups of schools. The most improved tenth rises from 4.4 to 6.2 and then slips to 5.8. The most declined tenth falls from 6.2 to 4.5 and then recovers to 5.2. Other schools stay near 6.3."></p>
+<p>Trend flags inherit the problem. A five-year trend tested at 90% confidence flags 15.2% of schools. Shuffle each school’s years, which removes any trend, and 10.1% are still flagged. About two of every three flags are chance.</p>
+<p>The five schools named in recent news releases held their level in the year after. I found no sign that a named school falls back at once.</p>
+</section>
+<section id="a-third-of-the-table-is-rated-on-two-schools" class="level2">
+<h2 class="anchored" data-anchor-id="a-third-of-the-table-is-rated-on-two-schools">A third of the table is rated on two schools</h2>
+<p>Of the 1,032 schools, 330 end before grade 7. The report card attributes to each of them the grade 7 results of its former grade 4 students, from ministry data that are not public. Those results were earned at another school, three years later.</p>
+<p>I could not rebuild these ratings, so nothing above has been tested for them. For 39 sampled schools, a rating built on the school’s own grade 4 results differed from the published rating by about 0.9 points. Parents of children in these schools should know that the number describes two schools.</p>
+</section>
+<section id="what-to-read-instead" class="level2">
+<h2 class="anchored" data-anchor-id="what-to-read-instead">What to read instead</h2>
+<p>The report card prints a five-year rating beside the one-year rating. The five-year rating is the better number, and the claim can be tested with the report card’s own figures.</p>
+<p>For 127 sampled schools I took both printed ratings and compared them with 2025/26 results, which neither had seen. The five-year rating predicted 2025/26 with a correlation of 0.89, and the one-year rating with 0.85. With both in one model the five-year rating carried three times the weight.</p>
+<p>Three rules follow for a parent.</p>
+<ol type="1">
+<li>Read the five-year rating before the one-year rating, and the rating before the rank.</li>
+<li>Treat schools within a point of each other as tied.</li>
+<li>Treat a one-year change, a trend arrow, and a “fastest-improving” label as weak evidence.</li>
+</ol>
+</section>
+<section id="what-this-analysis-cannot-say" class="level2">
+<h2 class="anchored" data-anchor-id="what-this-analysis-cannot-say">What this analysis cannot say</h2>
+<ul>
+<li>The rating measures results, not what a school adds. Nothing here separates a school’s teaching from the children it enrols.</li>
+<li>I rebuilt six of the eight indicators. For schools rated on eight, my margins leave out the gender gaps and are a little too narrow.</li>
+<li>Published ratings for 238 schools were read from the report card by a text reader. They pass a consistency check that a single misread would fail 99% of the time. I have not checked each one by eye.</li>
+<li>The printed gender gaps come from 164 schools in three stretches of the 2023 tables, all in the Lower Mainland. They are not a random sample of the province.</li>
+<li>My window for change starts in 2021/22, a year later than the report card’s. The FSA was redesigned that year, and the ministry treats results from then on as a new series.</li>
+<li>The rule of 10 girls and 10 boys is inferred from which schools have a gap. The Fraser Institute may state it somewhere I did not read.</li>
+</ul>
+</section>
+<section id="data-method-and-code" class="level2">
+<h2 class="anchored" data-anchor-id="data-method-and-code">Data, method, and code</h2>
+<p><strong>Data.</strong> FSA school results for 2021/22 to 2025/26 from the <a href="https://catalogue.data.gov.bc.ca/dataset/5554165d-e365-422f-bf85-4f6e4c9167dc">BC Data Catalogue</a>, under the Open Government Licence. Published ratings and gender gaps from the Fraser Institute’s <a href="https://www.fraserinstitute.org/sites/default/files/2026-08/british-columbia-elementary-school-rankings-2026.pdf">2026</a> and <a href="https://www.fraserinstitute.org/sites/default/files/bc-elementary-school-rankings-2023-15551.pdf">2023</a> report cards.</p>
+<p><strong>Method.</strong> I rebuilt the rating for 756 schools with grade 4 and grade 7 results and checked it against 238 published ratings. Year-specific variance comes from one-year changes in the same school, modelled as a function of class size. Margins and rank intervals follow from that model and were tested on 2025/26, a year the model had not seen. The effect of the gender-gap indicators comes from published ratings sampled at random by class size, with a second sample drawn to replicate the first result. Every headline number was recomputed independently in Python.</p>
+<p><strong>Earlier work.</strong> This is not the first analysis of its kind. Kane and Staiger (2002) made the general case for school accountability measures, and Goldstein and Spiegelhalter (1996) for league tables. What is added here is current BC data, a margin for each school, tests on a held-out year, and the report card’s own printed numbers turned on its indicators.</p>
+<p><strong>Code.</strong> The R scripts, the data files, and a table of intervals for each of the 756 schools are available on request: consulting@rckaruna.ca.</p>
+<section id="references" class="level3">
+<h3 class="anchored" data-anchor-id="references">References</h3>
+<p>Goldstein, H., and Spiegelhalter, D. J. (1996). League tables and their limitations: statistical issues in comparisons of institutional performance. <em>Journal of the Royal Statistical Society, Series A</em>, 159(3), 385-443.</p>
+<p>Kane, T. J., and Staiger, D. O. (2002). The promise and pitfalls of using imprecise school accountability measures. <em>Journal of Economic Perspectives</em>, 16(4), 91-114.</p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/rckaruna\.ca");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Ruwan C. Karunanayaka, Ph.D., P.Stat. · Associate Professor, University of the Fraser Valley. Consulting is a private practice, separate from my university role.</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="mailto:consulting@rckaruna.ca">
+<p>consulting@rckaruna.ca</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="../../privacy.html">
+<p>Privacy</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://github.com/rckaruna">
+<p>GitHub</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://www.linkedin.com/in/rckaruna">
+<p>LinkedIn</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://orcid.org/0009-0008-2459-1569">
+<p>ORCID</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://www.researchgate.net/profile/Ruwan-Karunanayaka">
+<p>ResearchGate</p>
+</a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
+<div class="post-footer">
+  <a href="../../blog.html">← All posts</a>
+  <a href="../../consulting.html">Statistical consulting</a>
+  <a href="../../contact.html">Get in touch</a>
+</div>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var f = document.querySelector(".post-footer"), m = document.querySelector("main.content");
+  if (f && m) { m.appendChild(f); }
+});
+</script>
+
+
+
+
+<script src="../../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

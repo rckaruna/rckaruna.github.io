@@ -4,7 +4,7 @@
     "href": "blog.html",
     "title": "Blog",
     "section": "",
-    "text": "A record wait, or sampling noise? What 909 survey responses can support\n\n\n\npublic data\n\nhealth\n\nmeasurement\n\nmethodology\n\n\n\nThe Fraser Institute reported the longest health-care wait ever recorded in Canada. The survey behind the number cannot separate 2026 from 2024, and its own tables show why.\n\n\n\n\n\nDec 6, 2026\n\n17 min\n\n\n\n\n\n\nUp 2,400%, then a seven-month low: what Surrey’s extortion count can support\n\n\n\npublic data\n\ncrime statistics\n\nmeasurement\n\nmethodology\n\n\n\nOne side said extortion in Surrey rose 2,400%. The other said it had fallen to a seven-month low. Both numbers come from one police count. I rebuilt it and tested both the same way.\n\n\n\n\n\nDec 6, 2026\n\n14 min\n\n\n\n\n\n\nWhat Ontario’s public data say about credit-granting private schools\n\n\n\npublic data\n\neducation\n\nmeasurement\n\nopen data\n\n\n\nThe province’s open files describe the sector’s shape in detail. They contain no marks, and no count of the credits public-school students earn at private schools.\n\n\n\n\n\nNov 30, 2026\n\n6 min\n\n\n\n\n\n\nWill we be able to tell what ending safe supply did?\n\n\n\npublic data\n\npublic health\n\nmeasurement\n\nmethodology\n\n\n\nBritish Columbia is ending its prescribed safer supply program. The monthly death count can detect a change of about 18 percent. The main published estimate of the program’s benefit implies a change of 3 to 5 percent.\n\n\n\n\n\nNov 27, 2026\n\n10 min\n\n\n\n\n\n\nWhat does “one in three cannot read” measure?\n\n\n\npublic data\n\neducation\n\nmeasurement\n\nmethodology\n\n\n\nThe provincial figures behind the claim use different tests, different years, and different denominators. The pandemic drop is real where it can be measured.\n\n\n\n\n\nNov 26, 2026\n\n9 min\n\n\n\n\n\n\nReading at 15 fell twice, and the second fall was different\n\n\n\npublic data\n\neducation\n\nmeasurement\n\nmethodology\n\n\n\nCanada’s PISA reading score fell 13 points from 2018 to 2022 and 17 more by 2025. The first drop hit the weakest readers. The second reached everyone.\n\n\n\n\n\nNov 26, 2026\n\n7 min\n\n\n\n\n\n\nWhat does a count of 29,000 waiting-list deaths tell us?\n\n\n\npublic data\n\nhealth\n\nmeasurement\n\nmethodology\n\n\n\nA report that at least 29,000 Canadians died while waiting for care made national news. The count has no ages and no benchmark, and its reported 17.5% rise in surgical deaths comes from one health region.\n\n\n\n\n\nNov 25, 2026\n\n12 min\n\n\n\n\n\n\nIs a striker who beats his xG a good finisher?\n\n\n\nsports\n\nsoccer\n\nmeasurement\n\n\n\nA striker who scores more goals than his expected goals looks like a good finisher. Simple arithmetic shows how much of that gap one season of shots can explain by chance.\n\n\n\n\n\nNov 23, 2026\n\n4 min\n\n\n\n\n\n\nWhat a GPS vest can tell a soccer coach, and what it cannot\n\n\n\nsports\n\nsoccer\n\nmeasurement\n\n\n\nTracking vests report top speed, distance, and sprint counts for every player in every session. Some of those numbers are stable enough to act on after a few sessions. Others are not.\n\n\n\n\n\nNov 23, 2026\n\n3 min\n\n\n\n\n\n\nYou cannot test every combination, and you may not need to\n\n\n\nmethodology\n\ndesign of experiments\n\nsoftware testing\n\n\n\nSoftware with many options has too many configurations to test. A covering array tests every pair of settings in a handful of runs.\n\n\n\n\n\nNov 22, 2026\n\n5 min\n\n\n\n\n\n\nHow do you put a number on a health state?\n\n\n\nmethodology\n\nhealth\n\ndesign of experiments\n\n\n\nFunding decisions for new treatments rest on numbers that say how good or bad a state of health is. Those numbers come from choice experiments, and the statistics behind them matter.\n\n\n\n\n\nNov 22, 2026\n\n3 min\n\n\n\n\n\n\nWhat P.Stat. means for a client\n\n\n\nconsulting\n\n\n\nThe Professional Statistician designation, what it took to earn, and what it changes for someone hiring a statistician.\n\n\n\n\n\nNov 22, 2026\n\n2 min\n\n\n\n\n\n\nDoes the order of deliveries matter?\n\n\n\nsports\n\ncricket\n\n\n\nCricket folklore says a bowler sets a batter up: the short ball first, then the full one. Testing that claim with data is harder than it sounds.\n\n\n\n\n\nNov 22, 2026\n\n3 min\n\n\n\n\n\n\nWhy the usual reliability number is wrong for counts\n\n\n\nsports\n\ncricket\n\nmeasurement\n\nmethodology\n\n\n\nGoals, sixes, errors, and incidents are counts. The reliability coefficient most software reports for them answers a different question from the one you asked.\n\n\n\n\n\nNov 22, 2026\n\n3 min\n\n\n\n\n\n\nHow many judgments does an LLM-as-judge score need?\n\n\n\nAI\n\nmeasurement\n\n\n\nA judge model gives a different score when you run it again. A decision study from generalizability theory says how many runs, or how many judges, a dependable score needs.\n\n\n\n\n\nNov 22, 2026\n\n4 min\n\n\n\n\n\n\nWhat can a Combine tell you about Sundays?\n\n\n\nsports\n\nNFL\n\nmeasurement\n\n\n\nTeams time prospects in shorts on a track, then pay them for what they do in pads against an opponent. A statistician’s look at why that link is hard to measure.\n\n\n\n\n\nNov 22, 2026\n\n3 min\n\n\n\n\n\n\nWriting a statistics paper that someone can use\n\n\n\nwriting\n\nconsulting\n\n\n\nAdvice on writing and placing an applied statistics paper, drawn from Tim Swartz’s guide for sports papers and from my own habits.\n\n\n\n\n\nNov 22, 2026\n\n4 min\n\n\n\n\n\n\nDoes the room change the speech?\n\n\n\npolitics\n\nmeasurement\n\nAI\n\nmethodology\n\n\n\nWhat happens when you score every campaign speech for populist rhetoric and then ask where each one was delivered. A measurement study of audience design in U.S. presidential campaigns.\n\n\n\n\n\nAug 27, 2026\n\n3 min\n\n\n\n\n\n\nHow many innings before a batting average means anything?\n\n\n\nsports\n\ncricket\n\nmeasurement\n\n\n\nCricket’s favorite number is also its most misread. A measurement-theory look at why small-sample averages rank noise — and how many innings it takes to fix that.\n\n\n\n\n\nAug 19, 2026\n\n3 min\n\n\n\n\n\n\nTesting one thing at a time is costing you\n\n\n\nmethodology\n\ndesign of experiments\n\n\n\nOne-factor-at-a-time experimentation feels careful and rigorous. It’s actually the expensive way to learn less — here’s the arithmetic.\n\n\n\n\n\nAug 19, 2026\n\n3 min\n\n\n\n\n\n\nHow many participants do you actually need?\n\n\n\nmethodology\n\ndesign of experiments\n\n\n\nThe most common question a statistician gets — and why the honest answer starts with a different question: what’s the smallest effect you’d hate to miss?\n\n\n\n\n\nAug 19, 2026\n\n3 min\n\n\n\n\n\n\nYour leaderboard gap is probably noise\n\n\n\nAI\n\nmethodology\n\nmeasurement\n\n\n\nTwo models, two percentage points apart, thousands of votes — and still not enough evidence to call a winner. How to read a ranking like a statistician.\n\n\n\n\n\nJul 22, 2026\n\n3 min\n\n\n\n\n\n\nBuilding this site: Quarto, GitHub Pages, and a win-probability worm\n\n\n\nsports\n\ncricket\n\n\n\nWhy I picked a plain-text, version-controlled site over a CMS — and how the cricket forecaster on the home page connects to a real model.\n\n\n\n\n\nJun 13, 2026\n\n1 min\n\n\n\n\n\n\nHow many observations before a statistic means anything?\n\n\n\nmeasurement\n\nmethodology\n\nsports\n\n\n\nGeneralizability theory’s decision study — the tool for knowing when a performance metric is signal and when it’s still noise.\n\n\n\n\n\nJun 8, 2026\n\n2 min\n\n\n\n\nNo matching items"
+    "text": "Rank 501, give or take 250: what BC’s school report card can support\n\n\n\npublic data\n\neducation\n\nmeasurement\n\nmethodology\n\n\n\nThe Fraser Institute ranks 1,032 BC elementary schools to the unit and prints no margin of error. I rebuilt the rating from open data and tested it against results it had not seen.\n\n\n\n\n\nDec 6, 2026\n\n11 min\n\n\n\n\n\n\nA record wait, or sampling noise? What 909 survey responses can support\n\n\n\npublic data\n\nhealth\n\nmeasurement\n\nmethodology\n\n\n\nThe Fraser Institute reported the longest health-care wait ever recorded in Canada. The survey behind the number cannot separate 2026 from 2024, and its own tables show why.\n\n\n\n\n\nDec 6, 2026\n\n17 min\n\n\n\n\n\n\nUp 2,400%, then a seven-month low: what Surrey’s extortion count can support\n\n\n\npublic data\n\ncrime statistics\n\nmeasurement\n\nmethodology\n\n\n\nOne side said extortion in Surrey rose 2,400%. The other said it had fallen to a seven-month low. Both numbers come from one police count. I rebuilt it and tested both the same way.\n\n\n\n\n\nDec 6, 2026\n\n14 min\n\n\n\n\n\n\nWhat Ontario’s public data say about credit-granting private schools\n\n\n\npublic data\n\neducation\n\nmeasurement\n\nopen data\n\n\n\nThe province’s open files describe the sector’s shape in detail. They contain no marks, and no count of the credits public-school students earn at private schools.\n\n\n\n\n\nNov 30, 2026\n\n6 min\n\n\n\n\n\n\nWill we be able to tell what ending safe supply did?\n\n\n\npublic data\n\npublic health\n\nmeasurement\n\nmethodology\n\n\n\nBritish Columbia is ending its prescribed safer supply program. The monthly death count can detect a change of about 18 percent. The main published estimate of the program’s benefit implies a change of 3 to 5 percent.\n\n\n\n\n\nNov 27, 2026\n\n10 min\n\n\n\n\n\n\nWhat does “one in three cannot read” measure?\n\n\n\npublic data\n\neducation\n\nmeasurement\n\nmethodology\n\n\n\nThe provincial figures behind the claim use different tests, different years, and different denominators. The pandemic drop is real where it can be measured.\n\n\n\n\n\nNov 26, 2026\n\n9 min\n\n\n\n\n\n\nReading at 15 fell twice, and the second fall was different\n\n\n\npublic data\n\neducation\n\nmeasurement\n\nmethodology\n\n\n\nCanada’s PISA reading score fell 13 points from 2018 to 2022 and 17 more by 2025. The first drop hit the weakest readers. The second reached everyone.\n\n\n\n\n\nNov 26, 2026\n\n7 min\n\n\n\n\n\n\nWhat does a count of 29,000 waiting-list deaths tell us?\n\n\n\npublic data\n\nhealth\n\nmeasurement\n\nmethodology\n\n\n\nA report that at least 29,000 Canadians died while waiting for care made national news. The count has no ages and no benchmark, and its reported 17.5% rise in surgical deaths comes from one health region.\n\n\n\n\n\nNov 25, 2026\n\n12 min\n\n\n\n\n\n\nIs a striker who beats his xG a good finisher?\n\n\n\nsports\n\nsoccer\n\nmeasurement\n\n\n\nA striker who scores more goals than his expected goals looks like a good finisher. Simple arithmetic shows how much of that gap one season of shots can explain by chance.\n\n\n\n\n\nNov 23, 2026\n\n4 min\n\n\n\n\n\n\nWhat a GPS vest can tell a soccer coach, and what it cannot\n\n\n\nsports\n\nsoccer\n\nmeasurement\n\n\n\nTracking vests report top speed, distance, and sprint counts for every player in every session. Some of those numbers are stable enough to act on after a few sessions. Others are not.\n\n\n\n\n\nNov 23, 2026\n\n3 min\n\n\n\n\n\n\nYou cannot test every combination, and you may not need to\n\n\n\nmethodology\n\ndesign of experiments\n\nsoftware testing\n\n\n\nSoftware with many options has too many configurations to test. A covering array tests every pair of settings in a handful of runs.\n\n\n\n\n\nNov 22, 2026\n\n5 min\n\n\n\n\n\n\nHow do you put a number on a health state?\n\n\n\nmethodology\n\nhealth\n\ndesign of experiments\n\n\n\nFunding decisions for new treatments rest on numbers that say how good or bad a state of health is. Those numbers come from choice experiments, and the statistics behind them matter.\n\n\n\n\n\nNov 22, 2026\n\n3 min\n\n\n\n\n\n\nWhat P.Stat. means for a client\n\n\n\nconsulting\n\n\n\nThe Professional Statistician designation, what it took to earn, and what it changes for someone hiring a statistician.\n\n\n\n\n\nNov 22, 2026\n\n2 min\n\n\n\n\n\n\nDoes the order of deliveries matter?\n\n\n\nsports\n\ncricket\n\n\n\nCricket folklore says a bowler sets a batter up: the short ball first, then the full one. Testing that claim with data is harder than it sounds.\n\n\n\n\n\nNov 22, 2026\n\n3 min\n\n\n\n\n\n\nWhy the usual reliability number is wrong for counts\n\n\n\nsports\n\ncricket\n\nmeasurement\n\nmethodology\n\n\n\nGoals, sixes, errors, and incidents are counts. The reliability coefficient most software reports for them answers a different question from the one you asked.\n\n\n\n\n\nNov 22, 2026\n\n3 min\n\n\n\n\n\n\nHow many judgments does an LLM-as-judge score need?\n\n\n\nAI\n\nmeasurement\n\n\n\nA judge model gives a different score when you run it again. A decision study from generalizability theory says how many runs, or how many judges, a dependable score needs.\n\n\n\n\n\nNov 22, 2026\n\n4 min\n\n\n\n\n\n\nWhat can a Combine tell you about Sundays?\n\n\n\nsports\n\nNFL\n\nmeasurement\n\n\n\nTeams time prospects in shorts on a track, then pay them for what they do in pads against an opponent. A statistician’s look at why that link is hard to measure.\n\n\n\n\n\nNov 22, 2026\n\n3 min\n\n\n\n\n\n\nWriting a statistics paper that someone can use\n\n\n\nwriting\n\nconsulting\n\n\n\nAdvice on writing and placing an applied statistics paper, drawn from Tim Swartz’s guide for sports papers and from my own habits.\n\n\n\n\n\nNov 22, 2026\n\n4 min\n\n\n\n\n\n\nDoes the room change the speech?\n\n\n\npolitics\n\nmeasurement\n\nAI\n\nmethodology\n\n\n\nWhat happens when you score every campaign speech for populist rhetoric and then ask where each one was delivered. A measurement study of audience design in U.S. presidential campaigns.\n\n\n\n\n\nAug 27, 2026\n\n3 min\n\n\n\n\n\n\nHow many innings before a batting average means anything?\n\n\n\nsports\n\ncricket\n\nmeasurement\n\n\n\nCricket’s favorite number is also its most misread. A measurement-theory look at why small-sample averages rank noise — and how many innings it takes to fix that.\n\n\n\n\n\nAug 19, 2026\n\n3 min\n\n\n\n\n\n\nTesting one thing at a time is costing you\n\n\n\nmethodology\n\ndesign of experiments\n\n\n\nOne-factor-at-a-time experimentation feels careful and rigorous. It’s actually the expensive way to learn less — here’s the arithmetic.\n\n\n\n\n\nAug 19, 2026\n\n3 min\n\n\n\n\n\n\nHow many participants do you actually need?\n\n\n\nmethodology\n\ndesign of experiments\n\n\n\nThe most common question a statistician gets — and why the honest answer starts with a different question: what’s the smallest effect you’d hate to miss?\n\n\n\n\n\nAug 19, 2026\n\n3 min\n\n\n\n\n\n\nYour leaderboard gap is probably noise\n\n\n\nAI\n\nmethodology\n\nmeasurement\n\n\n\nTwo models, two percentage points apart, thousands of votes — and still not enough evidence to call a winner. How to read a ranking like a statistician.\n\n\n\n\n\nJul 22, 2026\n\n3 min\n\n\n\n\n\n\nBuilding this site: Quarto, GitHub Pages, and a win-probability worm\n\n\n\nsports\n\ncricket\n\n\n\nWhy I picked a plain-text, version-controlled site over a CMS — and how the cricket forecaster on the home page connects to a real model.\n\n\n\n\n\nJun 13, 2026\n\n1 min\n\n\n\n\n\n\nHow many observations before a statistic means anything?\n\n\n\nmeasurement\n\nmethodology\n\nsports\n\n\n\nGeneralizability theory’s decision study — the tool for knowing when a performance metric is signal and when it’s still noise.\n\n\n\n\n\nJun 8, 2026\n\n2 min\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "preparing.html",
@@ -581,158 +581,158 @@
     "text": "What it changes for you\nThree things.\n\nAn outside check. You do not have to judge a statistician’s competence yourself. A professional body has done it.\nA standard of conduct. If the data cannot support the conclusion you hoped for, I am bound to say so. That is the part of the job clients value most after the fact.\nA recognized credential in reports. Grant applications, regulatory submissions, and expert reports carry more weight when the analysis is signed by an accredited professional.\n\nIt does not change how I work. It gives you a reason to expect that before we have met.\nIf you have a study to design or an analysis to check, get in touch."
   },
   {
-    "objectID": "posts/handball-dependability/index.html",
-    "href": "posts/handball-dependability/index.html",
-    "title": "How many observations before a statistic means anything?",
+    "objectID": "posts/school-rank-give-or-take-250/index.html",
+    "href": "posts/school-rank-give-or-take-250/index.html",
+    "title": "Rank 501, give or take 250: what BC’s school report card can support",
     "section": "",
-    "text": "Coaches, analysts, and managers rank people on performance indicators — shooting percentage, conversion rate, error rate — often after only a handful of observations. The uncomfortable question is whether those numbers reflect the person or just the occasion."
+    "text": "In September the Fraser Institute published its 2026 report card on British Columbia’s elementary schools. It rates 1,032 schools from 0 to 10, ranks them, and gives no margin of error. I rebuilt the rating from the ministry’s open data and tested what it can support."
   },
   {
-    "objectID": "posts/handball-dependability/index.html#the-framing",
-    "href": "posts/handball-dependability/index.html#the-framing",
-    "title": "How many observations before a statistic means anything?",
-    "section": "The framing",
-    "text": "The framing\nThis is a measurement problem, and generalizability theory is built for it. A G-study decomposes the variance in an indicator into the part attributable to the thing you care about (the signal) and the parts attributable to occasion-to-occasion fluctuation and residual noise. A decision study then answers the practical question directly: how many observations do you need before the indicator dependably separates one performer from another?\nThe answers are frequently sobering. Across the sports settings I’ve studied, indicators differ sharply in how quickly they stabilize — some are trustworthy within a handful of games, while others need more observations than a season typically provides before the ranking they imply means anything."
+    "objectID": "posts/school-rank-give-or-take-250/index.html#the-short-version",
+    "href": "posts/school-rank-give-or-take-250/index.html#the-short-version",
+    "title": "Rank 501, give or take 250: what BC’s school report card can support",
+    "section": "The short version",
+    "text": "The short version\nThe report card sorts BC elementary schools into strong and weak results dependably. It does not support the precision it prints.\n\nA one-year rating carries a margin of about one point on the 10-point scale.\nA school ranked 501st of 1,032 could sit anywhere from about 250th to 740th. For half of the schools, the data cannot say whether the school is above or below the middle.\nTwo of the eight indicators, worth a fifth of the rating, do not repeat from one year to the next. A quarter of schools are rated without them under a rule the report card does not state.\nAbout two of every three trend flags are what chance alone produces.\nThe report card’s own five-year rating is the better number. I tested it against results it had not seen."
   },
   {
-    "objectID": "posts/handball-dependability/index.html#why-it-matters",
-    "href": "posts/handball-dependability/index.html#why-it-matters",
-    "title": "How many observations before a statistic means anything?",
-    "section": "Why it matters",
-    "text": "Why it matters\nIf a metric needs fifteen matches to be reliable and you’re acting on three, you’re ranking noise. The value of the decision-study table is that it tells you, per indicator, where that line sits — so you know which numbers to trust early and which to wait on. The same logic applies far beyond sport: clinical measures, quality-control metrics, student assessment.\nThe dgt R package implements these calculations."
+    "objectID": "posts/school-rank-give-or-take-250/index.html#what-the-report-card-measures",
+    "href": "posts/school-rank-give-or-take-250/index.html#what-the-report-card-measures",
+    "title": "Rank 501, give or take 250: what BC’s school report card can support",
+    "section": "What the report card measures",
+    "text": "What the report card measures\nEach year the Fraser Institute rates BC elementary schools from 0 to 10 and ranks them. The 2026 edition rates 1,032 schools on Foundation Skills Assessment (FSA) results from the 2024/25 school year. Students in grades 4 and 7 write the FSA each autumn.\nThe rating combines eight indicators.\n\n\n\n\n\n\n\nIndicator\nWeight\n\n\n\n\nAverage score on four tests: grade 4 and grade 7, literacy and numeracy\n45%\n\n\nShare of tests below expectations\n25%\n\n\nShare of tests not written\n10%\n\n\nGap between girls and boys, grade 7 literacy\n10%\n\n\nGap between girls and boys, grade 7 numeracy\n10%\n\n\n\nEach indicator is standardized across schools, weighted, and converted to the 0-to-10 scale. Ratings are printed to one decimal and ranks to the unit. The report card gives no margin of error for either.\nTwo facts about the inputs matter for everything below. The median school has 35 students writing each test. And every year the grade 4 and grade 7 classes are different children."
   },
   {
-    "objectID": "posts/finishing-skill-xg/index.html",
-    "href": "posts/finishing-skill-xg/index.html",
-    "title": "Is a striker who beats his xG a good finisher?",
+    "objectID": "posts/school-rank-give-or-take-250/index.html#as-a-broad-guide-the-rating-holds",
+    "href": "posts/school-rank-give-or-take-250/index.html#as-a-broad-guide-the-rating-holds",
+    "title": "Rank 501, give or take 250: what BC’s school report card can support",
+    "section": "As a broad guide, the rating holds",
+    "text": "As a broad guide, the rating holds\nThe same schools get similar ratings a year apart. Across about 720 schools with grade 4 and grade 7 results, one year’s rating and the next have a correlation of 0.87.\nLasting differences between schools account for 86% of the variation in a one-year composite of the four average scores. A parent who reads “top fifth” or “bottom fifth” is reading something real.\nI rebuilt the rating from the ministry’s open data to run these tests. Where every indicator can be rebuilt, the rebuilt rating is within 0.17 points of the published one. The claim that the rankings are mostly noise does not hold, and I do not make it."
+  },
+  {
+    "objectID": "posts/school-rank-give-or-take-250/index.html#the-margin-on-a-rating-and-on-a-rank",
+    "href": "posts/school-rank-give-or-take-250/index.html#the-margin-on-a-rating-and-on-a-rank",
+    "title": "Rank 501, give or take 250: what BC’s school report card can support",
+    "section": "The margin on a rating and on a rank",
+    "text": "The margin on a rating and on a rank\nA one-year rating has a 95% margin of about one point. The margin is 0.7 for the largest tenth of schools and 1.6 for the smallest tenth. It describes where the school’s long-run rating could sit once this year’s particular classes are set aside.\nOne point is a long way in the middle of the table. Between ratings of 5.0 and 7.0 the report card packs about 25 schools into each tenth of a point. A school rated 6.0 is ranked 501st, and one margin either side runs from about 250th to 740th.\n\nFor 49% of schools the interval includes the midpoint of the table. Two mid-table schools need to be about 1.1 rating points apart before their order is 90% sure. Among the 756 schools I could test, that is 150 to 200 places.\nThe year-to-year record agrees. Half of the schools moved by half a point or more from one year to the next, and one in four moved more than 110 places.\nI checked the margins on 2025/26 results, which the ministry published after the report card came out. Intervals built to cover 95% of schools covered 92%, so the margins are, if anything, slightly too narrow."
+  },
+  {
+    "objectID": "posts/school-rank-give-or-take-250/index.html#class-size-sets-the-margin",
+    "href": "posts/school-rank-give-or-take-250/index.html#class-size-sets-the-margin",
+    "title": "Rank 501, give or take 250: what BC’s school report card can support",
+    "section": "Class size sets the margin",
+    "text": "Class size sets the margin\nThe margin depends on class size and on little else. Dependability is the share of the differences between schools that would still be there with another year’s classes. It is 0.82 for a rating built on 15 students per test, 0.91 at 35 students, and 0.96 at 80.\n\nA class is also less informative than its size suggests. If each class were a random draw of children, 35 students would produce a known amount of noise. The observed noise is 2.3 times that. Children in one class share a teacher and a room.\nAmong public schools alone the ranking is weaker, because the spread between schools is narrower. For 59% of public schools the interval includes the midpoint."
+  },
+  {
+    "objectID": "posts/school-rank-give-or-take-250/index.html#two-indicators-that-add-scatter",
+    "href": "posts/school-rank-give-or-take-250/index.html#two-indicators-that-add-scatter",
+    "title": "Rank 501, give or take 250: what BC’s school report card can support",
+    "section": "Two indicators that add scatter",
+    "text": "Two indicators that add scatter\nTwo of the eight indicators are gender gaps: the difference between girls’ and boys’ average scores in grade 7 literacy and in grade 7 numeracy. A smaller gap rates higher, whichever sex is ahead. Together they carry 20% of the rating.\nThe 2023 edition printed each school’s gap for five years, so the indicator can be checked against itself. Across 740 pairs of consecutive years in 124 schools, the correlation between a school’s gap and its gap the next year is 0.03. The sex that is ahead changes from one year to the next in 38% of cases.\n\nThe reason is arithmetic. A class of 25 is about 12 girls and 13 boys. The difference between two averages that small has a standard error of about 36 points, and the typical printed gap is about 30.\nSmall schools get no gap at all. Matched to ministry data, a gap was calculated in none of 35 schools with 19 or fewer grade 7 students writing, and in 63 of 67 schools with 30 or more. The pattern fits a rule of at least 10 girls and 10 boys. Neither edition I read states the rule. About a quarter of schools with both grades are rated on six indicators, and the rest on eight.\nJust above the line the ratings scatter most. For schools with 23 to 29 grade 7 writers, the published rating differs from the rating without the gender gaps by about half a point, up or down. A second random sample of 43 schools gave the same result."
+  },
+  {
+    "objectID": "posts/school-rank-give-or-take-250/index.html#is-the-school-improving",
+    "href": "posts/school-rank-give-or-take-250/index.html#is-the-school-improving",
+    "title": "Rank 501, give or take 250: what BC’s school report card can support",
+    "section": "Is the school improving?",
+    "text": "Is the school improving?\nThe report card marks schools whose results trend up or down over five years, and its news releases name the fastest-improving schools. I tested change against 2025/26.\nA one-year change says nothing about the next. Changes over periods that share no year have correlations of -0.08, -0.10, and +0.11.\nLonger changes hold in part. Of a school’s change from 2021/22 to 2024/25, 67% was still there in 2025/26. About a third of the differences between schools in three-year change are lasting, and the rest belong to one unusual year.\nBad years are more extreme than good ones. The tenth of schools with the largest declines recovered 0.7 of 1.7 points within a year. A large improvement is often a recovery from one bad base year.\n\nTrend flags inherit the problem. A five-year trend tested at 90% confidence flags 15.2% of schools. Shuffle each school’s years, which removes any trend, and 10.1% are still flagged. About two of every three flags are chance.\nThe five schools named in recent news releases held their level in the year after. I found no sign that a named school falls back at once."
+  },
+  {
+    "objectID": "posts/school-rank-give-or-take-250/index.html#a-third-of-the-table-is-rated-on-two-schools",
+    "href": "posts/school-rank-give-or-take-250/index.html#a-third-of-the-table-is-rated-on-two-schools",
+    "title": "Rank 501, give or take 250: what BC’s school report card can support",
+    "section": "A third of the table is rated on two schools",
+    "text": "A third of the table is rated on two schools\nOf the 1,032 schools, 330 end before grade 7. The report card attributes to each of them the grade 7 results of its former grade 4 students, from ministry data that are not public. Those results were earned at another school, three years later.\nI could not rebuild these ratings, so nothing above has been tested for them. For 39 sampled schools, a rating built on the school’s own grade 4 results differed from the published rating by about 0.9 points. Parents of children in these schools should know that the number describes two schools."
+  },
+  {
+    "objectID": "posts/school-rank-give-or-take-250/index.html#what-to-read-instead",
+    "href": "posts/school-rank-give-or-take-250/index.html#what-to-read-instead",
+    "title": "Rank 501, give or take 250: what BC’s school report card can support",
+    "section": "What to read instead",
+    "text": "What to read instead\nThe report card prints a five-year rating beside the one-year rating. The five-year rating is the better number, and the claim can be tested with the report card’s own figures.\nFor 127 sampled schools I took both printed ratings and compared them with 2025/26 results, which neither had seen. The five-year rating predicted 2025/26 with a correlation of 0.89, and the one-year rating with 0.85. With both in one model the five-year rating carried three times the weight.\nThree rules follow for a parent.\n\nRead the five-year rating before the one-year rating, and the rating before the rank.\nTreat schools within a point of each other as tied.\nTreat a one-year change, a trend arrow, and a “fastest-improving” label as weak evidence."
+  },
+  {
+    "objectID": "posts/school-rank-give-or-take-250/index.html#what-this-analysis-cannot-say",
+    "href": "posts/school-rank-give-or-take-250/index.html#what-this-analysis-cannot-say",
+    "title": "Rank 501, give or take 250: what BC’s school report card can support",
+    "section": "What this analysis cannot say",
+    "text": "What this analysis cannot say\n\nThe rating measures results, not what a school adds. Nothing here separates a school’s teaching from the children it enrols.\nI rebuilt six of the eight indicators. For schools rated on eight, my margins leave out the gender gaps and are a little too narrow.\nPublished ratings for 238 schools were read from the report card by a text reader. They pass a consistency check that a single misread would fail 99% of the time. I have not checked each one by eye.\nThe printed gender gaps come from 164 schools in three stretches of the 2023 tables, all in the Lower Mainland. They are not a random sample of the province.\nMy window for change starts in 2021/22, a year later than the report card’s. The FSA was redesigned that year, and the ministry treats results from then on as a new series.\nThe rule of 10 girls and 10 boys is inferred from which schools have a gap. The Fraser Institute may state it somewhere I did not read."
+  },
+  {
+    "objectID": "posts/school-rank-give-or-take-250/index.html#data-method-and-code",
+    "href": "posts/school-rank-give-or-take-250/index.html#data-method-and-code",
+    "title": "Rank 501, give or take 250: what BC’s school report card can support",
+    "section": "Data, method, and code",
+    "text": "Data, method, and code\nData. FSA school results for 2021/22 to 2025/26 from the BC Data Catalogue, under the Open Government Licence. Published ratings and gender gaps from the Fraser Institute’s 2026 and 2023 report cards.\nMethod. I rebuilt the rating for 756 schools with grade 4 and grade 7 results and checked it against 238 published ratings. Year-specific variance comes from one-year changes in the same school, modelled as a function of class size. Margins and rank intervals follow from that model and were tested on 2025/26, a year the model had not seen. The effect of the gender-gap indicators comes from published ratings sampled at random by class size, with a second sample drawn to replicate the first result. Every headline number was recomputed independently in Python.\nEarlier work. This is not the first analysis of its kind. Kane and Staiger (2002) made the general case for school accountability measures, and Goldstein and Spiegelhalter (1996) for league tables. What is added here is current BC data, a margin for each school, tests on a held-out year, and the report card’s own printed numbers turned on its indicators.\nCode. The R scripts, the data files, and a table of intervals for each of the 756 schools are available on request: consulting@rckaruna.ca.\n\nReferences\nGoldstein, H., and Spiegelhalter, D. J. (1996). League tables and their limitations: statistical issues in comparisons of institutional performance. Journal of the Royal Statistical Society, Series A, 159(3), 385-443.\nKane, T. J., and Staiger, D. O. (2002). The promise and pitfalls of using imprecise school accountability measures. Journal of Economic Perspectives, 16(4), 91-114."
+  },
+  {
+    "objectID": "posts/valuing-health-states/index.html",
+    "href": "posts/valuing-health-states/index.html",
+    "title": "How do you put a number on a health state?",
     "section": "",
-    "text": "Expected goals, or xG, gives every shot a probability of becoming a goal, based on where it was taken from and how. Add up those probabilities over a season and you get the number of goals an average finisher would have scored from the same chances. A striker who scores more than that number is said to be finishing well. One who scores fewer is said to be wasteful.\nIt is a reasonable idea, and the number is now quoted on every broadcast. The question a statistician asks is how much of the gap between goals and xG could happen by chance."
+    "text": "When a health system decides whether to pay for a new treatment, it needs to compare very different benefits. One drug reduces pain. Another restores mobility. A third extends life by a few months. To compare them, health economists use a common scale on which full health is 1 and being dead is 0. A year lived in a state valued at 0.7 counts as 0.7 of a quality-adjusted life year.\nThe question is where a number like 0.7 comes from."
   },
   {
-    "objectID": "posts/finishing-skill-xg/index.html#one-season-of-shots",
-    "href": "posts/finishing-skill-xg/index.html#one-season-of-shots",
-    "title": "Is a striker who beats his xG a good finisher?",
-    "section": "One season of shots",
-    "text": "One season of shots\nTake a striker who has 80 shots in a season, each worth about 0.12 expected goals. His xG for the season is 9.6.\nEven if he is exactly an average finisher, he will not score exactly 9.6 goals. Each shot either goes in or it does not, and the number of goals varies from season to season around 9.6. For shots like these, the standard deviation of that variation is about 2.9 goals.\nSo an average finisher will often finish a season 3 goals above his xG, or 3 below, by luck alone. A gap of that size, which commentators treat as a verdict on a player’s finishing, is about one standard deviation of chance."
+    "objectID": "posts/valuing-health-states/index.html#describing-a-health-state",
+    "href": "posts/valuing-health-states/index.html#describing-a-health-state",
+    "title": "How do you put a number on a health state?",
+    "section": "Describing a health state",
+    "text": "Describing a health state\nThe usual starting point is a short questionnaire. The most widely used one, the EQ-5D-5L, describes health on five dimensions: mobility, self-care, usual activities, pain or discomfort, and anxiety or depression. Each dimension has five levels, from no problems to extreme problems.\nFive dimensions with five levels each give \\(5^5 = 3{,}125\\) possible health states. Each one needs a value. The full table of values for a country is called a value set."
   },
   {
-    "objectID": "posts/finishing-skill-xg/index.html#how-long-does-it-take-to-see-real-skill",
-    "href": "posts/finishing-skill-xg/index.html#how-long-does-it-take-to-see-real-skill",
-    "title": "Is a striker who beats his xG a good finisher?",
-    "section": "How long does it take to see real skill?",
-    "text": "How long does it take to see real skill?\nSuppose the striker really is better than average, and converts his chances at a rate 10% higher than xG expects: 0.132 per shot instead of 0.12. Over a season of 80 shots, that skill is worth about one extra goal. The chance variation is close to three goals.\nFor the skill to stand out clearly, at about two standard deviations of chance, the arithmetic says he needs roughly 2,900 shots. At 80 shots a season, that is more than 35 seasons, which is longer than any career.\nThe numbers are illustrative, and real shots differ in quality, which changes the details. The conclusion is hard to escape: over the seasons a player actually plays, a gap between goals and xG is mostly noise, unless the gap is very large."
+    "objectID": "posts/valuing-health-states/index.html#asking-people-to-choose",
+    "href": "posts/valuing-health-states/index.html#asking-people-to-choose",
+    "title": "How do you put a number on a health state?",
+    "section": "Asking people to choose",
+    "text": "Asking people to choose\nNobody can be asked to rate 3,125 states. One common approach is a discrete choice experiment. A respondent sees two health states side by side and says which one they would prefer to live in. Each respondent answers a modest number of these questions, and a statistical model turns the pattern of choices across many respondents into a value for every state.\nThe values are estimates. They depend on which people were asked and on which pairs they were shown."
   },
   {
-    "objectID": "posts/finishing-skill-xg/index.html#what-this-does-and-does-not-mean",
-    "href": "posts/finishing-skill-xg/index.html#what-this-does-and-does-not-mean",
-    "title": "Is a striker who beats his xG a good finisher?",
-    "section": "What this does and does not mean",
-    "text": "What this does and does not mean\nIt does not mean finishing skill is a myth. Some players almost certainly finish better than others. It means a single season, or even a few seasons, of goals minus xG is too little data to tell who they are.\nIt also does not mean xG is a poor tool. Its strength is that it is built from many shots across many players, which makes it far more stable than goals. The trouble starts when a team-level or league-level tool is used to judge one player over one season."
+    "objectID": "posts/valuing-health-states/index.html#two-statistical-questions",
+    "href": "posts/valuing-health-states/index.html#two-statistical-questions",
+    "title": "How do you put a number on a health state?",
+    "section": "Two statistical questions",
+    "text": "Two statistical questions\nWhich pairs should be shown? There are 4,881,250 distinct pairs of states, and a study can show only a small fraction of them. Some pairs carry almost no information, for example when one state is better on every dimension. Choosing an efficient set of pairs is a design-of-experiments problem, and a good design gets the same precision from fewer respondents.\nHow dependable are the resulting values? A value set is used as if it were fixed. In practice, a different sample of respondents or a different set of pairs would have produced somewhat different values. Knowing how much they would move, and which design choices control that, is a measurement question.\nBoth questions matter outside the statistics. A value set feeds into decisions about which treatments are funded, so a small shift in the values can change which side of a threshold a treatment falls on."
   },
   {
-    "objectID": "posts/finishing-skill-xg/index.html#even-xg-needs-time",
-    "href": "posts/finishing-skill-xg/index.html#even-xg-needs-time",
-    "title": "Is a striker who beats his xG a good finisher?",
-    "section": "Even xG needs time",
-    "text": "Even xG needs time\nThe arithmetic above is about goals minus xG. A related question is how many matches a player’s xG itself needs before it can rank players dependably. I have been studying this with event data from five recent men’s international tournaments.\nIt takes more than one tournament. Only about one-eighth of the match-to-match variation in a player’s xG reflects stable ability. The rest comes from the match, the opponent, and the circumstances. At that level, ranking attacking players dependably takes roughly 27 matches, or about three tournament cycles. Spreading observations across tournaments helps more than adding matches within one.\nOne result surprised me. If you count only the matches in which a player took a shot, defenders look like the most consistent xG producers. Count every match they played, including the many with no shots, and they become the least consistent, while forwards become the most. Which matches you include can reverse the answer, and the same risk applies to any statistic a player records only now and then."
+    "objectID": "posts/valuing-health-states/index.html#why-i-am-writing-about-this",
+    "href": "posts/valuing-health-states/index.html#why-i-am-writing-about-this",
+    "title": "How do you put a number on a health state?",
+    "section": "Why I am writing about this",
+    "text": "Why I am writing about this\nDuring my sabbatical I am working remotely on the second question with colleagues at the Centre for Health Economics Research and Evaluation (CHERE) at the University of Technology Sydney, where I hold an honorary visiting appointment. The work is in progress, and I will write about results once they are published.\nDesigning choice experiments and assessing the reliability of measurements are both part of my consulting practice."
   },
   {
-    "objectID": "posts/finishing-skill-xg/index.html#the-general-lesson",
-    "href": "posts/finishing-skill-xg/index.html#the-general-lesson",
-    "title": "Is a striker who beats his xG a good finisher?",
-    "section": "The general lesson",
-    "text": "The general lesson\nThis is the same question I have written about for batting averages and counts in general: how many observations does a number need before it describes the player rather than the luck? For a rare event like a goal, the answer is usually far more than a season provides.\nHow many games, shots, or sessions a performance measure needs before it can be trusted is a question I help sports organizations answer. See work with sports organizations."
-  },
-  {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contact",
+    "objectID": "posts/covering-arrays/index.html",
+    "href": "posts/covering-arrays/index.html",
+    "title": "You cannot test every combination, and you may not need to",
     "section": "",
-    "text": "Tell me what you’re working on and where you are in it: designing a study, stuck on an analysis, or needing a dashboard built. The earlier in a project I’m involved, the more I can help.\nA useful first message covers five things:\n\nThe question you are trying to answer.\nWhere the data stands: planned, being collected, or in hand.\nYour deadline.\nWho will use the result: a thesis committee, a journal, a funder, or a management team.\nWhether an ethics board or a grant is involved.\n\nThe email button opens a message with these headings already in place. I usually reply within two working days. If you want to prepare further, see Preparing for a consultation.\nEmail me →\nCopy email address\n\n\nconsulting@rckaruna.ca · Fraser Valley, British Columbia\nConsulting is a private practice and is separate from my role at the University of the Fraser Valley."
+    "text": "A program with ten on/off options has \\(2^{10} = 1{,}024\\) configurations. With twenty options it has more than a million. Nobody tests all of them. The usual response is to test the default configuration thoroughly, try a few others that seem important, and hope.\nThere is a better response, and it comes from the design of experiments."
   },
   {
-    "objectID": "research.html",
-    "href": "research.html",
-    "title": "Research",
-    "section": "",
-    "text": "My research has two lines. The first is the design of experiments, mainly fractional factorial and orthogonal designs under the baseline parameterization. The second is measurement reliability through generalizability theory, with applications in sport. Current work carries the reliability methods into two newer settings: the evaluation of machine-learning models and the testing of software."
+    "objectID": "posts/covering-arrays/index.html#where-faults-come-from",
+    "href": "posts/covering-arrays/index.html#where-faults-come-from",
+    "title": "You cannot test every combination, and you may not need to",
+    "section": "Where faults come from",
+    "text": "Where faults come from\nA fault that appears under every configuration is found quickly. The faults that survive are the ones that need a particular setting, or a particular combination of settings, before they show themselves. The useful question is how many settings have to line up.\nKuhn, Wallace, and Gallo (2004), working at the U.S. National Institute of Standards and Technology (NIST), studied software failures from a variety of domains and asked this question. They found that the failures were caused by combinations of relatively few conditions. NIST’s summary of that series of studies is that most failures were caused by one or two settings, that failures needing three or more were progressively fewer, and that all or nearly all involved six settings or fewer.\nIf that pattern holds for your software, then a test suite does not have to cover every configuration. It has to cover every pair of settings, and perhaps every triple."
   },
   {
-    "objectID": "research.html#publications",
-    "href": "research.html#publications",
-    "title": "Research",
-    "section": "Publications",
-    "text": "Publications\n\nCatalan Bounds for Symmetric Strength-Two Orthogonal Arrays. Journal of Combinatorial Designs 35(1). doi: 10.1002/jcd.70039\nBias reduction via complementation of orthogonal arrays under a baseline parameterization. Statistics & Probability Letters 237 (2026), art. 110819. doi: 10.1016/j.spl.2026.110819\nResponse-scale reliability for count measurements: distributional generalizability theory for hurdle models, with an application to Twenty20 cricket. Australian & New Zealand Journal of Statistics 68(4), 2026. doi: 10.1111/anzs.70069\nCompromise designs by augmenting the second-order Rechtschaffner design under a baseline parameterization. Communications in Statistics - Theory and Methods (2026), in press. doi: 10.1080/03610926.2026.2757791\nIs it time for a more analytical approach? Suboptimal shot selection strategies in handball. (with A. G. Laxdal, S. Þorgeirsson, J. M. Saavedra, A. Ivarsson, Ó. Sigurgeirsson, and T. Haugen) International Journal of Sports Science & Coaching (2025). doi: 10.1177/17479541251369049\nOn the existence and constructions of orthogonal designs. (with Boxin Tang) Australian & New Zealand Journal of Statistics 60 (2018), 471–480. doi: 10.1111/anzs.12247\nCompromise designs under baseline parametrization. (with Boxin Tang) Journal of Statistical Planning and Inference 190 (2017), 32–38. doi: 10.1016/j.jspi.2017.04.003\n\n\nThe 2017 and 2018 design papers have since been cited in applied work across textile engineering, food science, hydrology, and mining.\n\n\nIn review"
+    "objectID": "posts/covering-arrays/index.html#covering-every-pair",
+    "href": "posts/covering-arrays/index.html#covering-every-pair",
+    "title": "You cannot test every combination, and you may not need to",
+    "section": "Covering every pair",
+    "text": "Covering every pair\nTake three on/off options. There are eight configurations, but four tests are enough to see every pair of options at every combination of values:\n\n\n\nTest\nA\nB\nC\n\n\n\n\n1\noff\noff\noff\n\n\n2\noff\non\non\n\n\n3\non\noff\non\n\n\n4\non\non\noff\n\n\n\nPick any two columns. The four combinations off/off, off/on, on/off, and on/on each appear once. A fault that needs, say, A on and C off will be exercised by test 4.\nA table with this property is called a covering array. Readers of the earlier post on factorial designs will recognize this one as a half fraction of the \\(2^3\\) factorial.\nThe saving grows quickly with the number of options. For ten on/off options, six tests cover every pair:\n\n\n\nTest\nO1\nO2\nO3\nO4\nO5\nO6\nO7\nO8\nO9\nO10\n\n\n\n\n1\non\non\non\non\non\non\non\non\non\non\n\n\n2\non\non\non\non\noff\noff\noff\noff\noff\noff\n\n\n3\non\noff\noff\noff\non\non\non\noff\noff\noff\n\n\n4\noff\non\noff\noff\non\noff\noff\non\non\noff\n\n\n5\noff\noff\non\noff\noff\non\noff\non\noff\non\n\n\n6\noff\noff\noff\non\noff\noff\non\noff\non\non\n\n\n\nAny two columns of this table show all four combinations. Six tests stand in for 1,024 configurations, as far as pairs are concerned. The number of tests needed grows roughly with the logarithm of the number of options, so a hundred options need only a few more."
   },
   {
-    "objectID": "research.html#manuscripts-in-review",
-    "href": "research.html#manuscripts-in-review",
-    "title": "Research",
-    "section": "Manuscripts in review",
-    "text": "Manuscripts in review\n\nMinimum β-aberration under a baseline parameterization for quantitative factors. Revision requested, Journal of Statistical Planning and Inference (JSPI).\nAnchored stratification arrays. Under review, The Canadian Journal of Statistics.\nGame-state smoothers and lineup ratings for chase win probability in Twenty20 international cricket. (with D. L. Walpitage) Revised manuscript submitted, Journal of Sports Analytics (JSA).\nHow Many Matches Before a Shooting Indicator Is Trustworthy? Generalizability of Team Shooting Performance in Elite Handball. Revised manuscript submitted, International Journal of Sports Science & Coaching (IJSSC).\n\n\nNon-refereed"
+    "objectID": "posts/covering-arrays/index.html#how-this-differs-from-a-factorial-experiment",
+    "href": "posts/covering-arrays/index.html#how-this-differs-from-a-factorial-experiment",
+    "title": "You cannot test every combination, and you may not need to",
+    "section": "How this differs from a factorial experiment",
+    "text": "How this differs from a factorial experiment\nA fractional factorial design and a covering array look alike, but they answer different questions.\nA factorial experiment is built to estimate effects. Each pair of settings should appear equally often, so that the estimates are balanced and precise. That is the defining property of an orthogonal array.\nA test suite is built to detect faults. A combination that triggers a fault needs to appear once. The covering array drops the requirement of equal frequency and keeps only the requirement of presence. That weaker requirement is why it can be so much smaller."
   },
   {
-    "objectID": "research.html#conference-contributions",
-    "href": "research.html#conference-contributions",
-    "title": "Research",
-    "section": "Conference contributions",
-    "text": "Conference contributions\n\nKarunanayaka, R.C. (2022). On the existence and constructions of orthogonal designs. Presented at the Statistical Society of Canada (SSC), 2022.\nWalpitage D.L., Pathirage, D.P.N.A., Chamara, K.T.R., Pitigala, S.P. & Silva D.G.C.D. (2014). Investigating the reliability of a batting ability measurement system for T20 cricket: An application of random effects ANOVA through generalizability theory. Proceedings of International Statistics Conference 2014, Institute of Applied Statistics, Sri Lanka, 213.\nWalpitage, D.L., Pathirage, D.P.N.A., Dharmawardena, J.S.N.P., Chamara, K.T.R., Mohomad, M.H., Silva, D.G.C.D., Narasinghe, N.L.T.D. (2013, September). Standard ECG: Short dramas to introduce abstract statistical concepts. Paper presented for the European Network for Business and Industrial Statistics (ENBIS) Greenfield Challenge Award, 13th Annual Conference of ENBIS, Ankara, Turkey.\n\n\nOngoing work"
-  },
-  {
-    "objectID": "research.html#active-program",
-    "href": "research.html#active-program",
-    "title": "Research",
-    "section": "Active program",
-    "text": "Active program\nBeyond the manuscripts above, I maintain an active research program in measurement reliability, experimental design, and sports analytics, including the reliability of AI and machine-learning evaluation, with further work at various stages. The interactive tools the program produces are on the projects page.\n\nService"
-  },
-  {
-    "objectID": "research.html#peer-review",
-    "href": "research.html#peer-review",
-    "title": "Research",
-    "section": "Peer review",
-    "text": "Peer review\nReviewer for the Journal of Sports Analytics (2023, 2024) and the International Journal of Sports Science & Coaching (2026).\n\nSoftware"
-  },
-  {
-    "objectID": "research.html#code-tools",
-    "href": "research.html#code-tools",
-    "title": "Research",
-    "section": "Code & tools",
-    "text": "Code & tools\n\ndgt: R package for distributional generalizability theory: response-scale reliability for non-Gaussian mixed models. github.com/rckaruna/dgt\nStatcastG: Julia pipeline for multi-facet reliability analysis of MLB Statcast plate-appearance data. github.com/rckaruna/StatcastG\nfairness-gtheory: R code for reliable fairness auditing via multivariate generalizability theory. github.com/rckaruna/fairness-gtheory\nMARE-code: companion R code for minimum-aberration random-effect designs (MARE). github.com/rckaruna/MARE-code\nForecasting application: a live win-probability tool for Twenty20 international cricket. See projects"
-  },
-  {
-    "objectID": "teaching.html",
-    "href": "teaching.html",
-    "title": "Teaching",
-    "section": "",
-    "text": "I teach across the introductory-to-advanced range at the University of the Fraser Valley, and have taught at Langara College and the University of British Columbia. Much of it is service teaching, statistics for students in the sciences, health sciences, business, and social sciences, where the goal is for students to run and interpret their own analyses, not just pass an exam."
-  },
-  {
-    "objectID": "teaching.html#courses",
-    "href": "teaching.html#courses",
-    "title": "Teaching",
-    "section": "Courses",
-    "text": "Courses\n\n\n\n\n\n\n\n\nCourse\nTopic\nSoftware\n\n\n\n\nSTAT 104\nIntroductory statistics\nMinitab\n\n\nSTAT 106\nStatistics I\nMinitab/R\n\n\nSTAT 270\nIntroduction to probability & statistics\nR\n\n\nSTAT 315\nApplied Regression Analysis\nR\n\n\nSTAT 402\nApplied GLMs & survival analysis\nR\n\n\n\n\nHow I teach it"
-  },
-  {
-    "objectID": "teaching.html#approach",
-    "href": "teaching.html#approach",
-    "title": "Teaching",
-    "section": "Approach",
-    "text": "Approach\nJohn Tukey said that the best part of being a statistician is that you get to “play in everyone’s backyard.” That is what drew me to the subject as an undergraduate, and it is what I try to pass on.\nService teaching carries a particular challenge. Many students arrive because a statistics course is required for their program, expecting something abstract and intimidating. I treat that as the opportunity it is: these are exactly the people who will go on to use statistics in a lab, a clinic, or a business, and who benefit most from seeing it work. New concepts get introduced through real applications drawn from the news, from published research, or from studies the students themselves propose to answer questions they care about. The aim is that they leave looking at everyday claims with a statistical eye.\nClasses are built around participation rather than transcription. Students work through problems collectively, applying what they have just learned, which builds the judgment that carrying a method from a textbook into a real setting requires. A well-chosen graphic, quotation, or cartoon can open a genuine conversation about a statistical idea, and I use them freely; a class people enjoy is a class they remember.\nComputing is woven through the courses rather than bolted on at the end. Students work in R, in RStudio and Jupyter notebooks, with real data and reproducible workflows, so they leave with a habit that transfers to a thesis, a lab, or a job rather than a set of formulas. Course materials and solution keys are written in LaTeX for clarity.\n\nSupervision & outreach"
-  },
-  {
-    "objectID": "teaching.html#beyond-the-classroom",
-    "href": "teaching.html#beyond-the-classroom",
-    "title": "Teaching",
-    "section": "Beyond the classroom",
-    "text": "Beyond the classroom\nI supervise undergraduate research projects at UFV, most recently a project on the construction of orthogonal and baseline designs (2023) and an honours project building a WeBWorK question programmer (2023). Outside the department, I judge undergraduate posters at UFV Student Research Day and senior projects at the Fraser Valley Regional Science Fair, and I have run hands-on activity stations at Math Mania events that introduce elementary students to mathematical reasoning through games and puzzles.\n\nProfessional development"
-  },
-  {
-    "objectID": "teaching.html#keeping-the-toolkit-current",
-    "href": "teaching.html#keeping-the-toolkit-current",
-    "title": "Teaching",
-    "section": "Keeping the toolkit current",
-    "text": "Keeping the toolkit current\nStatistical practice moves, and I train to stay with it. Recent professional development includes workshops and courses in:\n\nAnalyzing Large Datasets with the Julia Language\nVersion Control with Git and GitHub\nModular Design and Automated Testing with R\nIntroduction to Big Data & Machine Learning for Survey Researchers & Social Scientists\nAdvanced Visualization in R: R Shiny\nIntroduction to Effective Visualization\nIntroduction to Discrete Choice Modeling in R\nIntroduction to Statistical Machine Learning in R\nData Science and Analytics: Introduction to Data Cleaning, Querying, and Modelling at Scale\nOpen Source Solutions for Online Teaching, Assessment and Grading\nExploratory Data Analysis using R Markdown\nInstructional Skills Workshop (ISW)"
+    "objectID": "posts/covering-arrays/index.html#what-a-covering-array-does-not-do",
+    "href": "posts/covering-arrays/index.html#what-a-covering-array-does-not-do",
+    "title": "You cannot test every combination, and you may not need to",
+    "section": "What a covering array does not do",
+    "text": "What a covering array does not do\nThree limits are worth stating.\n\nA pairwise array guarantees nothing about faults that need three settings together. Arrays that cover every triple exist, and they cost more tests. How far to go depends on what a missed fault costs.\nThe array says which configurations to run. It does not say what the correct output is. For statistical software this is the harder half of the problem, because the correct answer is often a number that is only known approximately.\nReal options have constraints. Some combinations are not allowed, and some options have more than two values. Both can be handled, but the construction takes more care than the tables above.\n\nWithin those limits, the argument is the same one that runs through all of experimental design. Runs are expensive, and a well chosen set of runs answers many questions at once.\nReference. Kuhn, D. R., Wallace, D. R., and Gallo, A. M. (2004). Software fault interactions and implications for software testing. IEEE Transactions on Software Engineering 30(6), 418–421.\nTest design for statistical and machine-learning software is part of my consulting practice."
   },
   {
     "objectID": "consulting.html",
@@ -805,74 +805,158 @@
     "text": "Start a conversation\nTell me what you’re working on and where you are in it: designing a study, stuck on an analysis, or needing a dashboard built. The earlier in a project I’m involved, the more I can help.\nA useful first message covers five things:\n\nThe question you are trying to answer.\nWhere the data stands: planned, being collected, or in hand.\nYour deadline.\nWho will use the result: a thesis committee, a journal, a funder, or a management team.\nWhether an ethics board or a grant is involved.\n\nThe email button opens a message with these headings already in place. I usually reply within two working days. If you want to prepare further, see Preparing for a consultation.\nEmail me →\nCopy email address\n\n\nconsulting@rckaruna.ca · Fraser Valley, British Columbia · ORCID 0009-0008-2459-1569\nConsulting is a private practice and is separate from my role at the University of the Fraser Valley."
   },
   {
-    "objectID": "posts/covering-arrays/index.html",
-    "href": "posts/covering-arrays/index.html",
-    "title": "You cannot test every combination, and you may not need to",
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
     "section": "",
-    "text": "A program with ten on/off options has \\(2^{10} = 1{,}024\\) configurations. With twenty options it has more than a million. Nobody tests all of them. The usual response is to test the default configuration thoroughly, try a few others that seem important, and hope.\nThere is a better response, and it comes from the design of experiments."
+    "text": "I teach across the introductory-to-advanced range at the University of the Fraser Valley, and have taught at Langara College and the University of British Columbia. Much of it is service teaching, statistics for students in the sciences, health sciences, business, and social sciences, where the goal is for students to run and interpret their own analyses, not just pass an exam."
   },
   {
-    "objectID": "posts/covering-arrays/index.html#where-faults-come-from",
-    "href": "posts/covering-arrays/index.html#where-faults-come-from",
-    "title": "You cannot test every combination, and you may not need to",
-    "section": "Where faults come from",
-    "text": "Where faults come from\nA fault that appears under every configuration is found quickly. The faults that survive are the ones that need a particular setting, or a particular combination of settings, before they show themselves. The useful question is how many settings have to line up.\nKuhn, Wallace, and Gallo (2004), working at the U.S. National Institute of Standards and Technology (NIST), studied software failures from a variety of domains and asked this question. They found that the failures were caused by combinations of relatively few conditions. NIST’s summary of that series of studies is that most failures were caused by one or two settings, that failures needing three or more were progressively fewer, and that all or nearly all involved six settings or fewer.\nIf that pattern holds for your software, then a test suite does not have to cover every configuration. It has to cover every pair of settings, and perhaps every triple."
+    "objectID": "teaching.html#courses",
+    "href": "teaching.html#courses",
+    "title": "Teaching",
+    "section": "Courses",
+    "text": "Courses\n\n\n\n\n\n\n\n\nCourse\nTopic\nSoftware\n\n\n\n\nSTAT 104\nIntroductory statistics\nMinitab\n\n\nSTAT 106\nStatistics I\nMinitab/R\n\n\nSTAT 270\nIntroduction to probability & statistics\nR\n\n\nSTAT 315\nApplied Regression Analysis\nR\n\n\nSTAT 402\nApplied GLMs & survival analysis\nR\n\n\n\n\nHow I teach it"
   },
   {
-    "objectID": "posts/covering-arrays/index.html#covering-every-pair",
-    "href": "posts/covering-arrays/index.html#covering-every-pair",
-    "title": "You cannot test every combination, and you may not need to",
-    "section": "Covering every pair",
-    "text": "Covering every pair\nTake three on/off options. There are eight configurations, but four tests are enough to see every pair of options at every combination of values:\n\n\n\nTest\nA\nB\nC\n\n\n\n\n1\noff\noff\noff\n\n\n2\noff\non\non\n\n\n3\non\noff\non\n\n\n4\non\non\noff\n\n\n\nPick any two columns. The four combinations off/off, off/on, on/off, and on/on each appear once. A fault that needs, say, A on and C off will be exercised by test 4.\nA table with this property is called a covering array. Readers of the earlier post on factorial designs will recognize this one as a half fraction of the \\(2^3\\) factorial.\nThe saving grows quickly with the number of options. For ten on/off options, six tests cover every pair:\n\n\n\nTest\nO1\nO2\nO3\nO4\nO5\nO6\nO7\nO8\nO9\nO10\n\n\n\n\n1\non\non\non\non\non\non\non\non\non\non\n\n\n2\non\non\non\non\noff\noff\noff\noff\noff\noff\n\n\n3\non\noff\noff\noff\non\non\non\noff\noff\noff\n\n\n4\noff\non\noff\noff\non\noff\noff\non\non\noff\n\n\n5\noff\noff\non\noff\noff\non\noff\non\noff\non\n\n\n6\noff\noff\noff\non\noff\noff\non\noff\non\non\n\n\n\nAny two columns of this table show all four combinations. Six tests stand in for 1,024 configurations, as far as pairs are concerned. The number of tests needed grows roughly with the logarithm of the number of options, so a hundred options need only a few more."
+    "objectID": "teaching.html#approach",
+    "href": "teaching.html#approach",
+    "title": "Teaching",
+    "section": "Approach",
+    "text": "Approach\nJohn Tukey said that the best part of being a statistician is that you get to “play in everyone’s backyard.” That is what drew me to the subject as an undergraduate, and it is what I try to pass on.\nService teaching carries a particular challenge. Many students arrive because a statistics course is required for their program, expecting something abstract and intimidating. I treat that as the opportunity it is: these are exactly the people who will go on to use statistics in a lab, a clinic, or a business, and who benefit most from seeing it work. New concepts get introduced through real applications drawn from the news, from published research, or from studies the students themselves propose to answer questions they care about. The aim is that they leave looking at everyday claims with a statistical eye.\nClasses are built around participation rather than transcription. Students work through problems collectively, applying what they have just learned, which builds the judgment that carrying a method from a textbook into a real setting requires. A well-chosen graphic, quotation, or cartoon can open a genuine conversation about a statistical idea, and I use them freely; a class people enjoy is a class they remember.\nComputing is woven through the courses rather than bolted on at the end. Students work in R, in RStudio and Jupyter notebooks, with real data and reproducible workflows, so they leave with a habit that transfers to a thesis, a lab, or a job rather than a set of formulas. Course materials and solution keys are written in LaTeX for clarity.\n\nSupervision & outreach"
   },
   {
-    "objectID": "posts/covering-arrays/index.html#how-this-differs-from-a-factorial-experiment",
-    "href": "posts/covering-arrays/index.html#how-this-differs-from-a-factorial-experiment",
-    "title": "You cannot test every combination, and you may not need to",
-    "section": "How this differs from a factorial experiment",
-    "text": "How this differs from a factorial experiment\nA fractional factorial design and a covering array look alike, but they answer different questions.\nA factorial experiment is built to estimate effects. Each pair of settings should appear equally often, so that the estimates are balanced and precise. That is the defining property of an orthogonal array.\nA test suite is built to detect faults. A combination that triggers a fault needs to appear once. The covering array drops the requirement of equal frequency and keeps only the requirement of presence. That weaker requirement is why it can be so much smaller."
+    "objectID": "teaching.html#beyond-the-classroom",
+    "href": "teaching.html#beyond-the-classroom",
+    "title": "Teaching",
+    "section": "Beyond the classroom",
+    "text": "Beyond the classroom\nI supervise undergraduate research projects at UFV, most recently a project on the construction of orthogonal and baseline designs (2023) and an honours project building a WeBWorK question programmer (2023). Outside the department, I judge undergraduate posters at UFV Student Research Day and senior projects at the Fraser Valley Regional Science Fair, and I have run hands-on activity stations at Math Mania events that introduce elementary students to mathematical reasoning through games and puzzles.\n\nProfessional development"
   },
   {
-    "objectID": "posts/covering-arrays/index.html#what-a-covering-array-does-not-do",
-    "href": "posts/covering-arrays/index.html#what-a-covering-array-does-not-do",
-    "title": "You cannot test every combination, and you may not need to",
-    "section": "What a covering array does not do",
-    "text": "What a covering array does not do\nThree limits are worth stating.\n\nA pairwise array guarantees nothing about faults that need three settings together. Arrays that cover every triple exist, and they cost more tests. How far to go depends on what a missed fault costs.\nThe array says which configurations to run. It does not say what the correct output is. For statistical software this is the harder half of the problem, because the correct answer is often a number that is only known approximately.\nReal options have constraints. Some combinations are not allowed, and some options have more than two values. Both can be handled, but the construction takes more care than the tables above.\n\nWithin those limits, the argument is the same one that runs through all of experimental design. Runs are expensive, and a well chosen set of runs answers many questions at once.\nReference. Kuhn, D. R., Wallace, D. R., and Gallo, A. M. (2004). Software fault interactions and implications for software testing. IEEE Transactions on Software Engineering 30(6), 418–421.\nTest design for statistical and machine-learning software is part of my consulting practice."
+    "objectID": "teaching.html#keeping-the-toolkit-current",
+    "href": "teaching.html#keeping-the-toolkit-current",
+    "title": "Teaching",
+    "section": "Keeping the toolkit current",
+    "text": "Keeping the toolkit current\nStatistical practice moves, and I train to stay with it. Recent professional development includes workshops and courses in:\n\nAnalyzing Large Datasets with the Julia Language\nVersion Control with Git and GitHub\nModular Design and Automated Testing with R\nIntroduction to Big Data & Machine Learning for Survey Researchers & Social Scientists\nAdvanced Visualization in R: R Shiny\nIntroduction to Effective Visualization\nIntroduction to Discrete Choice Modeling in R\nIntroduction to Statistical Machine Learning in R\nData Science and Analytics: Introduction to Data Cleaning, Querying, and Modelling at Scale\nOpen Source Solutions for Online Teaching, Assessment and Grading\nExploratory Data Analysis using R Markdown\nInstructional Skills Workshop (ISW)"
   },
   {
-    "objectID": "posts/valuing-health-states/index.html",
-    "href": "posts/valuing-health-states/index.html",
-    "title": "How do you put a number on a health state?",
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
     "section": "",
-    "text": "When a health system decides whether to pay for a new treatment, it needs to compare very different benefits. One drug reduces pain. Another restores mobility. A third extends life by a few months. To compare them, health economists use a common scale on which full health is 1 and being dead is 0. A year lived in a state valued at 0.7 counts as 0.7 of a quality-adjusted life year.\nThe question is where a number like 0.7 comes from."
+    "text": "My research has two lines. The first is the design of experiments, mainly fractional factorial and orthogonal designs under the baseline parameterization. The second is measurement reliability through generalizability theory, with applications in sport. Current work carries the reliability methods into two newer settings: the evaluation of machine-learning models and the testing of software."
   },
   {
-    "objectID": "posts/valuing-health-states/index.html#describing-a-health-state",
-    "href": "posts/valuing-health-states/index.html#describing-a-health-state",
-    "title": "How do you put a number on a health state?",
-    "section": "Describing a health state",
-    "text": "Describing a health state\nThe usual starting point is a short questionnaire. The most widely used one, the EQ-5D-5L, describes health on five dimensions: mobility, self-care, usual activities, pain or discomfort, and anxiety or depression. Each dimension has five levels, from no problems to extreme problems.\nFive dimensions with five levels each give \\(5^5 = 3{,}125\\) possible health states. Each one needs a value. The full table of values for a country is called a value set."
+    "objectID": "research.html#publications",
+    "href": "research.html#publications",
+    "title": "Research",
+    "section": "Publications",
+    "text": "Publications\n\nCatalan Bounds for Symmetric Strength-Two Orthogonal Arrays. Journal of Combinatorial Designs 35(1). doi: 10.1002/jcd.70039\nBias reduction via complementation of orthogonal arrays under a baseline parameterization. Statistics & Probability Letters 237 (2026), art. 110819. doi: 10.1016/j.spl.2026.110819\nResponse-scale reliability for count measurements: distributional generalizability theory for hurdle models, with an application to Twenty20 cricket. Australian & New Zealand Journal of Statistics 68(4), 2026. doi: 10.1111/anzs.70069\nCompromise designs by augmenting the second-order Rechtschaffner design under a baseline parameterization. Communications in Statistics - Theory and Methods (2026), in press. doi: 10.1080/03610926.2026.2757791\nIs it time for a more analytical approach? Suboptimal shot selection strategies in handball. (with A. G. Laxdal, S. Þorgeirsson, J. M. Saavedra, A. Ivarsson, Ó. Sigurgeirsson, and T. Haugen) International Journal of Sports Science & Coaching (2025). doi: 10.1177/17479541251369049\nOn the existence and constructions of orthogonal designs. (with Boxin Tang) Australian & New Zealand Journal of Statistics 60 (2018), 471–480. doi: 10.1111/anzs.12247\nCompromise designs under baseline parametrization. (with Boxin Tang) Journal of Statistical Planning and Inference 190 (2017), 32–38. doi: 10.1016/j.jspi.2017.04.003\n\n\nThe 2017 and 2018 design papers have since been cited in applied work across textile engineering, food science, hydrology, and mining.\n\n\nIn review"
   },
   {
-    "objectID": "posts/valuing-health-states/index.html#asking-people-to-choose",
-    "href": "posts/valuing-health-states/index.html#asking-people-to-choose",
-    "title": "How do you put a number on a health state?",
-    "section": "Asking people to choose",
-    "text": "Asking people to choose\nNobody can be asked to rate 3,125 states. One common approach is a discrete choice experiment. A respondent sees two health states side by side and says which one they would prefer to live in. Each respondent answers a modest number of these questions, and a statistical model turns the pattern of choices across many respondents into a value for every state.\nThe values are estimates. They depend on which people were asked and on which pairs they were shown."
+    "objectID": "research.html#manuscripts-in-review",
+    "href": "research.html#manuscripts-in-review",
+    "title": "Research",
+    "section": "Manuscripts in review",
+    "text": "Manuscripts in review\n\nMinimum β-aberration under a baseline parameterization for quantitative factors. Revision requested, Journal of Statistical Planning and Inference (JSPI).\nAnchored stratification arrays. Under review, The Canadian Journal of Statistics.\nGame-state smoothers and lineup ratings for chase win probability in Twenty20 international cricket. (with D. L. Walpitage) Revised manuscript submitted, Journal of Sports Analytics (JSA).\nHow Many Matches Before a Shooting Indicator Is Trustworthy? Generalizability of Team Shooting Performance in Elite Handball. Revised manuscript submitted, International Journal of Sports Science & Coaching (IJSSC).\n\n\nNon-refereed"
   },
   {
-    "objectID": "posts/valuing-health-states/index.html#two-statistical-questions",
-    "href": "posts/valuing-health-states/index.html#two-statistical-questions",
-    "title": "How do you put a number on a health state?",
-    "section": "Two statistical questions",
-    "text": "Two statistical questions\nWhich pairs should be shown? There are 4,881,250 distinct pairs of states, and a study can show only a small fraction of them. Some pairs carry almost no information, for example when one state is better on every dimension. Choosing an efficient set of pairs is a design-of-experiments problem, and a good design gets the same precision from fewer respondents.\nHow dependable are the resulting values? A value set is used as if it were fixed. In practice, a different sample of respondents or a different set of pairs would have produced somewhat different values. Knowing how much they would move, and which design choices control that, is a measurement question.\nBoth questions matter outside the statistics. A value set feeds into decisions about which treatments are funded, so a small shift in the values can change which side of a threshold a treatment falls on."
+    "objectID": "research.html#conference-contributions",
+    "href": "research.html#conference-contributions",
+    "title": "Research",
+    "section": "Conference contributions",
+    "text": "Conference contributions\n\nKarunanayaka, R.C. (2022). On the existence and constructions of orthogonal designs. Presented at the Statistical Society of Canada (SSC), 2022.\nWalpitage D.L., Pathirage, D.P.N.A., Chamara, K.T.R., Pitigala, S.P. & Silva D.G.C.D. (2014). Investigating the reliability of a batting ability measurement system for T20 cricket: An application of random effects ANOVA through generalizability theory. Proceedings of International Statistics Conference 2014, Institute of Applied Statistics, Sri Lanka, 213.\nWalpitage, D.L., Pathirage, D.P.N.A., Dharmawardena, J.S.N.P., Chamara, K.T.R., Mohomad, M.H., Silva, D.G.C.D., Narasinghe, N.L.T.D. (2013, September). Standard ECG: Short dramas to introduce abstract statistical concepts. Paper presented for the European Network for Business and Industrial Statistics (ENBIS) Greenfield Challenge Award, 13th Annual Conference of ENBIS, Ankara, Turkey.\n\n\nOngoing work"
   },
   {
-    "objectID": "posts/valuing-health-states/index.html#why-i-am-writing-about-this",
-    "href": "posts/valuing-health-states/index.html#why-i-am-writing-about-this",
-    "title": "How do you put a number on a health state?",
-    "section": "Why I am writing about this",
-    "text": "Why I am writing about this\nDuring my sabbatical I am working remotely on the second question with colleagues at the Centre for Health Economics Research and Evaluation (CHERE) at the University of Technology Sydney, where I hold an honorary visiting appointment. The work is in progress, and I will write about results once they are published.\nDesigning choice experiments and assessing the reliability of measurements are both part of my consulting practice."
+    "objectID": "research.html#active-program",
+    "href": "research.html#active-program",
+    "title": "Research",
+    "section": "Active program",
+    "text": "Active program\nBeyond the manuscripts above, I maintain an active research program in measurement reliability, experimental design, and sports analytics, including the reliability of AI and machine-learning evaluation, with further work at various stages. The interactive tools the program produces are on the projects page.\n\nService"
+  },
+  {
+    "objectID": "research.html#peer-review",
+    "href": "research.html#peer-review",
+    "title": "Research",
+    "section": "Peer review",
+    "text": "Peer review\nReviewer for the Journal of Sports Analytics (2023, 2024) and the International Journal of Sports Science & Coaching (2026).\n\nSoftware"
+  },
+  {
+    "objectID": "research.html#code-tools",
+    "href": "research.html#code-tools",
+    "title": "Research",
+    "section": "Code & tools",
+    "text": "Code & tools\n\ndgt: R package for distributional generalizability theory: response-scale reliability for non-Gaussian mixed models. github.com/rckaruna/dgt\nStatcastG: Julia pipeline for multi-facet reliability analysis of MLB Statcast plate-appearance data. github.com/rckaruna/StatcastG\nfairness-gtheory: R code for reliable fairness auditing via multivariate generalizability theory. github.com/rckaruna/fairness-gtheory\nMARE-code: companion R code for minimum-aberration random-effect designs (MARE). github.com/rckaruna/MARE-code\nForecasting application: a live win-probability tool for Twenty20 international cricket. See projects"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Tell me what you’re working on and where you are in it: designing a study, stuck on an analysis, or needing a dashboard built. The earlier in a project I’m involved, the more I can help.\nA useful first message covers five things:\n\nThe question you are trying to answer.\nWhere the data stands: planned, being collected, or in hand.\nYour deadline.\nWho will use the result: a thesis committee, a journal, a funder, or a management team.\nWhether an ethics board or a grant is involved.\n\nThe email button opens a message with these headings already in place. I usually reply within two working days. If you want to prepare further, see Preparing for a consultation.\nEmail me →\nCopy email address\n\n\nconsulting@rckaruna.ca · Fraser Valley, British Columbia\nConsulting is a private practice and is separate from my role at the University of the Fraser Valley."
+  },
+  {
+    "objectID": "posts/finishing-skill-xg/index.html",
+    "href": "posts/finishing-skill-xg/index.html",
+    "title": "Is a striker who beats his xG a good finisher?",
+    "section": "",
+    "text": "Expected goals, or xG, gives every shot a probability of becoming a goal, based on where it was taken from and how. Add up those probabilities over a season and you get the number of goals an average finisher would have scored from the same chances. A striker who scores more than that number is said to be finishing well. One who scores fewer is said to be wasteful.\nIt is a reasonable idea, and the number is now quoted on every broadcast. The question a statistician asks is how much of the gap between goals and xG could happen by chance."
+  },
+  {
+    "objectID": "posts/finishing-skill-xg/index.html#one-season-of-shots",
+    "href": "posts/finishing-skill-xg/index.html#one-season-of-shots",
+    "title": "Is a striker who beats his xG a good finisher?",
+    "section": "One season of shots",
+    "text": "One season of shots\nTake a striker who has 80 shots in a season, each worth about 0.12 expected goals. His xG for the season is 9.6.\nEven if he is exactly an average finisher, he will not score exactly 9.6 goals. Each shot either goes in or it does not, and the number of goals varies from season to season around 9.6. For shots like these, the standard deviation of that variation is about 2.9 goals.\nSo an average finisher will often finish a season 3 goals above his xG, or 3 below, by luck alone. A gap of that size, which commentators treat as a verdict on a player’s finishing, is about one standard deviation of chance."
+  },
+  {
+    "objectID": "posts/finishing-skill-xg/index.html#how-long-does-it-take-to-see-real-skill",
+    "href": "posts/finishing-skill-xg/index.html#how-long-does-it-take-to-see-real-skill",
+    "title": "Is a striker who beats his xG a good finisher?",
+    "section": "How long does it take to see real skill?",
+    "text": "How long does it take to see real skill?\nSuppose the striker really is better than average, and converts his chances at a rate 10% higher than xG expects: 0.132 per shot instead of 0.12. Over a season of 80 shots, that skill is worth about one extra goal. The chance variation is close to three goals.\nFor the skill to stand out clearly, at about two standard deviations of chance, the arithmetic says he needs roughly 2,900 shots. At 80 shots a season, that is more than 35 seasons, which is longer than any career.\nThe numbers are illustrative, and real shots differ in quality, which changes the details. The conclusion is hard to escape: over the seasons a player actually plays, a gap between goals and xG is mostly noise, unless the gap is very large."
+  },
+  {
+    "objectID": "posts/finishing-skill-xg/index.html#what-this-does-and-does-not-mean",
+    "href": "posts/finishing-skill-xg/index.html#what-this-does-and-does-not-mean",
+    "title": "Is a striker who beats his xG a good finisher?",
+    "section": "What this does and does not mean",
+    "text": "What this does and does not mean\nIt does not mean finishing skill is a myth. Some players almost certainly finish better than others. It means a single season, or even a few seasons, of goals minus xG is too little data to tell who they are.\nIt also does not mean xG is a poor tool. Its strength is that it is built from many shots across many players, which makes it far more stable than goals. The trouble starts when a team-level or league-level tool is used to judge one player over one season."
+  },
+  {
+    "objectID": "posts/finishing-skill-xg/index.html#even-xg-needs-time",
+    "href": "posts/finishing-skill-xg/index.html#even-xg-needs-time",
+    "title": "Is a striker who beats his xG a good finisher?",
+    "section": "Even xG needs time",
+    "text": "Even xG needs time\nThe arithmetic above is about goals minus xG. A related question is how many matches a player’s xG itself needs before it can rank players dependably. I have been studying this with event data from five recent men’s international tournaments.\nIt takes more than one tournament. Only about one-eighth of the match-to-match variation in a player’s xG reflects stable ability. The rest comes from the match, the opponent, and the circumstances. At that level, ranking attacking players dependably takes roughly 27 matches, or about three tournament cycles. Spreading observations across tournaments helps more than adding matches within one.\nOne result surprised me. If you count only the matches in which a player took a shot, defenders look like the most consistent xG producers. Count every match they played, including the many with no shots, and they become the least consistent, while forwards become the most. Which matches you include can reverse the answer, and the same risk applies to any statistic a player records only now and then."
+  },
+  {
+    "objectID": "posts/finishing-skill-xg/index.html#the-general-lesson",
+    "href": "posts/finishing-skill-xg/index.html#the-general-lesson",
+    "title": "Is a striker who beats his xG a good finisher?",
+    "section": "The general lesson",
+    "text": "The general lesson\nThis is the same question I have written about for batting averages and counts in general: how many observations does a number need before it describes the player rather than the luck? For a rare event like a goal, the answer is usually far more than a season provides.\nHow many games, shots, or sessions a performance measure needs before it can be trusted is a question I help sports organizations answer. See work with sports organizations."
+  },
+  {
+    "objectID": "posts/handball-dependability/index.html",
+    "href": "posts/handball-dependability/index.html",
+    "title": "How many observations before a statistic means anything?",
+    "section": "",
+    "text": "Coaches, analysts, and managers rank people on performance indicators — shooting percentage, conversion rate, error rate — often after only a handful of observations. The uncomfortable question is whether those numbers reflect the person or just the occasion."
+  },
+  {
+    "objectID": "posts/handball-dependability/index.html#the-framing",
+    "href": "posts/handball-dependability/index.html#the-framing",
+    "title": "How many observations before a statistic means anything?",
+    "section": "The framing",
+    "text": "The framing\nThis is a measurement problem, and generalizability theory is built for it. A G-study decomposes the variance in an indicator into the part attributable to the thing you care about (the signal) and the parts attributable to occasion-to-occasion fluctuation and residual noise. A decision study then answers the practical question directly: how many observations do you need before the indicator dependably separates one performer from another?\nThe answers are frequently sobering. Across the sports settings I’ve studied, indicators differ sharply in how quickly they stabilize — some are trustworthy within a handful of games, while others need more observations than a season typically provides before the ranking they imply means anything."
+  },
+  {
+    "objectID": "posts/handball-dependability/index.html#why-it-matters",
+    "href": "posts/handball-dependability/index.html#why-it-matters",
+    "title": "How many observations before a statistic means anything?",
+    "section": "Why it matters",
+    "text": "Why it matters\nIf a metric needs fifteen matches to be reliable and you’re acting on three, you’re ranking noise. The value of the decision-study table is that it tells you, per indicator, where that line sits — so you know which numbers to trust early and which to wait on. The same logic applies far beyond sport: clinical measures, quality-control metrics, student assessment.\nThe dgt R package implements these calculations."
   },
   {
     "objectID": "posts/batting-average-reliability/index.html",

@@ -1,0 +1,145 @@
+---
+title: "Rank 501, give or take 250: what BC's school report card can support"
+description: "The Fraser Institute ranks 1,032 BC elementary schools to the unit and prints no margin of error. I rebuilt the rating from open data and tested it against results it had not seen."
+author: "Ruwan C. Karunanayaka"
+date: "2026-12-06"
+categories: [public data, education, measurement, methodology]
+image: fig-rank-intervals.png
+---
+
+In September the Fraser Institute published its 2026 report card on British Columbia's elementary schools. It rates 1,032 schools from 0 to 10, ranks them, and gives no margin of error. I rebuilt the rating from the ministry's open data and tested what it can support.
+
+## The short version
+
+The report card sorts BC elementary schools into strong and weak results dependably. It does not support the precision it prints.
+
+- A one-year rating carries a margin of about one point on the 10-point scale.
+- A school ranked 501st of 1,032 could sit anywhere from about 250th to 740th. For half of the schools, the data cannot say whether the school is above or below the middle.
+- Two of the eight indicators, worth a fifth of the rating, do not repeat from one year to the next. A quarter of schools are rated without them under a rule the report card does not state.
+- About two of every three trend flags are what chance alone produces.
+- The report card's own five-year rating is the better number. I tested it against results it had not seen.
+
+## What the report card measures
+
+Each year the Fraser Institute rates BC elementary schools from 0 to 10 and ranks them. The [2026 edition](https://www.fraserinstitute.org/sites/default/files/2026-08/british-columbia-elementary-school-rankings-2026.pdf) rates 1,032 schools on Foundation Skills Assessment (FSA) results from the 2024/25 school year. Students in grades 4 and 7 write the FSA each autumn.
+
+The rating combines eight indicators.
+
+| Indicator | Weight |
+|:---|---:|
+| Average score on four tests: grade 4 and grade 7, literacy and numeracy | 45% |
+| Share of tests below expectations | 25% |
+| Share of tests not written | 10% |
+| Gap between girls and boys, grade 7 literacy | 10% |
+| Gap between girls and boys, grade 7 numeracy | 10% |
+
+Each indicator is standardized across schools, weighted, and converted to the 0-to-10 scale. Ratings are printed to one decimal and ranks to the unit. The report card gives no margin of error for either.
+
+Two facts about the inputs matter for everything below. The median school has 35 students writing each test. And every year the grade 4 and grade 7 classes are different children.
+
+## As a broad guide, the rating holds
+
+The same schools get similar ratings a year apart. Across about 720 schools with grade 4 and grade 7 results, one year's rating and the next have a correlation of 0.87.
+
+Lasting differences between schools account for 86% of the variation in a one-year composite of the four average scores. A parent who reads "top fifth" or "bottom fifth" is reading something real.
+
+I rebuilt the rating from the ministry's open data to run these tests. Where every indicator can be rebuilt, the rebuilt rating is within 0.17 points of the published one. The claim that the rankings are mostly noise does not hold, and I do not make it.
+
+## The margin on a rating and on a rank
+
+A one-year rating has a 95% margin of about one point. The margin is 0.7 for the largest tenth of schools and 1.6 for the smallest tenth. It describes where the school's long-run rating could sit once this year's particular classes are set aside.
+
+One point is a long way in the middle of the table. Between ratings of 5.0 and 7.0 the report card packs about 25 schools into each tenth of a point. A school rated 6.0 is ranked 501st, and one margin either side runs from about 250th to 740th.
+
+![](fig-rank-intervals.png){fig-alt="For each of 756 schools, a vertical line shows the 95% interval for its long-run rank against the rank it was given. The lines are short at the top and bottom of the table and span hundreds of places in the middle."}
+
+For 49% of schools the interval includes the midpoint of the table. Two mid-table schools need to be about 1.1 rating points apart before their order is 90% sure. Among the 756 schools I could test, that is 150 to 200 places.
+
+The year-to-year record agrees. Half of the schools moved by half a point or more from one year to the next, and one in four moved more than 110 places.
+
+I checked the margins on 2025/26 results, which the ministry published after the report card came out. Intervals built to cover 95% of schools covered 92%, so the margins are, if anything, slightly too narrow.
+
+## Class size sets the margin
+
+The margin depends on class size and on little else. Dependability is the share of the differences between schools that would still be there with another year's classes. It is 0.82 for a rating built on 15 students per test, 0.91 at 35 students, and 0.96 at 80.
+
+![](fig-class-size.png){fig-alt="Dependability of a school's composite score rises with the number of students writing each test, from about 0.75 at 10 students to 0.95 at 100 for one year of results; a five-year average is above 0.93 at every size."}
+
+A class is also less informative than its size suggests. If each class were a random draw of children, 35 students would produce a known amount of noise. The observed noise is 2.3 times that. Children in one class share a teacher and a room.
+
+Among public schools alone the ranking is weaker, because the spread between schools is narrower. For 59% of public schools the interval includes the midpoint.
+
+## Two indicators that add scatter
+
+Two of the eight indicators are gender gaps: the difference between girls' and boys' average scores in grade 7 literacy and in grade 7 numeracy. A smaller gap rates higher, whichever sex is ahead. Together they carry 20% of the rating.
+
+The [2023 edition](https://www.fraserinstitute.org/sites/default/files/bc-elementary-school-rankings-2023-15551.pdf) printed each school's gap for five years, so the indicator can be checked against itself. Across 740 pairs of consecutive years in 124 schools, the correlation between a school's gap and its gap the next year is 0.03. The sex that is ahead changes from one year to the next in 38% of cases.
+
+![](fig-gender-gap.png){fig-alt="Two scatter plots, numeracy and reading or literacy. Each point is one school's grade 7 gender gap in one year against its gap the next year. The points form a round cloud with no slope."}
+
+The reason is arithmetic. A class of 25 is about 12 girls and 13 boys. The difference between two averages that small has a standard error of about 36 points, and the typical printed gap is about 30.
+
+Small schools get no gap at all. Matched to ministry data, a gap was calculated in none of 35 schools with 19 or fewer grade 7 students writing, and in 63 of 67 schools with 30 or more. The pattern fits a rule of at least 10 girls and 10 boys. Neither edition I read states the rule. About a quarter of schools with both grades are rated on six indicators, and the rest on eight.
+
+Just above the line the ratings scatter most. For schools with 23 to 29 grade 7 writers, the published rating differs from the rating without the gender gaps by about half a point, up or down. A second random sample of 43 schools gave the same result.
+
+![](fig-gender-gap-class-size.png){fig-alt="Published rating minus the rating rebuilt without the gender-gap indicators, against the number of grade 7 writers, for 194 schools. Below 23 writers the points sit close to zero. From 23 to 29 writers they spread to a point above and below."}
+
+## Is the school improving?
+
+The report card marks schools whose results trend up or down over five years, and its news releases name the fastest-improving schools. I tested change against 2025/26.
+
+A one-year change says nothing about the next. Changes over periods that share no year have correlations of -0.08, -0.10, and +0.11.
+
+Longer changes hold in part. Of a school's change from 2021/22 to 2024/25, 67% was still there in 2025/26. About a third of the differences between schools in three-year change are lasting, and the rest belong to one unusual year.
+
+Bad years are more extreme than good ones. The tenth of schools with the largest declines recovered 0.7 of 1.7 points within a year. A large improvement is often a recovery from one bad base year.
+
+![](fig-improvers.png){fig-alt="Average rating by year for three groups of schools. The most improved tenth rises from 4.4 to 6.2 and then slips to 5.8. The most declined tenth falls from 6.2 to 4.5 and then recovers to 5.2. Other schools stay near 6.3."}
+
+Trend flags inherit the problem. A five-year trend tested at 90% confidence flags 15.2% of schools. Shuffle each school's years, which removes any trend, and 10.1% are still flagged. About two of every three flags are chance.
+
+The five schools named in recent news releases held their level in the year after. I found no sign that a named school falls back at once.
+
+## A third of the table is rated on two schools
+
+Of the 1,032 schools, 330 end before grade 7. The report card attributes to each of them the grade 7 results of its former grade 4 students, from ministry data that are not public. Those results were earned at another school, three years later.
+
+I could not rebuild these ratings, so nothing above has been tested for them. For 39 sampled schools, a rating built on the school's own grade 4 results differed from the published rating by about 0.9 points. Parents of children in these schools should know that the number describes two schools.
+
+## What to read instead
+
+The report card prints a five-year rating beside the one-year rating. The five-year rating is the better number, and the claim can be tested with the report card's own figures.
+
+For 127 sampled schools I took both printed ratings and compared them with 2025/26 results, which neither had seen. The five-year rating predicted 2025/26 with a correlation of 0.89, and the one-year rating with 0.85. With both in one model the five-year rating carried three times the weight.
+
+Three rules follow for a parent.
+
+1. Read the five-year rating before the one-year rating, and the rating before the rank.
+2. Treat schools within a point of each other as tied.
+3. Treat a one-year change, a trend arrow, and a "fastest-improving" label as weak evidence.
+
+## What this analysis cannot say
+
+- The rating measures results, not what a school adds. Nothing here separates a school's teaching from the children it enrols.
+- I rebuilt six of the eight indicators. For schools rated on eight, my margins leave out the gender gaps and are a little too narrow.
+- Published ratings for 238 schools were read from the report card by a text reader. They pass a consistency check that a single misread would fail 99% of the time. I have not checked each one by eye.
+- The printed gender gaps come from 164 schools in three stretches of the 2023 tables, all in the Lower Mainland. They are not a random sample of the province.
+- My window for change starts in 2021/22, a year later than the report card's. The FSA was redesigned that year, and the ministry treats results from then on as a new series.
+- The rule of 10 girls and 10 boys is inferred from which schools have a gap. The Fraser Institute may state it somewhere I did not read.
+
+## Data, method, and code
+
+**Data.** FSA school results for 2021/22 to 2025/26 from the [BC Data Catalogue](https://catalogue.data.gov.bc.ca/dataset/5554165d-e365-422f-bf85-4f6e4c9167dc), under the Open Government Licence. Published ratings and gender gaps from the Fraser Institute's [2026](https://www.fraserinstitute.org/sites/default/files/2026-08/british-columbia-elementary-school-rankings-2026.pdf) and [2023](https://www.fraserinstitute.org/sites/default/files/bc-elementary-school-rankings-2023-15551.pdf) report cards.
+
+**Method.** I rebuilt the rating for 756 schools with grade 4 and grade 7 results and checked it against 238 published ratings. Year-specific variance comes from one-year changes in the same school, modelled as a function of class size. Margins and rank intervals follow from that model and were tested on 2025/26, a year the model had not seen. The effect of the gender-gap indicators comes from published ratings sampled at random by class size, with a second sample drawn to replicate the first result. Every headline number was recomputed independently in Python.
+
+**Earlier work.** This is not the first analysis of its kind. Kane and Staiger (2002) made the general case for school accountability measures, and Goldstein and Spiegelhalter (1996) for league tables. What is added here is current BC data, a margin for each school, tests on a held-out year, and the report card's own printed numbers turned on its indicators.
+
+**Code.** The R scripts, the data files, and a table of intervals for each of the 756 schools are available on request: consulting@rckaruna.ca.
+
+### References
+
+Goldstein, H., and Spiegelhalter, D. J. (1996). League tables and their limitations: statistical issues in comparisons of institutional performance. *Journal of the Royal Statistical Society, Series A*, 159(3), 385-443.
+
+Kane, T. J., and Staiger, D. O. (2002). The promise and pitfalls of using imprecise school accountability measures. *Journal of Economic Perspectives*, 16(4), 91-114.
