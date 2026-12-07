@@ -11,7 +11,7 @@ image: fig-three-yardsticks.png
 
 For 23 years British Columbia ran a supervised Grade 12 English exam beside the mark each teacher assigned, and published both for the same students. I rebuilt those years from the province's open files. Four things stand out.
 
-1. **Teachers' marks rose.** The average course mark in English 12 went from 71.4 to 77.3. A's from teachers went from 17% of students to 32%.
+1. **Teachers' marks rose.** The average course mark in English 12 went from 71.4 to 77.3. It rose in every one of the last 17 years of the record, 2002/03 to 2018/19. A's from teachers went from 17% of students to 32%.
 2. **Two outside yardsticks did not.** Between the students in Grade 12 in 2001/02 and those in 2016/17, teachers' marks rose by close to half a standard deviation. The provincial exam, and PISA reading for the same students at age 15, each ended within a tenth of a standard deviation of where they began.
 3. **The exam was not a fixed yardstick either.** In one year, 2008/09, its average fell 2.5 points, and it fell at 87% of schools, while course marks rose as usual. The gap between the two marks averaged 3.4 points before that year and 6.8 from then on.
 4. **The exam held transcripts back.** In the last five years, 32 of every 100 students had an A from the teacher, 13 had an A on the exam, and 18 had an A on the blended transcript mark.
