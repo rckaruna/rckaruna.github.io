@@ -1,0 +1,185 @@
+---
+title: "Up 2,400%, then a seven-month low: what Surrey's extortion count can support"
+description: "One side said extortion in Surrey rose 2,400%. The other said it had fallen to a seven-month low. Both numbers come from one police count. I rebuilt it and tested both the same way."
+author: "Ruwan C. Karunanayaka"
+date: "2026-12-06"
+categories: [public data, crime statistics, measurement, methodology]
+image: fig-decline.png
+---
+
+In May the leader of the federal Opposition [said](https://www.conservative.ca/stop-extortion-says-poilievre/) extortion in Surrey was up 2,400%. In August the city's police [said](https://www.ctvnews.ca/vancouver/article/extortion-threats-in-surrey-reached-7-month-low-in-july-police-say/) extortion threats had reached a seven-month low. Both numbers are correct. Both come from one monthly count that Surrey Police Service publishes, and each was quoted before the count could carry the claim. I rebuilt the count from the police reports and tested both the same way.
+
+## The short version
+
+- The harm is real. Confirmed shootings in Surrey went from 38 in 2024 to 86 in 2025, and police tie 49 of the 86 to extortion.
+- The 2,400% compares 75 police files in the first quarter of 2026 with 3 a year earlier. One file fewer or more in that base moves the figure to 3,650% or 1,775%. Over January to October the same count is up 82%.
+- Statistics Canada's count of extortion in Surrey did not rise in 2025: 439 incidents, then 445.
+- The whole 2026 rise is in files where no shots were fired. Files with shots fired fell by half.
+- The decline is real by October 2026. It was not yet established when police first described it in April.
+- Nothing here says who is responsible, why the count rose, or why it fell.
+
+## What is being counted
+
+Surrey Police Service publishes a [monthly crime report](https://www.surreypolice.ca/crime-maps-stats). Since August 2025 the report has carried a row for extortion files. The reports label it "Extortion: South Asian Series". I will call it the series.
+
+Three things about the series matter for everything that follows.
+
+- **It is an analyst's classification.** The report notes say its files are identified by a crime analyst's review of police records. It is not an offence code, and it is not Statistics Canada's count of extortion.
+- **It counts files.** A file is not a victim. For 2025 police report 133 files and 88 victims.
+- **It was first published for August 2025.** Every count for 2024 and for January to July 2025 was assigned after the fact.
+
+I read the 15 monthly reports from August 2025 to October 2026. Each prints the month, the same month a year earlier, and the year to date. Together they give 22 months with no gaps: 133 files in 2025 and 149 in the first ten months of 2026.
+
+![](fig-monthly-series.png){fig-alt="Monthly files in the extortion series and confirmed shots fired in Surrey, January 2025 to October 2026. Files rise from near zero in early 2025 to 44 in January 2026 and fall to single digits by August 2026."}
+
+The count is preliminary, and it moves. Months that were printed twice, a year apart, differ by 1.7 files on average. The 2024 total is 12 in one police document and 9 in another.
+
+## The 2,400%
+
+The figure is the police's own. The March 2026 report prints 75 files for January to March 2026, 3 for the same months of 2025, and a change of +2,400%. The Opposition leader quoted it accurately.
+
+The arithmetic is right. The base is three files, counted after the fact.
+
+- With two files in the base the figure is +3,650%. With four it is +1,775%. Months in this series are revised by about that much.
+- Allowing for chance in both counts, the 95% interval runs from about +450% to +36,000%. That interval allows for files arriving in clusters, which they do (see the method note).
+- The first quarter of 2025 is the quietest quarter in the series. A comparison that starts there shows the largest rise available.
+
+The same events give other percentages on other bases.
+
+| Measure | Period | Later | Earlier | Change |
+|:---|:---|---:|---:|---:|
+| Police series, first quarter | 2026 v 2025 | 75 | 3 | +2,400% |
+| Police series, full year | 2025 v 2024 | 133 | 12 | +1,008% |
+| Police series, January to October | 2026 v 2025 | 149 | 82 | +82% |
+| Victims in the series, to late November | 2026 v 2025 | 82 | 74 to 80 | +1% to +9% |
+| Statistics Canada extortion incidents | 2025 v 2024 | 445 | 439 | +1% |
+| All shots fired, January to October | 2026 v 2025 | 58 | 72 | −19% |
+| Extortion-related shots fired, to late November | 2026 v 2025 | 21 | 44 | −53% |
+| Police series, August to October | 2026 v 2025 | 12 | 53 | −77% |
+
+Each row is correct. None of them is the whole account.
+
+## What Statistics Canada counted
+
+Statistics Canada publishes police-reported extortion of all kinds for each police service ([table 35-10-0184-01](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510018401)). For Surrey it shows 439 incidents in 2024 and 445 in 2025. The rate went from 63.6 to 63.2 per 100,000 people.
+
+That count did rise over the decade, from 69 incidents in 2015. The rise was spread over ten years, and it did not speed up in 2025. Across British Columbia the count fell 7% in 2025. In Vancouver it fell 27%. In Abbotsford it rose 59%.
+
+![](fig-two-counts.png){fig-alt="Statistics Canada's count of extortion in Surrey rises from 69 in 2015 to 439 in 2024 and 445 in 2025. The police series is 12 files in 2024 and 133 in 2025."}
+
+The police series held 12 files in 2024 and 133 in 2025, beside about 440 incidents a year in the national count. The two are not nested. A series file need not be coded as extortion in the national statistics, so 133 is not a share of 445. I cannot tell from public data why the national count stayed flat while the series rose elevenfold. A records request to Surrey Police Service could settle it.
+
+## Was 2025 different?
+
+Yes. The evidence is the shootings, which do not depend on anyone filing a report.
+
+- Confirmed shots fired went from 38 in 2024 to 86 in 2025. That is the highest year in the police table, which starts in 2015. The 2015 figure was 81.
+- Police attribute 2 of the 2024 shootings and 49 of the 2025 shootings to extortion. All other shootings were 36 and 37.
+- In 2025, 16 people were shot in 86 shootings: 19 for every 100. Over 2015 to 2024 the figure was 45 for every 100, and it was never below 35 in any year. There was more gunfire, and fewer people were hit by it. That is the pattern gunfire aimed at homes and businesses would produce, and it fits the police attribution without relying on it.
+- In Statistics Canada's count, discharge of a firearm with intent went from 8 incidents in 2024 to 21 in 2025.
+
+Taking out the shootings police tie to extortion leaves 36 in 2024, 37 in 2025, and 36 in the first ten months of 2026. The background level did not move. Whatever rule police use to attribute a shooting to extortion, it leaves a steady remainder, which is what a consistent rule would do.
+
+## More crime, or more reporting?
+
+Both, and the files alone cannot say how much of each.
+
+Police give the number of files in which shots were fired. That splits the series into a part that leaves physical evidence and a part that exists only when someone calls.
+
+- **Before 15 September 2025**, files with shots ran at 3 per 30 days and files without at 2.
+- **On 15 September** the city announced a $250,000 reward fund, and two days later the province announced a task force. Police say officers have [visited](https://www.surreypolice.ca/extortions) well over 1,000 businesses.
+- **After that date**, files with shots ran at 8 per 30 days and files without at 19.
+
+![](fig-with-without-shots.png){fig-alt="Extortion files per 30 days between dated police counts, split into files with and without shots fired. Files without shots jump after 15 September 2025, peak in early January 2026, and fall to 5 per 30 days by late 2026."}
+
+Shootings rose about two and a half times. Reports without a shooting rose more than nine times. In July 2025 a police spokesperson had [said](https://globalnews.ca/news/11310341/surrey-extortion) the rising count was mainly victims coming forward. The months before August 2025 were also classified after the fact, which would miss threats that left no evidence. For both reasons the jump in files cannot be read as a ninefold rise in threats.
+
+In 2026 the whole rise is in files without shots. To late November, files with shots fired went from 44 to 21. Files without went from 57 to 133.
+
+The victim counts point the same way.
+
+- Police count 82 victims in 2026 to 23 November. To the same point in 2025 they had counted 74 to 80. The number of victims is level.
+- Files per victim rose from 1.5 to 1.9. The same people were targeted again.
+- Of the first 21 victims of 2026, counted to 19 January, 16 were repeat victims. Police described the first ten as repeat victims from 2025. January 2026 is the worst month in the series, and it fell mostly on people who had already been targeted.
+- Police do not publish what they count as a repeat victim. If it means a person targeted before 2026, then 40 people were first targeted in 2026, against 88 victims in all of 2025. On the least favourable reading the figure is 72.
+
+Files rose 82% over January to October. The number of people targeted did not rise.
+
+## The decline
+
+Police described a decline four times in 2026.
+
+| Date | What was said | What it rested on |
+|:---|:---|:---|
+| 11 April | A "meaningful decline" since January ([CTV News](https://www.ctvnews.ca/vancouver/article/surrey-police-see-meaningful-decline-in-extortion-threats-shootings-since-january/)) | February and March against January |
+| 12 May | Declining cases in recent months ([Canadian Press](https://globalnews.ca/news/11847067/b-c-police-report-declining-extortions-but-combating-crisis-is-priority-minister/)) | 44 files in January, 17 in February, 14 in March, 20 in April |
+| 19 August | July a seven-month low ([CTV News](https://www.ctvnews.ca/vancouver/article/extortion-threats-in-surrey-reached-7-month-low-in-july-police-say/)) | 8 files in July against 44 in January |
+| September/October | No extortion-related shooting since July ([police newsletter](https://www.surreypolice.ca/sps-updates-newsletter)) | 18 files since July against 55 in the second quarter |
+
+January is the wrong place to measure from. It had 44 files where the other months point to about 25, and 18 of the 44 came in one week. A comparison that starts at the highest point shows a fall whether or not anything has changed.
+
+So I tested each statement three ways: against a base that is not the January peak, against the months that followed it, and against the same months of 2025.
+
+- **April.** Measured from January, the fall to February and March is 65%. Measured from the autumn of 2025 it is 37%, and that is inside what chance alone produces. April and May then came in at 20 and 22 files, above February and March. Over April to October, 2026 is level with 2025: 75 files against 79.
+- **August.** If nothing at all has changed, the latest of seven months is the lowest one time in seven. A seven-month low is weak evidence when it stands alone. June and July were 42% below February to May, which was still inside chance.
+- **What followed.** August, September, and October came in at 1, 4, and 7 files. Each is below every month from January to July, which happens one time in 120 if nothing has changed. They are 84% below the autumn of 2025 and 77% below the same months of 2025.
+
+![](fig-decline.png){fig-alt="Monthly files and shots fired from August 2025 to October 2026, with the dates of three police statements. Files step down from about 21 a month to 5 from July 2026. Shots fired step down from about 8 a month to 3."}
+
+Could a count that clusters this much produce such a fall with no change behind it? I simulated a process with a constant rate, twice the variance of a simple count, and independent months. It produced a fall this large less than once in 10,000 runs. The chance passes 5% only if seven- to nine-tenths of each month's activity carries over from the month before. A [study](https://doi.org/10.1057/palgrave.sj.8350068) of shootings in Philadelphia found that kind of carry-over lasting about two weeks.
+
+The shootings fell as well. From April to October there were 30 shootings of all kinds, against 65 in the same months of 2025. From August to October there were 8, which is about what shootings unrelated to extortion produce. Police record no extortion-related shooting after July.
+
+Two cautions. The violence did not stop: police tie five arsons to extortion in 2026, and three of them were added after mid-August. And the data end in October. A burst like January's has happened once and can happen again.
+
+## What the numbers support
+
+The numbers support three statements.
+
+- Surrey had far more shootings in 2025 than in 2024, and the increase is the part police tie to extortion.
+- Reports to police rose steeply from September 2025 and stayed high until the middle of 2026.
+- By October 2026 both the reports and the shootings had fallen to a fraction of their level a year earlier.
+
+They do not support three others.
+
+- That the amount of extortion in Surrey rose twenty-five-fold in a year. Reports in one quarter went from 3 to 75. The national count of extortion did not rise, and the number of victims did not rise.
+- That the decline was established in April. Until the autumn it could not be told apart from the January burst ending.
+- Any statement about cause. The counts show levels. They do not show why a level changed.
+
+The Opposition and the police each quoted a true number from the same table. Each was quoted at a point when the table could not yet bear the claim.
+
+## What I could not establish
+
+- How much of the rise in files was more extortion and how much was more reporting.
+- Why the national count is flat while the police series rose.
+- What police count as a repeat victim. Their page gives no definition. My reading rests on arithmetic and on how police described the first victims of 2026.
+- Whether a fixed rule decides which shootings are tied to extortion. The count for 2026 went from 22 in August to 21 in November.
+- The exact wording of two of the police statements. I worked from headlines, excerpts, and the police newsletter.
+- Anything about November and December 2026. Those reports are not out.
+- Why the level fell, and whether it will stay down.
+
+Nothing in this post bears on who is responsible. I name no victim, business, or suspect.
+
+## Data, method, and code
+
+**Data.** Surrey Police Service [monthly Crime Statistics Reports](https://www.surreypolice.ca/crime-maps-stats) for August 2025 to October 2026; the police [extortion page](https://www.surreypolice.ca/extortions) as it stood on 6 December 2026; the police table of confirmed shots fired for 2015 to 2025; and Statistics Canada [table 35-10-0184-01](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510018401), released on 22 July 2026. Dated police counts between reports come from police statements as reported by CTV News, Global News, and the Canadian Press. Statistics Canada lists Surrey twice for 2025, once for each police agency, and I added the two.
+
+**Intervals.** I compare two counts with an exact conditional method: given their total, the later count is binomial. A count of independent events would follow a Poisson distribution. These files do not. They cluster within victims, and the months vary 2.6 to 3.0 times as much as a Poisson count would. I report intervals at twice the Poisson variance and checked each conclusion at three times. Shots fired are close to Poisson.
+
+**The decline.** Three tests: monthly rates against a base other than the January peak; the order of the months, which needs no distribution; and the largest downward step in the series, compared with 20,000 simulated series that have no change in rate, extra variance, and carry-over from month to month.
+
+**Checks.** Every report was extracted from its PDF two ways and parsed in two languages, and the 60 key rows agree. The intervals, the step test, and the victim and shooting figures were recomputed in Python. The Statistics Canada counts were fetched twice.
+
+**Earlier work.** The methods are standard. The comparison of two counts is the classical conditional test (Krishnamoorthy and Thomson 2004 review it). The allowance for clustering follows Rao and Scott (1992). The warning about measuring from an extreme is regression to the mean (Barnett, van der Pols, and Dobson 2005). The two-week pattern in shootings is from Ratcliffe and Rengert (2008).
+
+**Code.** The R scripts, the extracted data, and a methods note are available on request: consulting@rckaruna.ca.
+
+### References
+
+Barnett, A. G., van der Pols, J. C., and Dobson, A. J. (2005). Regression to the mean: what it is and how to deal with it. *International Journal of Epidemiology*, 34(1), 215-220.
+
+Krishnamoorthy, K., and Thomson, J. (2004). A more powerful test for comparing two Poisson means. *Journal of Statistical Planning and Inference*, 119, 23-35.
+
+Rao, J. N. K., and Scott, A. J. (1992). A simple method for the analysis of clustered binary data. *Biometrics*, 48(2), 577-585.
+
+Ratcliffe, J. H., and Rengert, G. F. (2008). Near-repeat patterns in Philadelphia shootings. *Security Journal*, 21, 58-76.
