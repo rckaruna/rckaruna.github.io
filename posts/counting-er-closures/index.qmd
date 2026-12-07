@@ -1,0 +1,198 @@
+---
+title: "Three ways to count an emergency room closure, and what the public record says about Mission"
+description: "A released file lists 1,810 emergency department closures in British Columbia. I rank the 43 sites by closures, by hours, and by the people affected, count Mission Memorial's closed nights from Fraser Health's own notices, and ask what public data can say about the hospitals next door."
+author: "Ruwan C. Karunanayaka"
+date: "2026-12-07"
+categories: [public data, health care, measurement, methodology]
+image: fig-rank-shift.png
+---
+
+## The short version
+
+Emergency department closures in British Columbia are counted two ways in public: by the number of closures and by the hours closed. I add a third count, the hours closed times the number of people who rely on the site. I apply all three to a released file of 1,810 closures, and then look closely at Mission Memorial Hospital and the hospitals next to it. Five things stand out.
+
+1. **The ranking depends on the count.** Chetwynd had the most closures and the most closed hours. Oliver had the most person-hours, and it stood 10th by number of closures. Hudson's Hope, second by number of closures, is 21st by person-hours.
+2. **Closures lean to the night, by less than I expected.** 40% of closed hours fall between midnight and 8 a.m. Weighted by when patients arrive, an average closed hour carries 94% of the arrivals of an average hour, and the data cannot tell that from 100%.
+3. **Mission went from 5 announced nights to 90.** Fraser Health's notices list 5 closed nights at Mission Memorial in 2024, 9 in 2025, and 90 in 2026 up to 7 December. 57 of the 90 were announced as a change of hours. The provincial figure counts unplanned closures, and the record does not say whether those 57 nights are in it.
+4. **Scheduled closures are in no count.** Port Hardy's emergency department is scheduled to close for 14 hours every night. That is 5,110 hours a year, 3.9 times the largest unplanned total at any site in 2024.
+5. **Where Mission's night patients went is not in the public record.** About 35 patients would arrive at Mission on a night like the ones it closed. Fraser Health says two to five are redirected, and that the hospitals next door show no statistically significant increase. No public file counts visits by hospital, and the measures that are public do not settle it.
+
+A person-hour is not harm. It says how many people were without their nearest emergency department, and for how long. It does not say that anyone went without care. I do not rank sites on one measure, and I name no cause.
+
+## Why this matters now
+
+The Premier's mandate letter to the new Minister of Health, [reported on 26 November](https://www.cfnrfm.com/2026/11/26/ending-rural-emergency-room-closures-at-top-of-priority-list-for-new-health-ministers-mandates/), tells him to keep rural emergency rooms and maternity wards open, and sets aside a $50 million rural health fund. CHEK News [reported](https://cheknews.ca/i-want-these-rooms-open-b-c-premier-promises-to-reverse-rural-er-closures-1364255/) that the letter asks for a plan, a timeline, and results. On 4 December the minister [visited Mission Memorial Hospital](https://missioncityrecord.com/2026/12/04/mayor-asks-premier-health-minister-to-tour-mission-memorial-hospital/).
+
+Results need a count, and two are in use. News reports count closures. On 1 December the emergency department in 100 Mile House closed for the 39th time this year, as [CFJC Today reported](https://cfjctoday.com/2026/12/02/we-need-help-100-mile-house-forced-to-navigate-series-of-recurring-er-closures/). The Ministry of Health counts hours. In April the minister of the day [told the legislature](https://lims.leg.bc.ca/hdms/file/Debates/43rd2nd/20260428pm-Hansard-n166.html) that emergency departments were closed for 8,645 hours in 2024 and 7,262 hours in 2025. She confirmed that these are unplanned closures, and that hours when a department is not scheduled to open are left out.
+
+That distinction is in the news. In November a woman [died after arriving](https://www.cbc.ca/news/canada/british-columbia/port-hardy-hospital-death-9.7432947) at Port Hardy's emergency department shortly after it had closed for the night. Port Hardy closes every night on a schedule, so those hours are not closures in the provincial count.
+
+One caution on scope. This post is about measurement. It does not say why departments close or what would keep them open.
+
+## The data
+
+**The released file.** The Ministry of Health released a list of emergency department closures under freedom of information request [HTH-2024-42803](https://docs.openinfo.gov.bc.ca/Response_Package_HTH-2024-42803.pdf). The release is a scan of 47 pages. The site [healthdatabc.ca](https://healthdatabc.ca/emrg/) transcribed it to a [data file](https://healthdatabc.ca/emrg/erclosures.csv). The file has 1,810 closures at 43 sites from 1 January 2023 to 17 April 2025. Each row has a start time, an end time, a duration, and the hospital that took the patients. The closures add to 20,782 hours. Northern Health has 1,480 of them, Interior Health 291, Island Health 32, and Fraser Health 7.
+
+I checked the transcription against the scan. The number of rows matches on every page. Start and end times agree in 1,805 rows, and the other five are misreads by my own character recognition. In 12 rows the end stamp disagrees with the duration, so I use the duration throughout.
+
+**Not every site is an emergency department.** The release's own facility list gives 12 of the 43 sites no hospital peer group. They are health centres, and Hudson's Hope is one of them. The minister of the day [said](https://lims.leg.bc.ca/hdms/file/Debates/43rd2nd/20260429pm-Hansard-n167.html) the file includes facilities that are not classified as emergency departments. Without those 12 sites the file has 8,335 hours for 2024, against her 8,645. That is close, and it is not equal.
+
+**Mission.** The file ends in April 2025, so for Mission Memorial I read Fraser Health's own notices, 23 of them from 2024 to 2026. Three nights in autumn 2026 come from the [Mission City Record](https://missioncityrecord.com/2026/10/30/mission-memorial-hospital-er-to-close-twice-overnight-on-halloween-weekend/), because I found no notice for them on Fraser Health's site. A notice says a closure is planned. It does not say the closure happened.
+
+**The hospitals next door.** No public file counts emergency visits by hospital. Fraser Health publishes a one-page [report card](https://www.fraserhealth.ca/about-us/accountability/report-cards) for each of its 12 hospitals several times a year, and I read all 275 cards from March 2021 to October 2026. Each card carries two emergency measures: the average number of admitted patients waiting in emergency for an inpatient bed, and the share of emergency patients admitted to a bed within 10 hours. Mission's visit count is from Fraser Health's [presentation to its board](https://www.fraserhealth.ca/-/media/Project/FraserHealth/FraserHealth/About-Us/Board-Presentations/Fraser-Health-Public-Board-Meeting-April22-2026.pdf) in Mission on 22 April 2026.
+
+**People, clocks, and roads.** Population is from BC Stats estimates by community health service area. A site's catchment is the area it sits in, plus neighbouring areas in the same local health area that have no emergency room. Drive times to the receiving hospital are free-flow estimates from the OSRM router on OpenStreetMap roads. The share of patients arriving at each time of day is from 3.9 million presentations at 16 large Alberta departments (Rowe, McRae, and Rosychuk, 2020): 17% between midnight and 8 a.m., 46% from 8 a.m. to 4 p.m., and 37% from 4 p.m. to midnight.
+
+## Three counts, three lists
+
+A person-hour is one person without their nearest emergency department for one hour. A site's person-hours are its closed hours times the population of its catchment.
+
+![](fig-rank-shift.png){fig-alt="Slope chart of 43 sites ranked by number of closures on the left and by person-hours on the right. Oliver rises from 10th to 1st, Fort St. John from 17th to 5th, and Mission from 29th to 17th. Hudson's Hope falls from 2nd to 21st and Chetwynd from 1st to 7th."}
+
+| Site | Closures | Hours | Person-hours (millions) | With time of day and drive time |
+|:---|:---|:---|:---|:---|
+| Chetwynd | 196 (1st) | 2,430 (1st) | 5.9 (7th) | 8th |
+| Hudson's Hope | 182 (2nd) | 1,432 (6th) | 1.5 (21st) | 19th |
+| Mackenzie | 177 (3rd) | 2,003 (2nd) | 8.1 (6th) | 2nd |
+| Kitimat | 128 (4th) | 1,690 (3rd) | 17.0 (2nd) | 4th |
+| Oliver | 82 (10th) | 1,170 (9th) | 26.3 (1st) | 1st |
+| Merritt | 61 (13th) | 828 (11th) | 9.4 (3rd) | 7th |
+| Fort St. John | 19 (tied 17th) | 222 (20th) | 8.4 (5th) | 6th |
+| Mission | 5 (tied 29th) | 43 (31st) | 2.2 (17th) | 25th |
+
+The rank correlation between closures and person-hours is 0.75. About a third of the 43 sites move ten or more places, and the two top-ten lists share six sites.
+
+The hours and the people sit in different places. Five sites hold 44% of the closed hours: Chetwynd, Mackenzie, Kitimat, Masset, and Burns Lake. Five sites hold 50% of the person-hours: Oliver, Kitimat, Merritt, Burns Lake, and Fort St. John.
+
+Person-hours treat a closure in Mission like a closure in Lillooet. From Mission the receiving hospital is 18 minutes away. From Lillooet it is 144. The last column weights each closure by the share of a day's arrivals that fall inside it and by that drive. Lillooet moves from 12th to 5th, and Mission from 17th to 25th.
+
+The ranking by person-hours does not hang on my choices. With the narrowest catchment, nine of the top ten are the same. With the 12 health centres left out, or the 12 doubtful rows left out, all ten are the same. Oliver is first every time.
+
+## When closures happen
+
+Half of the closures, 51%, cover the night only, and 30% cover the day only. 104 lasted 24 hours or more. The median is 12 hours.
+
+![](fig-clock.png){fig-alt="Bars show the share of closed hours in each clock hour, about 5% an hour overnight and about 3% an hour in the day. A stepped line shows the share of emergency arrivals, about 2% an hour overnight, 6% in the day, and 5% in the evening."}
+
+The hours from midnight to 8 a.m. are a third of the clock and 40% of the closed hours. Resampling the 43 sites gives a 95% interval from 33% to 44%.
+
+Fewer patients arrive at night, so a closed hour at 3 a.m. turns away fewer people than a closed hour at noon. On the Alberta profile, an average closed hour in the file carries 94% of the arrivals of an average hour, with an interval from 90% to 101%. For the 31 hospital emergency departments alone the figure is 91%. Counting hours overstates the arrivals affected, by a little.
+
+Hudson's Hope runs the other way. Its health centre is listed as open eight hours on weekdays, and 87% of its closed hours fall between 8 a.m. and 4 p.m.
+
+Three more patterns are weaker than I expected.
+
+- **Weekends.** Saturday and Sunday hold 34% of the closed hours and 29% of the week. The interval runs from 29% to 40%.
+- **Season.** July and August held 30% of the closed hours in 2024 and 18% in 2023, against 17% of the days. Two years do not make a season.
+- **Trend.** Closed hours rose from 7,832 in 2023 to 10,283 in 2024. January to March had 2,507 hours in 2024 and 2,106 in 2025.
+
+## Mission Memorial
+
+Fraser Health's notices list 5 closed nights in 2024, 9 in 2025, and 90 in 2026 up to 7 December.
+
+![](fig-mission-nights.png){fig-alt="Bar chart of announced closed nights at Mission Memorial by month from January 2024 to December 2026. Five nights in August 2024, a few single nights in 2025, then 18 in March 2026 and 30 in April 2026 announced as a change of hours, and 12 in August 2026 announced as interruptions."}
+
+The 2026 nights are of two kinds. 57 were announced as a temporary change of hours: six nights at the start of January, when the department opened from 8 a.m. to 6 p.m., and 51 nights from 14 March to 3 May, when it opened from 8 a.m. to 5 p.m. The other 33 were announced as service interruptions.
+
+Interruptions fall on weekends. Of the 44 interruption nights since 2024, 37 began on a Friday, Saturday, or Sunday evening. At least 18 of the 44 were announced on the day they began.
+
+Mission Memorial had 25,778 emergency visits in 2025, about 71 a day. A night from 5 p.m. to 8 a.m. is 15 of 24 hours, and on the Alberta profile it holds 49% of a day's arrivals. That is about 35 patients a night. The 90 nights add to 1,344 hours, which is 15% of the hours in a year, and to about 3,100 arrivals, which is 12% of a year's visits. Fraser Health's notices say that patients in the department at closing time are seen, and that nurses stay on site to give basic care and to send people on.
+
+Mission's local health area has about 52,000 people. On that base the 2026 nights are 70 million person-hours. The largest total for any site in the 2024 file is 15 million, at Oliver. Three other versions of the same comparison:
+
+- The 33 interruption nights alone are 26 million person-hours.
+- With South Mission alone as the catchment, all 90 nights are 42 million.
+- With time of day and the 18-minute drive to Abbotsford counted, the 90 nights are 1.5 times the largest 2024 figure, and the 33 interruption nights are 0.6 times it.
+
+Three cautions.
+
+- **Announced is not occurred.** One of the 90, the night of 22 November, was not on Fraser Health's [status page](https://www.fraserhealth.ca/mmhed) when it was last updated on 10 November. It may have been withdrawn. I could not confirm any single night.
+- **The comparison is across years.** Nothing after April 2025 is public for the other sites, and 2026 may have been worse for them as well.
+- **Population growth is not the story.** The Mission area grew 16% from 2016 to 2025, about the same as the province. From 2024 to 2026 the announced hours rose 25-fold and the population by under 1%.
+
+The released file and the notices do not agree. Up to 17 April 2025 the file has 5 closures at Mission and 43 hours. The notices have 8 nights and 94 hours. For the night of 29 March 2025 the notice gives 6:30 p.m. to 8 a.m., and the file gives 10 p.m. to 8 a.m. The file may count hours with no physician on site, and the notice the hours the door is closed to new patients. The release does not say.
+
+## Where did the patients go?
+
+Fraser Health has given two answers. Mission's site medical director [told CBC](https://www.cbc.ca/news/canada/british-columbia/mission-hospital-er-closure-concerns-9.7161251) in April that the hospitals in Maple Ridge and Abbotsford were not seeing a statistically significant increase in patients. Fraser Health said that two to five patients are redirected to those hospitals on a closed night.
+
+Two to five is 6% to 14% of 35. The others could drive or ride straight to another hospital, wait for morning, use Mission's urgent and primary care centre, which is open until 8 p.m., or go without. If there was no increase next door, as Fraser Health says, most of them did not go there. The public record cannot say which of the other choices they made. The figure of 35 rests on the Alberta profile, which may not fit Mission.
+
+The question is not a small one. The latest public count for Abbotsford Regional is 67,319 emergency visits in 2016/17, about 184 a day. If all 35 went there, a closed night would add 19%. Half of them would add 9%. Over the 51 nights from March to May, an increase of half that size would be four to five standard errors in a daily count, even with twice the noise of a simple count model. Daily counts would settle this at once.
+
+They are not public. The province's freedom of information release on emergency visits, HTH-2025-50789, is by health authority. When I read the public wait-time feed on 7 December, the last entries for Fraser Health's hospitals were dated 17 August 2026 and held no values, and Mission was not in the feed.
+
+What is public is the report cards. The table is for April to mid-September 2026, and the last column is the change from the same months of 2025.
+
+| Hospital | Admitted patients waiting for a bed | Times its target | Admitted within 10 hours | Change in waiting |
+|:---|:---|:---|:---|:---|
+| Abbotsford | 79.5 | 6.6 | 18.5% | +36% |
+| Chilliwack | 17.9 | 2.6 | 14.4% | +13% |
+| Ridge Meadows | 14.4 | 1.6 | 27.4% | +25% |
+
+![](fig-neighbours.png){fig-alt="Two panels of paired dots for 11 Fraser Health hospitals, April to mid-September 2025 against 2026. On the left, admitted patients waiting for a bed rise at every hospital but Royal Columbian, from about 58 to 80 at Abbotsford. On the right, the share admitted within 10 hours falls at every hospital."}
+
+- **Abbotsford is the most crowded hospital in Fraser Health against its own target.** It averaged 79.5 admitted patients waiting in emergency for a bed, 6.6 times its target of 12. The figure was 37.7 in 2021/22. Chilliwack is at 2.6 times its target and Ridge Meadows at 1.6.
+- **Chilliwack is slower on the other measure.** 14.4% of its admitted emergency patients reached a bed within 10 hours, against 18.5% at Abbotsford and 27.4% at Ridge Meadows. The target is 65%.
+- **Nearly every hospital got worse.** The number waiting rose at 10 of the 11 hospitals other than Mission.
+- **The two neighbours do not stand apart consistently.** Mission was announced closed on 60 of the 163 nights in the 2026 window and on 1 night in the 2025 window. Abbotsford and Ridge Meadows together rose 31%, against 18% for the other nine. Of the 55 possible pairs of hospitals, 8 did at least as badly. On admission within 10 hours the two fell 4.4 points against 2.4, and 2 of the 55 pairs did at least as badly. From April to mid-June, when Mission was closed on 37 of 79 nights, the counts are 43 of 55 and 17 of 55. More closed nights did not come with more movement.
+- **Chilliwack moved less than most.** It is 9th or 10th of 11 for worsening in three of the four comparisons.
+
+I read this as no evidence either way. Both measures track admitted patients waiting for beds. That depends mostly on inpatient beds, and little on who walks in at night.
+
+One more measure is public: low-acuity emergency visits per 1,000 residents of each community, at any Fraser Health hospital. For Mission residents it fell 18% from April to mid-June 2025 to the same weeks of 2026. That is the largest fall of the 12 communities, against a median of 9% for the others. By mid-September the fall was 11%, against a median of 12%. The rate had already fallen 24% the year before. This fits some visits not being made, and it fits a trend that was there before the long closure.
+
+## What the provincial count leaves out
+
+The provincial figure is hours of unplanned closure at emergency departments. Two kinds of closed hour fall outside it.
+
+**Scheduled hours.** The release's facility list gives official hours for each site. Port Hardy is listed as open from 7 a.m. to 5 p.m., seven days a week. That leaves 14 closed hours a night and 5,110 a year. The largest unplanned total at any site in 2024 was 1,310 hours, at Mackenzie. Port Hardy has 10 unplanned closures in the whole file. Saanich Peninsula is listed as open from 7 a.m. to 11 p.m., which is 2,920 closed hours a year.
+
+**A change of hours.** For January to March 2026 the ministry counted 1,257 unplanned hours, which the minister described as 28% fewer than a year before. In those months Mission's change of hours covered 354 hours. The minister named Mission among six sites that were not open around the clock. If the 354 hours are outside the count and were added, the total would be 1,611, and the drop from a year before would be 8%. The record does not say whether they are in the 1,257.
+
+Each count has a case, and the evidence here gives each side something.
+
+For counting unplanned closures only:
+
+- A change of hours comes with notice. Mission's two were announced three days and two days ahead, and ran for nine nights and for seven weeks. At least 18 of its 44 interruption nights were announced on the day.
+- The file mixes hospital emergency departments with health centres. A count restricted to emergency departments is a cleaner count of emergency departments.
+
+For counting every closed hour:
+
+- A person who arrives at 6 p.m. meets the same closed door under either label.
+- A count of unplanned hours falls when an unreliable night shift is replaced by a scheduled closure. Access does not change.
+
+One design would serve both sides: publish every closed hour, at every site, with a flag for planned and unplanned.
+
+## What this analysis cannot say
+
+- **Whether anyone was harmed.** A person-hour counts people and time. The files have no patients, no ambulance transfers, and no outcomes.
+- **Whether each announced night at Mission took place.** The notices are announcements.
+- **Anything after April 2025 for sites other than Mission.** The released file stops there.
+- **Where Mission's night patients went.** No public file counts visits by hospital and by day.
+- **Whether the hospitals next door got busier because of Mission.** The report cards measure waits for beds, and nearly every hospital got worse.
+- **How many visits were turned away.** I have no count of visits by site and hour. The arrival profile is from adults at 16 large Alberta departments. Small rural sites may differ.
+- **True catchments.** People do not follow health service area lines, and drive times here ignore weather, ferries, and traffic.
+- **Why departments close.** The file has no reasons.
+- **Whether Mission's change of hours is inside the provincial count.** This is a question for the ministry.
+
+## What would settle it
+
+- The ministry's closure log from May 2025 on, for every site, with planned and unplanned hours marked.
+- Fraser Health's record of which announced nights at Mission took place, with start and end times.
+- Emergency registrations by hour at Mission, Abbotsford, Ridge Meadows, and Chilliwack from January 2024. These would also replace the Alberta profile for the four sites.
+- Ambulance destinations for calls from Mission on closed nights.
+
+## Data, method, and code
+
+**Data.** Closures: Ministry of Health, freedom of information release [HTH-2024-42803](https://docs.openinfo.gov.bc.ca/Response_Package_HTH-2024-42803.pdf), as transcribed at [healthdatabc.ca](https://healthdatabc.ca/emrg/). Mission: Fraser Health news releases from August 2024 to August 2026 and its [status page](https://www.fraserhealth.ca/mmhed). Neighbouring hospitals: Fraser Health's [report cards by hospital](https://www.fraserhealth.ca/about-us/accountability/report-cards), 275 cards, and its [board presentation](https://www.fraserhealth.ca/-/media/Project/FraserHealth/FraserHealth/About-Us/Board-Presentations/Fraser-Health-Public-Board-Meeting-April22-2026.pdf) of 22 April 2026. Ministry totals: Hansard, Committee of Supply, [28 April](https://lims.leg.bc.ca/hdms/file/Debates/43rd2nd/20260428pm-Hansard-n166.html) and [29 April 2026](https://lims.leg.bc.ca/hdms/file/Debates/43rd2nd/20260429pm-Hansard-n167.html). Population: [BC Stats sub-provincial estimates](https://catalogue.data.gov.bc.ca/dataset/bc-sub-provincial-population-estimates-and-projections), under the Open Government Licence - British Columbia. Boundaries and emergency room locations: BC Data Catalogue.
+
+**Method.** Each closure is cut into clock hours. Person-hours are hours times the catchment population for the year of the closure. Expected demand is the catchment population times the share of a day's arrivals inside the closure, and the last column of the table multiplies that by the drive in minutes to the receiving hospital. Intervals come from resampling the 43 sites 4,000 times, because closures cluster in a few sites. The two hospitals next to Mission are compared with every other pair among the 11 hospitals that are not Mission. Every headline number was computed in R and again in Python from the raw files.
+
+**Earlier work.** Counting closures is not new. A [Postmedia analysis](https://pressreader.com/article/282029038967375) of ministry data counted nearly 2,400 closures from 2023 to 2025. The transcription at healthdatabc.ca made the released file usable. What is added here is the count by people, the weighting by time of day and drive time, Mission's nights rebuilt from the notices, the scheduled hours set beside the unplanned ones, and the report cards read for the hospitals next door.
+
+**Code.** The R and Python scripts, the data files, and a findings note are available on request: consulting@rckaruna.ca.
+
+### References
+
+Rowe, B. H., McRae, A., & Rosychuk, R. J. (2020). Temporal trends in emergency department volumes and crowding metrics in a western Canadian province: a population-based, administrative data study. *BMC Health Services Research*, 20, 356.

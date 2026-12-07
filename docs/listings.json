@@ -2,6 +2,7 @@
   {
     "listing": "/blog.html",
     "items": [
+      "/posts/counting-er-closures/index.html",
       "/posts/marks-rose-exam-did-not/index.html",
       "/posts/school-rank-give-or-take-250/index.html",
       "/posts/record-wait-or-noise/index.html",
@@ -33,6 +34,7 @@
   {
     "listing": "/index.html",
     "items": [
+      "/posts/counting-er-closures/index.html",
       "/posts/marks-rose-exam-did-not/index.html",
       "/posts/school-rank-give-or-take-250/index.html",
       "/posts/record-wait-or-noise/index.html",
