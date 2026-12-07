@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.27">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Ruwan C. Karunanayaka">
+<meta name="dcterms.date" content="2026-12-07">
+<meta name="description" content="British Columbia ran a Grade 12 English exam beside teachers’ marks for 23 years. I rebuilt the record from open data and set both marks against PISA reading for the same students.">
+
+<title>Teachers’ marks rose for 17 years. The exam and PISA did not. – Ruwan C. Karunanayaka</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<link href="../../assets/favicon.png" rel="icon" type="image/png">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-72ed6bc24164debcbbe5ff6fce37c57a.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-63b1688afece6b837bb95bcfc5910d4b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<script>
+window.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll("a[href^='http']").forEach(function (a) {
+    if (a.hostname && a.hostname !== window.location.hostname) {
+      a.setAttribute("target", "_blank");
+      a.setAttribute("rel", "noopener");
+    }
+  });
+  // Conversion events: contact intent
+  function track(name) {
+    if (window.goatcounter && window.goatcounter.count) {
+      window.goatcounter.count({ path: name, title: name, event: true });
+    }
+  }
+  document.querySelectorAll("a[href^='mailto:']").forEach(function (a) {
+    a.addEventListener("click", function () { track("contact-email-click"); });
+  });
+  var c = document.getElementById("copyEmail");
+  if (c) { c.addEventListener("click", function () { track("contact-copy-address"); }); }
+});
+</script>
+<script data-goatcounter="https://rckaruna.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://rckaruna.ca/#person",
+      "name": "Ruwan C. Karunanayaka",
+      "jobTitle": "Associate Professor of Statistics; Statistical Consultant",
+      "honorificSuffix": "Ph.D., P.Stat.",
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "name": "P.Stat. (Professional Statistician)",
+        "credentialCategory": "Professional accreditation",
+        "recognizedBy": { "@type": "Organization", "name": "Statistical Society of Canada" }
+      },
+      "worksFor": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of the Fraser Valley"
+      },
+      "alumniOf": [
+        { "@type": "CollegeOrUniversity", "name": "Simon Fraser University" },
+        { "@type": "CollegeOrUniversity", "name": "Sam Houston State University" },
+        { "@type": "CollegeOrUniversity", "name": "University of Kelaniya" }
+      ],
+      "url": "https://rckaruna.ca",
+      "image": "https://rckaruna.ca/assets/ruwan.jpg",
+      "email": "mailto:consulting@rckaruna.ca",
+      "sameAs": [
+        "https://orcid.org/0009-0008-2459-1569",
+        "https://github.com/rckaruna",
+        "https://www.linkedin.com/in/rckaruna",
+        "https://www.researchgate.net/profile/Ruwan-Karunanayaka"
+      ],
+      "knowsAbout": [
+        "statistical consulting",
+        "design of experiments",
+        "generalizability theory",
+        "measurement reliability",
+        "sample size and power analysis",
+        "AI evaluation",
+        "sports analytics",
+        "R programming"
+      ]
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://rckaruna.ca/#service",
+      "name": "Ruwan C. Karunanayaka, Statistical Consulting",
+      "founder": { "@id": "https://rckaruna.ca/#person" },
+      "url": "https://rckaruna.ca/consulting.html",
+      "description": "Statistical consulting: experimental design, sample size and power, mixed models, measurement reliability, AI and machine-learning evaluation audits, and interactive dashboards.",
+      "areaServed": [
+        { "@type": "AdministrativeArea", "name": "British Columbia" },
+        { "@type": "Country", "name": "Canada" },
+        { "@type": "Place", "name": "Remote / Worldwide" }
+      ]
+    }
+  ]
+}
+</script>
+
+
+<meta property="og:title" content="Teachers’ marks rose for 17 years. The exam and PISA did not. – Ruwan C. Karunanayaka">
+<meta property="og:description" content="British Columbia ran a Grade 12 English exam beside teachers’ marks for 23 years. I rebuilt the record from open data and set both marks against PISA reading for the same students.">
+<meta property="og:image" content="https://rckaruna.ca/posts/marks-rose-exam-did-not/fig-three-yardsticks.png">
+<meta property="og:site_name" content="Ruwan C. Karunanayaka">
+<meta property="og:image:height" content="1080">
+<meta property="og:image:width" content="1720">
+<meta name="twitter:title" content="Teachers’ marks rose for 17 years. The exam and PISA did not. – Ruwan C. Karunanayaka">
+<meta name="twitter:description" content="British Columbia ran a Grade 12 English exam beside teachers’ marks for 23 years. I rebuilt the record from open data and set both marks against PISA reading for the same students.">
+<meta name="twitter:image" content="https://rckaruna.ca/posts/marks-rose-exam-did-not/fig-three-yardsticks.png">
+<meta name="twitter:image-height" content="1080">
+<meta name="twitter:image-width" content="1720">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://rckaruna.ca/posts/marks-rose-exam-did-not/">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">Ruwan C. Karunanayaka, Ph.D., P.Stat.</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-consulting" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Consulting</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-consulting">    
+        <li>
+    <a class="dropdown-item" href="../../consulting.html">
+ <span class="dropdown-text">Consulting overview</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
+    <a class="dropdown-item" href="../../for/graduate-students-and-faculty.html">
+ <span class="dropdown-text">Graduate students and faculty</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../for/health-researchers.html">
+ <span class="dropdown-text">Health researchers</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../for/engineering-and-manufacturing.html">
+ <span class="dropdown-text">Engineering and manufacturing</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../for/sports-organizations.html">
+ <span class="dropdown-text">Sports organizations</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../for/ai-and-product-teams.html">
+ <span class="dropdown-text">AI and product teams</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
+    <a class="dropdown-item" href="../../preparing.html">
+ <span class="dropdown-text">Preparing for a consultation</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../../blog.html"> 
+<span class="menu-text">Blog</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../projects.html"> 
+<span class="menu-text">Projects</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-about" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">About</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-about">    
+        <li>
+    <a class="dropdown-item" href="../../about.html">
+ <span class="dropdown-text">About me</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
+    <a class="dropdown-item" href="../../research.html">
+ <span class="dropdown-text">Research</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../teaching.html">
+ <span class="dropdown-text">Teaching</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../contact.html"> 
+<span class="menu-text">Contact</span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/rckaruna"> <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#the-short-version" id="toc-the-short-version" class="nav-link active" data-scroll-target="#the-short-version">The short version</a></li>
+  <li><a href="#why-this-matters-now" id="toc-why-this-matters-now" class="nav-link" data-scroll-target="#why-this-matters-now">Why this matters now</a></li>
+  <li><a href="#the-data" id="toc-the-data" class="nav-link" data-scroll-target="#the-data">The data</a></li>
+  <li><a href="#three-yardsticks-for-the-same-students" id="toc-three-yardsticks-for-the-same-students" class="nav-link" data-scroll-target="#three-yardsticks-for-the-same-students">Three yardsticks for the same students</a></li>
+  <li><a href="#the-exam-was-not-a-fixed-yardstick" id="toc-the-exam-was-not-a-fixed-yardstick" class="nav-link" data-scroll-target="#the-exam-was-not-a-fixed-yardstick">The exam was not a fixed yardstick</a></li>
+  <li><a href="#not-who-and-not-where" id="toc-not-who-and-not-where" class="nav-link" data-scroll-target="#not-who-and-not-where">Not who, and not where</a></li>
+  <li><a href="#what-the-exam-did-on-the-transcript" id="toc-what-the-exam-did-on-the-transcript" class="nav-link" data-scroll-target="#what-the-exam-did-on-the-transcript">What the exam did on the transcript</a></li>
+  <li><a href="#same-exam-average-different-course-marks" id="toc-same-exam-average-different-course-marks" class="nav-link" data-scroll-target="#same-exam-average-different-course-marks">Same exam average, different course marks</a></li>
+  <li><a href="#four-readings-one-set-of-evidence" id="toc-four-readings-one-set-of-evidence" class="nav-link" data-scroll-target="#four-readings-one-set-of-evidence">Four readings, one set of evidence</a></li>
+  <li><a href="#for-the-plan-both-ways" id="toc-for-the-plan-both-ways" class="nav-link" data-scroll-target="#for-the-plan-both-ways">For the plan, both ways</a></li>
+  <li><a href="#what-this-analysis-cannot-say" id="toc-what-this-analysis-cannot-say" class="nav-link" data-scroll-target="#what-this-analysis-cannot-say">What this analysis cannot say</a></li>
+  <li><a href="#data-method-and-code" id="toc-data-method-and-code" class="nav-link" data-scroll-target="#data-method-and-code">Data, method, and code</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Teachers’ marks rose for 17 years. The exam and PISA did not.</h1>
+  <div class="quarto-categories">
+    <div class="quarto-category">public data</div>
+    <div class="quarto-category">education</div>
+    <div class="quarto-category">measurement</div>
+    <div class="quarto-category">methodology</div>
+  </div>
+  </div>
+
+<div>
+  <div class="description">
+    British Columbia ran a Grade 12 English exam beside teachers’ marks for 23 years. I rebuilt the record from open data and set both marks against PISA reading for the same students.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Ruwan C. Karunanayaka </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">December 7, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="the-short-version" class="level2">
+<h2 class="anchored" data-anchor-id="the-short-version">The short version</h2>
+<p>For 23 years British Columbia ran a supervised Grade 12 English exam beside the mark each teacher assigned, and published both for the same students. I rebuilt those years from the province’s open files. Four things stand out.</p>
+<ol type="1">
+<li><strong>Teachers’ marks rose.</strong> The average course mark in English 12 went from 71.4 to 77.3. A’s from teachers went from 17% of students to 32%.</li>
+<li><strong>Two outside yardsticks did not.</strong> Between the students in Grade 12 in 2001/02 and those in 2016/17, teachers’ marks rose by close to half a standard deviation. The provincial exam, and PISA reading for the same students at age 15, each ended within a tenth of a standard deviation of where they began.</li>
+<li><strong>The exam was not a fixed yardstick either.</strong> In one year, 2008/09, its average fell 2.5 points, and it fell at 87% of schools, while course marks rose as usual. The gap between the two marks averaged 3.4 points before that year and 6.8 from then on.</li>
+<li><strong>The exam held transcripts back.</strong> In the last five years, 32 of every 100 students had an A from the teacher, 13 had an A on the exam, and 18 had an A on the blended transcript mark.</li>
+</ol>
+<p>I do not call this inflation. The data rule out a change in who the students were, and they rule out a hidden gain in tested reading and writing. They cannot separate more generous marking from a rise in things the course mark rewards and the exam does not test.</p>
+</section>
+<section id="why-this-matters-now" class="level2">
+<h2 class="anchored" data-anchor-id="why-this-matters-now">Why this matters now</h2>
+<p>The province plans to bring back letter grades in Grades 4 to 9 and supervised provincial exams. The Premier’s mandate letter to the Minister of Education and Child Care, <a href="https://globalnews.ca/news/12165863/bc-education-changes-letter-grades-repeal-sogi-ocanada/">reported on 25 November</a>, asks for both and gives no timeline. Since 2023, report cards from Kindergarten to Grade 9 have used a four-point proficiency scale in place of letters.</p>
+<p>The debate turns on a question of measurement. Do teachers’ marks hold their meaning over time and from school to school, and does an exam add anything? BC has 23 years of evidence. Until 2018/19 a provincial exam in English 12 or an equivalent course was required for graduation, and the exam counted for 40% of the final mark.</p>
+<p>One caution on scope. The evidence is from Grade 12, and from percentages and letters as they were used then. It does not test the proficiency scale, and it does not say which way of reporting is better for learning.</p>
+</section>
+<section id="the-data" class="level2">
+<h2 class="anchored" data-anchor-id="the-data">The data</h2>
+<p>The ministry’s open file <a href="https://catalogue.data.gov.bc.ca/dataset/0f4331e4-f927-4ec6-b6e4-58e80c134b6d">BC Schools - Examinations Results</a> covers Grade 12 language arts from 1996/97 to 2019/20. English 12 has about 40,000 students a year.</p>
+<p>Each row gives three marks for the same group of students: the teacher’s course mark, the exam mark, and the final mark, which is 60% course mark and 40% exam mark. For each mark the file has the number of students, the average, and the count at each letter. There are rows for the province, for public school districts, and for about 300 schools a year.</p>
+<p>I checked the rebuild three ways.</p>
+<ul>
+<li>Inside every row the average equals the sum over the count, and the letter counts add to the total.</li>
+<li>The weight on the exam implied by the three averages is 0.40 in every year, as documented.</li>
+<li>Against the ministry’s printed reports for 2010/11 to 2014/15, the open file holds 97% of the students. The missing 3% did worse on the exam.</li>
+</ul>
+<p>The file has no students, classes, or teachers, and no split by sex or by English language learner. I leave out 2019/20, when 522 students wrote. No school is named here.</p>
+</section>
+<section id="three-yardsticks-for-the-same-students" class="level2">
+<h2 class="anchored" data-anchor-id="three-yardsticks-for-the-same-students">Three yardsticks for the same students</h2>
+<p>Teachers’ marks rose by close to half a standard deviation in 15 years. Neither outside yardstick rose with them.</p>
+<p>The three yardsticks are the teacher’s course mark, the provincial exam, and PISA. PISA tests reading at age 15 in a sample of BC students every three years. Most of those students are in Grade 10, so I match each PISA cycle to the Grade 12 class two years later. Each yardstick is measured in standard deviations of student scores, against the class in Grade 12 in 2001/02.</p>
+<p>By 2016/17 teachers’ marks stood 0.47 above 2001/02. The exam stood 0.06 below. PISA stood 0.02 below, with a 95% interval from 0.20 below to 0.16 above. BC’s reading score was 538 in 2000 and 536 in 2015. Had reading at 15 risen as teachers’ marks did, the 2015 score would have been about 585.</p>
+<p><img src="fig-three-yardsticks.png" class="img-fluid" alt="Teachers' course marks, exam marks, and PISA reading for the same classes, in standard deviations against the class in Grade 12 in 2001/02. Course marks climb to about 0.5. Exam marks and PISA stay near zero."></p>
+<p>The result does not hang on the fine choices. Matching PISA to the class one year earlier or later gives 0.41 to 0.47 for teachers’ marks and between 0.06 below and 0.13 above for the exam. Another scale gives 0.41 to 0.51 for teachers’ marks.</p>
+<p>The exam and PISA agree with each other. They do not agree with the course mark.</p>
+</section>
+<section id="the-exam-was-not-a-fixed-yardstick" class="level2">
+<h2 class="anchored" data-anchor-id="the-exam-was-not-a-fixed-yardstick">The exam was not a fixed yardstick</h2>
+<p>The gap between course mark and exam mark did not widen smoothly. It averaged 3.4 points from 1996/97 to 2007/08 and 6.8 from 2008/09 to 2018/19.</p>
+<p>In 2008/09 the exam average fell 2.5 points. It fell at 87% of the 220 schools with 50 or more students, by 2.7 points at the median school. In the other 21 year-to-year comparisons, the share of schools falling ran from 11% to 78%. Course marks rose by their usual amount that year.</p>
+<p><img src="fig-step.png" class="img-fluid" alt="Average course mark, average exam mark, and the gap between them by year, with fitted trends and one step at 2008/09. The exam average drops and the gap jumps in that year."></p>
+<p>A straight trend with one step at 2008/09 puts the step at 2.5 points of gap (standard error 0.7). The trend on either side is 0.8 points a decade, with a 95% interval from 0.3 below zero to 1.8 above. On that reading, 58% to 68% of the widening arrived in one year.</p>
+<p>Three cautions.</p>
+<ul>
+<li>I found the year by looking. Allowing for the search, a step this strong turns up by chance in 2% of straight-trend series, and in 13% if the noise carries over from year to year.</li>
+<li>The step is a public-school pattern, at 2.7 points. In independent schools the gap widened steadily, by 2.5 points a decade, with a step of 0.6.</li>
+<li>I do not know what happened. A <a href="https://www.bced.gov.bc.ca/exams/search/grade12/english/sample/key/0809en_pk.pdf">sample exam</a> was issued for 2008/09, which suggests a revised paper. In 2008 and 2009 BC universities <a href="https://docushare.sfu.ca/dsweb/Get/Version-366034/S08-93.pdf">stopped requiring</a> the optional Grade 12 exams. I found no ministry statement of what changed for English 12.</li>
+</ul>
+<p>Whatever the cause, students did not change that much in one year. An exam average can move because the paper moved. The ministry checked that scores were consistent across sittings and versions, and the <a href="https://bcombudsperson.ca/assets/media/OMB-MOE-SpecialReport45-web.pdf">Ombudsperson’s 2020 report</a> on the exam does not say how.</p>
+<p>Inside each period the exam average rose as well, by 2.4 points a decade against 3.1 for course marks. PISA shows no matching rise. That is either learning that a reading test at 15 does not see, or growing familiarity with a stable paper. The files cannot tell.</p>
+</section>
+<section id="not-who-and-not-where" class="level2">
+<h2 class="anchored" data-anchor-id="not-who-and-not-where">Not who, and not where</h2>
+<p>The rise in course marks is not a change in who the students were or where they went to school.</p>
+<ul>
+<li><strong>Sector.</strong> Course marks rose about 6 points in public schools and in independent schools. The move of students between the sectors accounts for 0.2 of the 6.0.</li>
+<li><strong>Districts and schools.</strong> The course mark rose in 54 of 56 public districts and in 202 of 208 schools.</li>
+<li><strong>Student groups.</strong> The gap widened inside each group the file reports: Indigenous and non-Indigenous students, and students with and without special needs. The change in the groups’ shares accounts for none of it.</li>
+<li><strong>English language learners.</strong> They were under 2% of exam writers in the years I can see.</li>
+<li><strong>Participation.</strong> Students with a Grade 12 language arts exam mark were 84% of BC’s 17-year-olds at the start and 82% at the end.</li>
+<li><strong>Other courses.</strong> In Communications 12 the course mark rose 4.2 points and the exam mark fell 0.4. From 2010/11 to 2014/15 the share of students at C+ or better on the course mark rose in all eight courses with 1,000 or more exam writers, Science 10 and both Mathematics 10 courses included.</li>
+</ul>
+<p>The whole distribution moved. The shift is 0.46 to 0.50 standard deviations at each of the five letter lines, from the A line down to the pass line. Fewer failures alone, or more A’s alone, would not produce that.</p>
+<p>A school’s course marks rose whether or not its exam marks did. Between the first eight years and the last eight, a school with no change in its exam average raised its course average by 4.4 points. A school whose exam average rose one point more raised its course average by 0.23 points more.</p>
+</section>
+<section id="what-the-exam-did-on-the-transcript" class="level2">
+<h2 class="anchored" data-anchor-id="what-the-exam-did-on-the-transcript">What the exam did on the transcript</h2>
+<p>The exam pulled the transcript mark down, and by more as the years went on.</p>
+<ul>
+<li>In the last five years, 32 of every 100 students had an A from the teacher, 13 on the exam, and 18 on the transcript.</li>
+<li>The transcript average rose 4.5 points over the period. Teachers’ marks supplied 3.6 of that and the exam 0.9.</li>
+<li>At least 14% of students in the last five years carried a transcript letter different from the one their teacher gave. That is a lower bound from the two distributions. A rough model puts the share near 40%.</li>
+<li>The blend also passed students whom one part failed. In the last five years 6.7% failed the exam and 1.6% failed on the transcript.</li>
+</ul>
+<p>As marks rose, teachers’ letters separated students less. Half of students had an A or a B from the teacher at the start, and 69% at the end. The six letters worked like 5.3 equally used levels at the start and 4.4 at the end. Exam letters held at 5.5 and 5.4.</p>
+<p><img src="fig-letters.png" class="img-fluid" alt="Share of students at each letter grade by year, for the teacher's course mark, the exam mark, and the final mark. The A and B bands widen on the course mark and stay about the same on the exam."></p>
+<p>The letter scale did not cause that. A letter keeps 93% to 94% of the variance in the percentage behind it, at the start and at the end. The percentages moved up, and the letters reported it.</p>
+<p>The exam ended after 2018/19. With no exam in the blend the transcript is the course mark, which in the last five years was 2.9 points higher, with 32% A’s in place of 18%. If teachers marked as before, English 12 transcripts stepped up by about that much the next year. There is no open data to check it.</p>
+</section>
+<section id="same-exam-average-different-course-marks" class="level2">
+<h2 class="anchored" data-anchor-id="same-exam-average-different-course-marks">Same exam average, different course marks</h2>
+<p>Schools differ in how far their course marks sit above their exam marks, and the difference lasts. These figures are for 2011/12 to 2018/19.</p>
+<ul>
+<li>The average school’s course mark was 6.8 points above its exam mark. The lasting difference between schools has a standard deviation of 4.1 points, so about 90% of schools sit between 0 and 14.</li>
+<li>About half of that spread follows the school’s exam level. A school 10 points higher on the exam is 5.4 points higher on the course mark, so the gap is larger where exam marks are lower.</li>
+<li>Schools with the same exam average still differ in course average, with a standard deviation of 2.5 points. Nine in ten are within 4.2 points either way.</li>
+<li>The blend cut these differences by 40% on the transcript. With no exam, all of the difference reaches the transcript.</li>
+</ul>
+<p><img src="fig-gap-by-school.png" class="img-fluid" alt="Histogram of course mark minus exam mark for 290 schools, 2014/15 to 2018/19 pooled. Most schools sit between 2 and 15 points, with the middle near 7."></p>
+<p>One year’s figure for one school is a noisy reading. At the median school, with 89 students, the 95% margin on one year’s gap is 5.2 points either way. Dependability is 0.71 for one year and 0.92 for a five-year average. The Fraser Institute’s <a href="https://fraserinstitute.org/sites/default/files/british-columbia-secondary-school-rankings-2013%281%29.pdf">secondary school report card</a> used this difference as one of its rating indicators.</p>
+<p>The spread does not say which schools mark correctly. A lasting gap can come from marking standards, from what the course mark counts, or from which students a school enrols.</p>
+</section>
+<section id="four-readings-one-set-of-evidence" class="level2">
+<h2 class="anchored" data-anchor-id="four-readings-one-set-of-evidence">Four readings, one set of evidence</h2>
+<p>Two of the four readings fail, and the data cannot separate the other two.</p>
+<ul>
+<li><strong>Marks drifted.</strong> The same work earned a higher mark.</li>
+<li><strong>Something else rose.</strong> Course marks reward things the exam does not test, such as course work, revision, and completion, and those rose.</li>
+<li><strong>Real gains, hidden.</strong> Students got better at what the exam tests, and a harder exam hid it.</li>
+<li><strong>Different students.</strong> The mix of students or schools changed.</li>
+</ul>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Evidence</th>
+<th style="text-align: left;">Marks drifted</th>
+<th style="text-align: left;">Something else rose</th>
+<th style="text-align: left;">Real gains, hidden</th>
+<th style="text-align: left;">Different students</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">PISA and the exam flat while course marks rose</td>
+<td style="text-align: left;">fits</td>
+<td style="text-align: left;">fits</td>
+<td style="text-align: left;">does not fit</td>
+<td style="text-align: left;">silent</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">One-year drop in the exam at 87% of schools</td>
+<td style="text-align: left;">silent</td>
+<td style="text-align: left;">silent</td>
+<td style="text-align: left;">fits for that year</td>
+<td style="text-align: left;">does not fit</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Whole distribution moved together</td>
+<td style="text-align: left;">fits</td>
+<td style="text-align: left;">fits, if it rose for all students alike</td>
+<td style="text-align: left;">silent</td>
+<td style="text-align: left;">does not fit well</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Tie between course and exam marks unchanged</td>
+<td style="text-align: left;">fits</td>
+<td style="text-align: left;">does not fit a change in what the mark counts</td>
+<td style="text-align: left;">silent</td>
+<td style="text-align: left;">silent</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Rise the same whatever a school’s exam did</td>
+<td style="text-align: left;">fits</td>
+<td style="text-align: left;">fits</td>
+<td style="text-align: left;">does not fit</td>
+<td style="text-align: left;">does not fit</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Rise inside sectors, districts, schools, and groups</td>
+<td style="text-align: left;">silent</td>
+<td style="text-align: left;">silent</td>
+<td style="text-align: left;">silent</td>
+<td style="text-align: left;">does not fit</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Rise in eight of eight courses</td>
+<td style="text-align: left;">fits</td>
+<td style="text-align: left;">fits only across subjects</td>
+<td style="text-align: left;">does not fit well</td>
+<td style="text-align: left;">silent</td>
+</tr>
+</tbody>
+</table>
+<p>“Different students” fails. “Real gains, hidden” fails for the period as a whole, because PISA shows no gain to hide. It holds for one year, 2008/09.</p>
+<p>The first two readings survive. If something else rose, it rose in every subject, for students at every level, and without loosening the tie between course marks and exam marks. Across schools, the correlation between course average and exam average is 0.71, 0.66, and 0.75 in three successive periods.</p>
+<p>That is why I do not call it inflation. Two things would settle the question: first-year post-secondary grades by entering mark, class by class, or a re-marking of archived course work.</p>
+</section>
+<section id="for-the-plan-both-ways" class="level2">
+<h2 class="anchored" data-anchor-id="for-the-plan-both-ways">For the plan, both ways</h2>
+<p>The record gives each side of the debate something, and it does not settle which way of reporting is better for learning.</p>
+<p>For those who want exams and letter grades back:</p>
+<ul>
+<li>Teachers’ marks rose by close to half a standard deviation while the exam and PISA stayed within a tenth of where they began.</li>
+<li>The exam held the transcript back, and it cut the differences between schools by 40%.</li>
+<li>Exam letters stayed spread out while teachers’ letters bunched at the top.</li>
+<li>Six letters can carry more than four levels. At best, six levels keep 94% of the variance in a mark and four keep 88%.</li>
+</ul>
+<p>For those who doubt them:</p>
+<ul>
+<li>The exam’s own level moved in one year, at most schools at once. Students do not change that much in a year.</li>
+<li>The exam average shifts about a point from year to year, and it rose inside each period with no matching rise on PISA.</li>
+<li>A student’s course mark and exam mark agree only moderately. On a rough estimate the correlation is 0.5 to 0.6, and about a third of students had the two marks 13 or more points apart, the width of the B band.</li>
+<li>Six letters did not stay six. In the last five years teachers’ letters carried about as much as 4.4 evenly used levels.</li>
+</ul>
+<p>If exams return, one design choice serves both sides: papers equated from year to year, with the method published. Without that, an exam cannot tell a change in students from a change in the paper.</p>
+</section>
+<section id="what-this-analysis-cannot-say" class="level2">
+<h2 class="anchored" data-anchor-id="what-this-analysis-cannot-say">What this analysis cannot say</h2>
+<ul>
+<li><strong>Whether the same work earned a higher mark.</strong> The files cannot separate more generous marking from a rise in things the course mark rewards and the exam does not test.</li>
+<li><strong>What moved the exam in 2008/09.</strong> A revised paper, lower stakes once universities stopped asking for exam marks, or one hard sitting whose effect lasted. This is a question for the ministry.</li>
+<li><strong>Whether the gap widened in a step or steadily.</strong> A step fits best for the province and for public schools. Independent schools show a steady widening. Twenty-three yearly points do not settle it.</li>
+<li><strong>Anything about Grades 4 to 9 or the proficiency scale.</strong> The evidence is Grade 12 English, with percentages and letters.</li>
+<li><strong>Anything certain about single students.</strong> The files have no student records. The correlation between a student’s two marks and the share of letters the blend changed are rough estimates from letter counts.</li>
+<li><strong>What PISA misses.</strong> It tests reading at 15, not Grade 12 English, and it does not test writing. It is a sample, it moved to computer in 2015, and its reading framework changed in 2018.</li>
+<li><strong>What happened after 2018/19.</strong> There is no open data on course marks once the exam was gone.</li>
+<li><strong>Who is missing.</strong> The open file holds 97% of the students in the ministry’s printed reports, and the missing students did worse on the exam. Schools with fewer than 10 students in a year are masked.</li>
+</ul>
+</section>
+<section id="data-method-and-code" class="level2">
+<h2 class="anchored" data-anchor-id="data-method-and-code">Data, method, and code</h2>
+<p><strong>Data.</strong> Grade 12 language arts results for 1996/97 to 2019/20 from the <a href="https://catalogue.data.gov.bc.ca/dataset/0f4331e4-f927-4ec6-b6e4-58e80c134b6d">BC Data Catalogue</a>, under the Open Government Licence - British Columbia. The ministry’s printed report <a href="https://www2.gov.bc.ca/assets/gov/education/administration/kindergarten-to-grade-12/reports/exams/req/prov.pdf">Provincial Required Examinations 2014/15</a>. PISA reading by province from the Council of Ministers of Education, Canada, <a href="https://cmec.ca/Publications/Lists/Publications/Attachments/396/PISA2018_PublicReport_EN.pdf">Measuring Up 2018</a>, Table B.1.14a. Population aged 17 from Statistics Canada, Table 17-10-0005-01.</p>
+<p><strong>Method.</strong> Marks are put beside PISA by the average shift of the five letter cut points on the probit scale, which the letter counts give exactly. The step is a least-squares trend with one break, with a simulated allowance for the search over years. School figures come from a variance-components model of course mark minus exam mark by school and year, fitted in three periods, with intervals from resampling schools. Relations across schools use alternate years as two independent halves, which removes sampling error. Every headline number was recomputed in Python from the raw files, and the whole pipeline was re-run from the raw files with identical results.</p>
+<p><strong>Earlier work.</strong> Comparing school marks with exam marks is not new. The Fraser Institute’s secondary report card carried the difference as an indicator, and Simon Fraser University’s institutional research office <a href="https://docushare.sfu.ca/dsweb/GetRendition/Document-357709/html">studied the two marks</a> in 2008. Linn (2000) and Koretz (2008) describe test scores that climb under a stable test and drop when the test changes. Dependability follows Brennan (2001). What is added here is 23 years rebuilt from open data, one scale shared with PISA, the 2008/09 break, a margin for a single school, and four readings set against the same evidence.</p>
+<p><strong>Code.</strong> The R and Python scripts, the data files, and a findings note with all 33 numbered findings are available on request: consulting@rckaruna.ca.</p>
+<section id="references" class="level3">
+<h3 class="anchored" data-anchor-id="references">References</h3>
+<p>Brennan, R. L. (2001). <em>Generalizability Theory</em>. Springer.</p>
+<p>Koretz, D. (2008). <em>Measuring Up: What Educational Testing Really Tells Us</em>. Harvard University Press.</p>
+<p>Linn, R. L. (2000). Assessments and accountability. <em>Educational Researcher</em>, 29(2), 4-16.</p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/rckaruna\.ca");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Ruwan C. Karunanayaka, Ph.D., P.Stat. · Associate Professor, University of the Fraser Valley. Consulting is a private practice, separate from my university role.</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="mailto:consulting@rckaruna.ca">
+<p>consulting@rckaruna.ca</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="../../privacy.html">
+<p>Privacy</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://github.com/rckaruna">
+<p>GitHub</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://www.linkedin.com/in/rckaruna">
+<p>LinkedIn</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://orcid.org/0009-0008-2459-1569">
+<p>ORCID</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://www.researchgate.net/profile/Ruwan-Karunanayaka">
+<p>ResearchGate</p>
+</a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
+<div class="post-footer">
+  <a href="../../blog.html">← All posts</a>
+  <a href="../../consulting.html">Statistical consulting</a>
+  <a href="../../contact.html">Get in touch</a>
+</div>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var f = document.querySelector(".post-footer"), m = document.querySelector("main.content");
+  if (f && m) { m.appendChild(f); }
+});
+</script>
+
+
+
+
+<script src="../../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

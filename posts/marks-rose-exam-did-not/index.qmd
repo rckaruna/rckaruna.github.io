@@ -1,0 +1,196 @@
+---
+title: "Teachers' marks rose for 17 years. The exam and PISA did not."
+description: "British Columbia ran a Grade 12 English exam beside teachers' marks for 23 years. I rebuilt the record from open data and set both marks against PISA reading for the same students."
+author: "Ruwan C. Karunanayaka"
+date: "2026-12-07"
+categories: [public data, education, measurement, methodology]
+image: fig-three-yardsticks.png
+---
+
+## The short version
+
+For 23 years British Columbia ran a supervised Grade 12 English exam beside the mark each teacher assigned, and published both for the same students. I rebuilt those years from the province's open files. Four things stand out.
+
+1. **Teachers' marks rose.** The average course mark in English 12 went from 71.4 to 77.3. A's from teachers went from 17% of students to 32%.
+2. **Two outside yardsticks did not.** Between the students in Grade 12 in 2001/02 and those in 2016/17, teachers' marks rose by close to half a standard deviation. The provincial exam, and PISA reading for the same students at age 15, each ended within a tenth of a standard deviation of where they began.
+3. **The exam was not a fixed yardstick either.** In one year, 2008/09, its average fell 2.5 points, and it fell at 87% of schools, while course marks rose as usual. The gap between the two marks averaged 3.4 points before that year and 6.8 from then on.
+4. **The exam held transcripts back.** In the last five years, 32 of every 100 students had an A from the teacher, 13 had an A on the exam, and 18 had an A on the blended transcript mark.
+
+I do not call this inflation. The data rule out a change in who the students were, and they rule out a hidden gain in tested reading and writing. They cannot separate more generous marking from a rise in things the course mark rewards and the exam does not test.
+
+## Why this matters now
+
+The province plans to bring back letter grades in Grades 4 to 9 and supervised provincial exams. The Premier's mandate letter to the Minister of Education and Child Care, [reported on 25 November](https://globalnews.ca/news/12165863/bc-education-changes-letter-grades-repeal-sogi-ocanada/), asks for both and gives no timeline. Since 2023, report cards from Kindergarten to Grade 9 have used a four-point proficiency scale in place of letters.
+
+The debate turns on a question of measurement. Do teachers' marks hold their meaning over time and from school to school, and does an exam add anything? BC has 23 years of evidence. Until 2018/19 a provincial exam in English 12 or an equivalent course was required for graduation, and the exam counted for 40% of the final mark.
+
+One caution on scope. The evidence is from Grade 12, and from percentages and letters as they were used then. It does not test the proficiency scale, and it does not say which way of reporting is better for learning.
+
+## The data
+
+The ministry's open file [BC Schools - Examinations Results](https://catalogue.data.gov.bc.ca/dataset/0f4331e4-f927-4ec6-b6e4-58e80c134b6d) covers Grade 12 language arts from 1996/97 to 2019/20. English 12 has about 40,000 students a year.
+
+Each row gives three marks for the same group of students: the teacher's course mark, the exam mark, and the final mark, which is 60% course mark and 40% exam mark. For each mark the file has the number of students, the average, and the count at each letter. There are rows for the province, for public school districts, and for about 300 schools a year.
+
+I checked the rebuild three ways.
+
+- Inside every row the average equals the sum over the count, and the letter counts add to the total.
+- The weight on the exam implied by the three averages is 0.40 in every year, as documented.
+- Against the ministry's printed reports for 2010/11 to 2014/15, the open file holds 97% of the students. The missing 3% did worse on the exam.
+
+The file has no students, classes, or teachers, and no split by sex or by English language learner. I leave out 2019/20, when 522 students wrote. No school is named here.
+
+## Three yardsticks for the same students
+
+Teachers' marks rose by close to half a standard deviation in 15 years. Neither outside yardstick rose with them.
+
+The three yardsticks are the teacher's course mark, the provincial exam, and PISA. PISA tests reading at age 15 in a sample of BC students every three years. Most of those students are in Grade 10, so I match each PISA cycle to the Grade 12 class two years later. Each yardstick is measured in standard deviations of student scores, against the class in Grade 12 in 2001/02.
+
+By 2016/17 teachers' marks stood 0.47 above 2001/02. The exam stood 0.06 below. PISA stood 0.02 below, with a 95% interval from 0.20 below to 0.16 above. BC's reading score was 538 in 2000 and 536 in 2015. Had reading at 15 risen as teachers' marks did, the 2015 score would have been about 585.
+
+![](fig-three-yardsticks.png){fig-alt="Teachers' course marks, exam marks, and PISA reading for the same classes, in standard deviations against the class in Grade 12 in 2001/02. Course marks climb to about 0.5. Exam marks and PISA stay near zero."}
+
+The result does not hang on the fine choices. Matching PISA to the class one year earlier or later gives 0.41 to 0.47 for teachers' marks and between 0.06 below and 0.13 above for the exam. Another scale gives 0.41 to 0.51 for teachers' marks.
+
+The exam and PISA agree with each other. They do not agree with the course mark.
+
+## The exam was not a fixed yardstick
+
+The gap between course mark and exam mark did not widen smoothly. It averaged 3.4 points from 1996/97 to 2007/08 and 6.8 from 2008/09 to 2018/19.
+
+In 2008/09 the exam average fell 2.5 points. It fell at 87% of the 220 schools with 50 or more students, by 2.7 points at the median school. In the other 21 year-to-year comparisons, the share of schools falling ran from 11% to 78%. Course marks rose by their usual amount that year.
+
+![](fig-step.png){fig-alt="Average course mark, average exam mark, and the gap between them by year, with fitted trends and one step at 2008/09. The exam average drops and the gap jumps in that year."}
+
+A straight trend with one step at 2008/09 puts the step at 2.5 points of gap (standard error 0.7). The trend on either side is 0.8 points a decade, with a 95% interval from 0.3 below zero to 1.8 above. On that reading, 58% to 68% of the widening arrived in one year.
+
+Three cautions.
+
+- I found the year by looking. Allowing for the search, a step this strong turns up by chance in 2% of straight-trend series, and in 13% if the noise carries over from year to year.
+- The step is a public-school pattern, at 2.7 points. In independent schools the gap widened steadily, by 2.5 points a decade, with a step of 0.6.
+- I do not know what happened. A [sample exam](https://www.bced.gov.bc.ca/exams/search/grade12/english/sample/key/0809en_pk.pdf) was issued for 2008/09, which suggests a revised paper. In 2008 and 2009 BC universities [stopped requiring](https://docushare.sfu.ca/dsweb/Get/Version-366034/S08-93.pdf) the optional Grade 12 exams. I found no ministry statement of what changed for English 12.
+
+Whatever the cause, students did not change that much in one year. An exam average can move because the paper moved. The ministry checked that scores were consistent across sittings and versions, and the [Ombudsperson's 2020 report](https://bcombudsperson.ca/assets/media/OMB-MOE-SpecialReport45-web.pdf) on the exam does not say how.
+
+Inside each period the exam average rose as well, by 2.4 points a decade against 3.1 for course marks. PISA shows no matching rise. That is either learning that a reading test at 15 does not see, or growing familiarity with a stable paper. The files cannot tell.
+
+## Not who, and not where
+
+The rise in course marks is not a change in who the students were or where they went to school.
+
+- **Sector.** Course marks rose about 6 points in public schools and in independent schools. The move of students between the sectors accounts for 0.2 of the 6.0.
+- **Districts and schools.** The course mark rose in 54 of 56 public districts and in 202 of 208 schools.
+- **Student groups.** The gap widened inside each group the file reports: Indigenous and non-Indigenous students, and students with and without special needs. The change in the groups' shares accounts for none of it.
+- **English language learners.** They were under 2% of exam writers in the years I can see.
+- **Participation.** Students with a Grade 12 language arts exam mark were 84% of BC's 17-year-olds at the start and 82% at the end.
+- **Other courses.** In Communications 12 the course mark rose 4.2 points and the exam mark fell 0.4. From 2010/11 to 2014/15 the share of students at C+ or better on the course mark rose in all eight courses with 1,000 or more exam writers, Science 10 and both Mathematics 10 courses included.
+
+The whole distribution moved. The shift is 0.46 to 0.50 standard deviations at each of the five letter lines, from the A line down to the pass line. Fewer failures alone, or more A's alone, would not produce that.
+
+A school's course marks rose whether or not its exam marks did. Between the first eight years and the last eight, a school with no change in its exam average raised its course average by 4.4 points. A school whose exam average rose one point more raised its course average by 0.23 points more.
+
+## What the exam did on the transcript
+
+The exam pulled the transcript mark down, and by more as the years went on.
+
+- In the last five years, 32 of every 100 students had an A from the teacher, 13 on the exam, and 18 on the transcript.
+- The transcript average rose 4.5 points over the period. Teachers' marks supplied 3.6 of that and the exam 0.9.
+- At least 14% of students in the last five years carried a transcript letter different from the one their teacher gave. That is a lower bound from the two distributions. A rough model puts the share near 40%.
+- The blend also passed students whom one part failed. In the last five years 6.7% failed the exam and 1.6% failed on the transcript.
+
+As marks rose, teachers' letters separated students less. Half of students had an A or a B from the teacher at the start, and 69% at the end. The six letters worked like 5.3 equally used levels at the start and 4.4 at the end. Exam letters held at 5.5 and 5.4.
+
+![](fig-letters.png){fig-alt="Share of students at each letter grade by year, for the teacher's course mark, the exam mark, and the final mark. The A and B bands widen on the course mark and stay about the same on the exam."}
+
+The letter scale did not cause that. A letter keeps 93% to 94% of the variance in the percentage behind it, at the start and at the end. The percentages moved up, and the letters reported it.
+
+The exam ended after 2018/19. With no exam in the blend the transcript is the course mark, which in the last five years was 2.9 points higher, with 32% A's in place of 18%. If teachers marked as before, English 12 transcripts stepped up by about that much the next year. There is no open data to check it.
+
+## Same exam average, different course marks
+
+Schools differ in how far their course marks sit above their exam marks, and the difference lasts. These figures are for 2011/12 to 2018/19.
+
+- The average school's course mark was 6.8 points above its exam mark. The lasting difference between schools has a standard deviation of 4.1 points, so about 90% of schools sit between 0 and 14.
+- About half of that spread follows the school's exam level. A school 10 points higher on the exam is 5.4 points higher on the course mark, so the gap is larger where exam marks are lower.
+- Schools with the same exam average still differ in course average, with a standard deviation of 2.5 points. Nine in ten are within 4.2 points either way.
+- The blend cut these differences by 40% on the transcript. With no exam, all of the difference reaches the transcript.
+
+![](fig-gap-by-school.png){fig-alt="Histogram of course mark minus exam mark for 290 schools, 2014/15 to 2018/19 pooled. Most schools sit between 2 and 15 points, with the middle near 7."}
+
+One year's figure for one school is a noisy reading. At the median school, with 89 students, the 95% margin on one year's gap is 5.2 points either way. Dependability is 0.71 for one year and 0.92 for a five-year average. The Fraser Institute's [secondary school report card](https://fraserinstitute.org/sites/default/files/british-columbia-secondary-school-rankings-2013%281%29.pdf) used this difference as one of its rating indicators.
+
+The spread does not say which schools mark correctly. A lasting gap can come from marking standards, from what the course mark counts, or from which students a school enrols.
+
+## Four readings, one set of evidence
+
+Two of the four readings fail, and the data cannot separate the other two.
+
+- **Marks drifted.** The same work earned a higher mark.
+- **Something else rose.** Course marks reward things the exam does not test, such as course work, revision, and completion, and those rose.
+- **Real gains, hidden.** Students got better at what the exam tests, and a harder exam hid it.
+- **Different students.** The mix of students or schools changed.
+
+| Evidence | Marks drifted | Something else rose | Real gains, hidden | Different students |
+|:---|:---|:---|:---|:---|
+| PISA and the exam flat while course marks rose | fits | fits | does not fit | silent |
+| One-year drop in the exam at 87% of schools | silent | silent | fits for that year | does not fit |
+| Whole distribution moved together | fits | fits, if it rose for all students alike | silent | does not fit well |
+| Tie between course and exam marks unchanged | fits | does not fit a change in what the mark counts | silent | silent |
+| Rise the same whatever a school's exam did | fits | fits | does not fit | does not fit |
+| Rise inside sectors, districts, schools, and groups | silent | silent | silent | does not fit |
+| Rise in eight of eight courses | fits | fits only across subjects | does not fit well | silent |
+
+"Different students" fails. "Real gains, hidden" fails for the period as a whole, because PISA shows no gain to hide. It holds for one year, 2008/09.
+
+The first two readings survive. If something else rose, it rose in every subject, for students at every level, and without loosening the tie between course marks and exam marks. Across schools, the correlation between course average and exam average is 0.71, 0.66, and 0.75 in three successive periods.
+
+That is why I do not call it inflation. Two things would settle the question: first-year post-secondary grades by entering mark, class by class, or a re-marking of archived course work.
+
+## For the plan, both ways
+
+The record gives each side of the debate something, and it does not settle which way of reporting is better for learning.
+
+For those who want exams and letter grades back:
+
+- Teachers' marks rose by close to half a standard deviation while the exam and PISA stayed within a tenth of where they began.
+- The exam held the transcript back, and it cut the differences between schools by 40%.
+- Exam letters stayed spread out while teachers' letters bunched at the top.
+- Six letters can carry more than four levels. At best, six levels keep 94% of the variance in a mark and four keep 88%.
+
+For those who doubt them:
+
+- The exam's own level moved in one year, at most schools at once. Students do not change that much in a year.
+- The exam average shifts about a point from year to year, and it rose inside each period with no matching rise on PISA.
+- A student's course mark and exam mark agree only moderately. On a rough estimate the correlation is 0.5 to 0.6, and about a third of students had the two marks 13 or more points apart, the width of the B band.
+- Six letters did not stay six. In the last five years teachers' letters carried about as much as 4.4 evenly used levels.
+
+If exams return, one design choice serves both sides: papers equated from year to year, with the method published. Without that, an exam cannot tell a change in students from a change in the paper.
+
+## What this analysis cannot say
+
+- **Whether the same work earned a higher mark.** The files cannot separate more generous marking from a rise in things the course mark rewards and the exam does not test.
+- **What moved the exam in 2008/09.** A revised paper, lower stakes once universities stopped asking for exam marks, or one hard sitting whose effect lasted. This is a question for the ministry.
+- **Whether the gap widened in a step or steadily.** A step fits best for the province and for public schools. Independent schools show a steady widening. Twenty-three yearly points do not settle it.
+- **Anything about Grades 4 to 9 or the proficiency scale.** The evidence is Grade 12 English, with percentages and letters.
+- **Anything certain about single students.** The files have no student records. The correlation between a student's two marks and the share of letters the blend changed are rough estimates from letter counts.
+- **What PISA misses.** It tests reading at 15, not Grade 12 English, and it does not test writing. It is a sample, it moved to computer in 2015, and its reading framework changed in 2018.
+- **What happened after 2018/19.** There is no open data on course marks once the exam was gone.
+- **Who is missing.** The open file holds 97% of the students in the ministry's printed reports, and the missing students did worse on the exam. Schools with fewer than 10 students in a year are masked.
+
+## Data, method, and code
+
+**Data.** Grade 12 language arts results for 1996/97 to 2019/20 from the [BC Data Catalogue](https://catalogue.data.gov.bc.ca/dataset/0f4331e4-f927-4ec6-b6e4-58e80c134b6d), under the Open Government Licence - British Columbia. The ministry's printed report [Provincial Required Examinations 2014/15](https://www2.gov.bc.ca/assets/gov/education/administration/kindergarten-to-grade-12/reports/exams/req/prov.pdf). PISA reading by province from the Council of Ministers of Education, Canada, [Measuring Up 2018](https://cmec.ca/Publications/Lists/Publications/Attachments/396/PISA2018_PublicReport_EN.pdf), Table B.1.14a. Population aged 17 from Statistics Canada, Table 17-10-0005-01.
+
+**Method.** Marks are put beside PISA by the average shift of the five letter cut points on the probit scale, which the letter counts give exactly. The step is a least-squares trend with one break, with a simulated allowance for the search over years. School figures come from a variance-components model of course mark minus exam mark by school and year, fitted in three periods, with intervals from resampling schools. Relations across schools use alternate years as two independent halves, which removes sampling error. Every headline number was recomputed in Python from the raw files, and the whole pipeline was re-run from the raw files with identical results.
+
+**Earlier work.** Comparing school marks with exam marks is not new. The Fraser Institute's secondary report card carried the difference as an indicator, and Simon Fraser University's institutional research office [studied the two marks](https://docushare.sfu.ca/dsweb/GetRendition/Document-357709/html) in 2008. Linn (2000) and Koretz (2008) describe test scores that climb under a stable test and drop when the test changes. Dependability follows Brennan (2001). What is added here is 23 years rebuilt from open data, one scale shared with PISA, the 2008/09 break, a margin for a single school, and four readings set against the same evidence.
+
+**Code.** The R and Python scripts, the data files, and a findings note with all 33 numbered findings are available on request: consulting@rckaruna.ca.
+
+### References
+
+Brennan, R. L. (2001). *Generalizability Theory*. Springer.
+
+Koretz, D. (2008). *Measuring Up: What Educational Testing Really Tells Us*. Harvard University Press.
+
+Linn, R. L. (2000). Assessments and accountability. *Educational Researcher*, 29(2), 4-16.
