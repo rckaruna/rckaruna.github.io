@@ -1332,7 +1332,7 @@ Table&nbsp;1: Private schools by delivery mode, October 2, 2026. The 48 applican
 <li>For each private school, the number of these credits and the mean and spread of the marks.</li>
 </ol>
 <p>The first three tables show whether the pattern the Globe found is common or rare. The fourth shows how much of the variation in marks belongs to the school that issued the credit.</p>
-<p>I have prepared a request to the ministry for these tables and will write again if they are released. The R scripts and source files behind every number in this post are available on request. If you find an error, please <a href="mailto:consulting@rckaruna.ca">tell me</a>.</p>
+<p>On December 8, 2026, I filed a freedom of information request with the ministry for these tables, and will write again if they are released. The R scripts and source files behind every number in this post are available on request. If you find an error, please <a href="mailto:consulting@rckaruna.ca">tell me</a>.</p>
 </section>
 <section id="references" class="level2">
 <h2 class="anchored" data-anchor-id="references">References</h2>
@@ -1813,6 +1813,7 @@ Table&nbsp;1: PISA reading, Canada. Level 2 is the OECD’s baseline of proficie
 
 
 
+<p><strong>Update, December 8, 2026.</strong> CBC News has published a fact check of the count, in which I am interviewed: <a href="https://www.cbc.ca/player/play/video/9.7451579">Did more than 29,000 Canadians die on a waiting list?</a> (video, 1:59) [12].</p>
 <p><strong>Update, December 4, 2026.</strong> A brief based on this analysis is now published by the House of Commons Standing Committee on Health, under its study on <a href="https://www.ourcommons.ca/committees/en/HESA/StudyActivity?studyActivityId=13632808">Diagnostic Imaging Capacity</a>: <a href="https://www.ourcommons.ca/Content/Committee/451/HESA/Brief/BR14391260/br-external/KarunanayakaRuwanC-e.pdf">read the brief (PDF)</a> [11].</p>
 <p>In November 2026 SecondStreet.org reported 29,468 cases in 2025-26 in which a surgery, procedure, diagnostic scan, or specialist appointment was cancelled because the patient had died [1]. CTV News carried it as at least 29,000 Canadians who died while waiting [2]. Its video report added that deaths among people waiting for surgery had risen 17.5% in a year [3].</p>
 <p>Waits for care in Canada are long, and some people die because care came too late. That deserves attention. The question I ask here is narrower: what can this count support? I went through the freedom-of-information responses that SecondStreet posted with its report, and I set the counts beside published waiting-list sizes and Statistics Canada life tables. The <a href="waitlist-deaths-interim-report.pdf">full report</a> runs to 35 pages [10]. It is preliminary and has not been peer reviewed. This post gives the main findings.</p>
@@ -2026,6 +2027,7 @@ Table&nbsp;1: PISA reading, Canada. Level 2 is the OECD’s baseline of proficie
 <li>Ministère de la Santé et des Services sociaux. <a href="https://www.donneesquebec.ca/recherche/dataset/chirurgies-portrait-de-la-liste-d-attente">Chirurgies: portrait de la liste d’attente</a>. Données Québec.</li>
 <li>Karunanayaka RC. <a href="waitlist-deaths-interim-report.pdf"><em>Deaths on waiting lists in British Columbia, 2025–26: what the published counts show without patient ages</em></a>. Interim report, third version, November 25, 2026. It lists the sources for the other provinces’ list sizes.</li>
 <li>Karunanayaka RC. <a href="https://www.ourcommons.ca/Content/Committee/451/HESA/Brief/BR14391260/br-external/KarunanayakaRuwanC-e.pdf"><em>What a count of 29,000 waiting-list deaths measures</em></a>. Brief submitted to the House of Commons Standing Committee on Health (HESA), study on Diagnostic Imaging Capacity, 45th Parliament, 1st Session. Published December 3, 2026.</li>
+<li>CBC News. <a href="https://www.cbc.ca/player/play/video/9.7451579">Fact check: Did more than 29,000 Canadians die on a waiting list?</a> Video, 1:59, December 7, 2026.</li>
 </ol>
 
 

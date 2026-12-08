@@ -11,6 +11,8 @@ twitter-card:
   image: social-card.png
 ---
 
+**Update, December 8, 2026.** CBC News has published a fact check of the count, in which I am interviewed: [Did more than 29,000 Canadians die on a waiting list?](https://www.cbc.ca/player/play/video/9.7451579) (video, 1:59) [12].
+
 **Update, December 4, 2026.** A brief based on this analysis is now published by the House of Commons Standing Committee on Health, under its study on [Diagnostic Imaging Capacity](https://www.ourcommons.ca/committees/en/HESA/StudyActivity?studyActivityId=13632808): [read the brief (PDF)](https://www.ourcommons.ca/Content/Committee/451/HESA/Brief/BR14391260/br-external/KarunanayakaRuwanC-e.pdf) [11].
 
 In November 2026 SecondStreet.org reported 29,468 cases in 2025-26 in which a surgery, procedure, diagnostic scan, or specialist appointment was cancelled because the patient had died [1]. CTV News carried it as at least 29,000 Canadians who died while waiting [2]. Its video report added that deaths among people waiting for surgery had risen 17.5% in a year [3].
@@ -134,3 +136,4 @@ SecondStreet posted every response it received, and that is what made this check
 9. Ministère de la Santé et des Services sociaux. [Chirurgies: portrait de la liste d'attente](https://www.donneesquebec.ca/recherche/dataset/chirurgies-portrait-de-la-liste-d-attente). Données Québec.
 10. Karunanayaka RC. [*Deaths on waiting lists in British Columbia, 2025–26: what the published counts show without patient ages*](waitlist-deaths-interim-report.pdf). Interim report, third version, November 25, 2026. It lists the sources for the other provinces' list sizes.
 11. Karunanayaka RC. [*What a count of 29,000 waiting-list deaths measures*](https://www.ourcommons.ca/Content/Committee/451/HESA/Brief/BR14391260/br-external/KarunanayakaRuwanC-e.pdf). Brief submitted to the House of Commons Standing Committee on Health (HESA), study on Diagnostic Imaging Capacity, 45th Parliament, 1st Session. Published December 3, 2026.
+12. CBC News. [Fact check: Did more than 29,000 Canadians die on a waiting list?](https://www.cbc.ca/player/play/video/9.7451579) Video, 1:59, December 7, 2026.

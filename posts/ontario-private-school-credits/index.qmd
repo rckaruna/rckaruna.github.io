@@ -69,7 +69,7 @@ The ministry told the Globe it is now seeking to conduct "analysis to look at av
 
 The first three tables show whether the pattern the Globe found is common or rare. The fourth shows how much of the variation in marks belongs to the school that issued the credit.
 
-I have prepared a request to the ministry for these tables and will write again if they are released. The R scripts and source files behind every number in this post are available on request. If you find an error, please [tell me](mailto:consulting@rckaruna.ca).
+On December 8, 2026, I filed a freedom of information request with the ministry for these tables, and will write again if they are released. The R scripts and source files behind every number in this post are available on request. If you find an error, please [tell me](mailto:consulting@rckaruna.ca).
 
 ## References
 
