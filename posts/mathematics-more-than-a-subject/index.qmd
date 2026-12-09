@@ -1,0 +1,134 @@
+---
+title: "Mathematics is more than a subject, and Canada is losing ground in it"
+description: "Mathematics at 15 fell as far as reading. Quebec's French-language schools lead from Grade 4, the lead is in knowing mathematics, and no province has tested why."
+date: 2026-12-08
+categories: [public data, education, measurement, methodology]
+image: quebec-school-language.png
+image-alt: "Dot plot of reading and mathematics scores by language of the school, in Quebec and outside it, relative to English-language schools outside Quebec, PISA 2018 and 2022"
+---
+
+On December 8, the Washington Post published a column by George Zuo on a study of Maryland public school students [1, 2]. He and two colleagues linked school test scores to earnings at ages 29 to 32. Among students with similar English scores and backgrounds, a student at the 84th percentile in middle-school mathematics earned about $8,100 a year more than a student at the 50th. The same difference in English, among students with similar mathematics scores, went with about $2,200.
+
+Earnings are one reason to take mathematics seriously, and for a teacher they may not be the first. I think of mathematics as the place in school where a student learns to go from what is given to what must follow, to check an answer, and to tell a sound argument from a plausible one. Those habits are used in a trade, in a clinic, in a household budget, and at the ballot box. The research behind this old belief is thinner than the belief. One careful study did find that students who went on in mathematics improved in conditional reasoning more than students who went on in English literature, without being taught any logic [3]. Surveys of adults find that those with weak numeracy fare worse in work and in earnings [4].
+
+I teach statistics at a university, and I see where this ends up. Many students arrive with weak mathematics, and it limits what a first course can do for them.
+
+So I asked what Canadian data can say. No public Canadian file links school scores to earnings, and I cannot repeat the Maryland study here. I can describe the mathematics itself: how it has moved, where in Canada it is learned best, and how early the difference appears. I used the public student files from PISA, the OECD's assessment of 15-year-olds, for 2018, 2022, and 2025 [5]; the TIMSS files for Grades 4 and 8 [7]; and school results from Ontario and British Columbia [9, 10, 11]. My estimates reproduce the published means for Canada and the provinces [6, 7].
+
+## Mathematics fell as far as reading
+
+| | 2018 | 2022 | 2025 |
+| :--- | ---: | ---: | ---: |
+| Mathematics | 512 | 497 | 485 |
+| Reading | 520 | 507 | 490 |
+
+: PISA mean scores at age 15, Canada. {#tbl-canada}
+
+In [an earlier post](../reading-at-15/index.qmd) I wrote about the fall in reading. Mathematics fell about as far: 27 points from 2018 to 2025, against 30 in reading. The OECD treats about 20 points as a year of learning at this age [8]. The weakest students lost the most. The score at the 10th percentile fell 36 points, and the score at the 90th fell 17.
+
+The gap between boys and girls also grew. Boys were 5 points ahead in mathematics in 2018, 12 in 2022, and 20 in 2025 [6]. Girls remain well ahead in reading.
+
+## Mathematics is not reading with numbers
+
+A student who reads well usually does well in mathematics. The two scores correlate at about 0.75 to 0.8. That still leaves a great deal. Among 15-year-olds with the same reading score, mathematics scores are spread about two-thirds as widely as they are among all students.
+
+![Mathematics scores of all 15-year-olds in Canada in 2022, and of those whose reading score was within 10 points of the median. Each curve has the same area, so the narrower one is taller.](math-same-reading.png){fig-alt="Two density curves of PISA mathematics scores, Canada, 2022. The curve for all students is centred near 500 with a standard deviation of 94 points. The curve for students within 10 points of the median reading score is also centred near 500 and is narrower, with a standard deviation of 63 points. It still runs from about 350 to 650."}
+
+In 2022, among students whose reading was within 10 points of the Canadian median, one in ten scored below 420 in mathematics and one in ten scored above 580. They read equally well, and they are 160 points apart in mathematics.
+
+The Maryland result is about this remaining part, the mathematics a student has beyond what reading would predict, and it is the part I follow here. Where I write "at the same reading score", I am comparing students whose reading is equal.
+
+## One school system leads, and it leads from Grade 4
+
+![PISA mathematics at the same reading score, by province, relative to the Canadian average. The 2025 public file has no province code, so the 2025 points come from the published provincial means and have no interval.](provinces-same-reading.png){fig-alt="Dot plot of mathematics at the same reading score for the ten provinces in 2018, 2022, and 2025, relative to the Canadian average. Quebec is about 21 points above the average in 2018 and 2022 and about 20 in 2025. Every other province is at or below the average in every cycle, down to about minus 20 for Newfoundland and Labrador in 2022."}
+
+At the same reading score, Quebec students are about 20 points ahead of the Canadian average in mathematics in each of the three cycles. No other province is above the average in any of them.
+
+PISA records the language in which each student wrote the test, which is the language of the school. That splits Quebec in two.
+
+![Reading and mathematics by language of the school, relative to English-language schools outside Quebec. Lines are 95% intervals.](quebec-school-language.png){fig-alt="Dot plot for 2018 and 2022. Quebec's French-language schools: reading minus 4 and minus 11, mathematics plus 28 and plus 23. Quebec's English-language schools: reading plus 5 and minus 9, mathematics plus 7 and plus 3. French-language schools outside Quebec: reading minus 63 and minus 65, mathematics minus 8 and minus 13."}
+
+Quebec's French-language schools are level with English-language schools elsewhere in reading. In mathematics they were 28 points ahead in 2018 and 23 ahead in 2022, which is about a year by the OECD's rule. Quebec's English-language schools were 7 and 3 points ahead, with standard errors of 6 to 7, so I cannot tell them from schools elsewhere. They follow the same ministry program as the French-language schools, and their students write the same ministry examination in Secondary IV mathematics [19].
+
+TIMSS is a different test, built by a different organization, for Grades 4 and 8. At Grade 4, five provinces take part: Alberta, Manitoba, Ontario, Quebec, and Newfoundland and Labrador. There, Quebec's French-language schools were 30 points ahead of English-language schools in the other four provinces in 2019, and 16 points ahead in 2023. Quebec's English-language schools were 5 and 3 points ahead, again within sampling error. The lead does not start in secondary school. It is there by age 10.
+
+The lead is also shrinking. Against the Canadian average, Quebec was 20 points ahead at 15 in 2018, 17 in 2022, and 15 in 2025 [6]. In Grade 4 the lead roughly halved between 2019 and 2023. Quebec's scores are falling with everyone else's, and a little faster.
+
+## The lead is in knowing mathematics
+
+![TIMSS: how far Quebec's French-language schools are ahead, by what the questions ask of a student. Grade 4 is against English-language schools in the other four participating provinces, and Grade 8 against Ontario's. Lines are 95% intervals.](timss-knowing-reasoning.png){fig-alt="Three panels. Grade 4 in 2019: knowing plus 42, applying plus 30, reasoning plus 16. Grade 4 in 2023: knowing plus 27, applying plus 17, reasoning plus 2. Grade 8 in 2019: knowing plus 28, applying plus 13, reasoning minus 4."}
+
+TIMSS sorts its questions by what they ask of a student: knowing, which is recalling facts and carrying out procedures; applying; and reasoning. In Grade 4 in 2019, Quebec's French-language schools were 42 points ahead on knowing, 30 on applying, and 16 on reasoning. In 2023 the figures were 27, 17, and 2. In Grade 8, against Ontario, they were 28, 13, and minus 4.
+
+PISA agrees. In 2022 the lead was largest on questions that ask students to carry out a procedure and smallest on questions that ask them to reason. It was also smaller on questions where students write out an answer than on questions scored by computer.
+
+I take two things from this. A student cannot reason with mathematics they do not know, and by Grade 4 Quebec's French-language students know more of it. These data do not show that those schools produce better reasoners. Anyone who values mathematics for the thinking it trains, as I do, should hold both facts.
+
+## What does not explain it
+
+*Bilingualism.* Quebec is the most bilingual province, and it is natural to wonder. The two most bilingual groups in the country, though, are Quebec's English speakers and francophones outside Quebec [12]. Quebec's English-language schools are not ahead, and French-language schools outside Quebec are 8 to 13 points behind in mathematics. The group that leads, French speakers in Quebec, is the least bilingual of the three.
+
+*More time.* Grade 4 teachers in Quebec's French-language schools report about 330 minutes of mathematics a week, against about 305 elsewhere, and the difference is no larger than its uncertainty. In Grade 8 they report less time than Ontario's teachers: 247 minutes against 298.
+
+*Specialist teachers.* In Grade 8, 57% of students in Quebec's French-language schools have a teacher who majored in mathematics, against 14% in Ontario. In Grade 4 it is the other way. Counting a major or a specialization, the figures are 9% against 14% in 2019 and 6% against 19% in 2023. The specialist is a fact of secondary school, and the lead is there before it. TIMSS does not ask how much mathematics an education degree contains, which is the difference most often claimed for Quebec [14].
+
+*The curriculum and the examinations alone.* Quebec's English-language schools share the program and the Secondary IV examination, and they are not ahead.
+
+*What students say about their lessons.* In 2022, PISA asked students about order in class, how their teachers teach, and homework. With all of that held equal, Quebec's lead at the same reading score goes from 27 points to 24.
+
+What the Grade 4 teachers do report is plainer. More of their students have been taught the number and geometry topics that TIMSS tests, and fewer are allowed calculators. Their students' lead is smallest in data, the one area where they do not report teaching more than teachers elsewhere. That fits, and it is not proof. Quebec's English-language teachers reported the same coverage in 2019 and somewhat less in 2023, so coverage cannot be the whole account.
+
+## A school's results cannot yet tell its mathematics from its reading
+
+Parents and principals often want to know whether a school is strong in mathematics in particular. In Ontario and British Columbia, the lasting part of a school's mathematics results and the lasting part of its reading results correlate at 0.92 to 0.98. A school's own leaning toward one subject is 2 to 5 percent of the differences among schools, and one year of results identifies it with a reliability of 0.14 to 0.34. Five years of results reach 0.45 to 0.72.
+
+Within a province, schools are mostly strong or weak in both subjects. The difference in mathematics that I can measure lies between school systems.
+
+## No province has copied Quebec
+
+Several provinces have changed how mathematics is taught. Alberta's new elementary curriculum, which requires standard algorithms, has been in every classroom since 2023–24 [15]. Ontario rewrote its curriculum in 2020 and requires new teachers to pass a mathematics test [16]. On the preparation of teachers, two provinces have moved the other way. Manitoba dropped its mathematics requirement for elementary teachers in 2024 [17], and Ontario will cut teachers' college from two years to one in 2027 [18].
+
+I found no province that says it is following Quebec. The published accounts of what Quebec does differently are essays and not tests [14]. As far as I can find, none of the changes above was set up so that its effect could be measured.
+
+## What this does not show
+
+It does not show that mathematics raises earnings in Canada. Nothing here links school scores to what happens later.
+
+It does not show what Quebec's French-language schools do differently, or that another province would get the same result by copying any one thing.
+
+It does not show that the tests are the same in the two languages. Question by question, the French and English versions differ more than two English-language groups differ from each other, in mathematics, reading, and science alike. Spread over a whole test that amounts to a few points. The lead is also there in the students' raw answers, and francophone schools are ahead in mathematics on three separately built tests [13]. A French mathematics test that was easier on every question, with reading and science unaffected, is something these files could not reveal.
+
+It does not rest on perfect samples. Canada did not meet PISA's standard for participation in 2022 or 2025 [6]. TIMSS covers five provinces. Quebec's English-language samples are small: about 45 schools in PISA and 26 in TIMSS.
+
+## What would settle it
+
+1. Evaluate the changes already made. Ontario's test for new teachers was in force, struck down, and restored. Manitoba raised its requirement in 2015 and dropped it in 2024. Alberta's curriculum reached one cohort at a time. Each is a comparison waiting to be made.
+2. Set the hours of mathematics that each province's elementary teaching degree requires beside its results. TIMSS asks teachers about their majors and not about this.
+3. Release the province codes for PISA 2025, which CMEC holds.
+4. Link school records to tax records, as Maryland did. That would show whether the earnings result holds in Canada.
+
+Reading has had the public's attention, and it deserved it. Mathematics fell as far. The one large study that compares the two finds mathematics the stronger predictor of earnings. And one Canadian school system shows how large a difference can be by Grade 4, in the plainest part of the subject, which is knowing it. That is where I would ask teachers and ministries to look.
+
+The R scripts behind these numbers are available on request. If you find an error, please [tell me](mailto:consulting@rckaruna.ca).
+
+## References
+
+1. Zuo G. [One school subject is the best predictor of future earnings](https://www.washingtonpost.com/opinions/2026/12/08/more-high-school-math-could-help-students-earn-more-adults/). Washington Post, December 8, 2026.
+2. Conrad C, Pope NG, Zuo GW. [*Skills That Pay: Subject-Specific Test Scores and Long-Run Outcomes*](https://econweb.umd.edu/~pope/Skills_that_Pay.pdf). National Bureau of Economic Research working paper, December 2026.
+3. Attridge N, Inglis M. [Advanced mathematical study and the development of conditional reasoning skills](https://pmc.ncbi.nlm.nih.gov/articles/PMC3711803). *PLoS ONE* 2013;8(7):e69399.
+4. Ogilvie A, Imbeau E. [*Essential Skills in Canada: New Results from the Programme for the International Assessment of Adult Competencies 2023*](https://www.canada.ca/en/employment-social-development/corporate/reports/research/summary-essential-skills-canada.html). Employment and Social Development Canada, 2026.
+5. OECD. [PISA database](https://webfs.oecd.org/pisa2022/index.html): student questionnaire and cognitive item files, 2018, 2022, and 2025.
+6. Elez V, et al. [*Measuring Up: Canadian Results of the OECD PISA 2025 Study*](https://cmec.ca/Publications/Lists/Publications/Attachments/448/PISA_2025_Public_Report_EN.pdf). Council of Ministers of Education, Canada, 2026. Tables 3.17 and 3.18, Tables B.3.13, B.3.14, and B.3.22c, and Appendix A.
+7. IEA TIMSS & PIRLS International Study Center. [TIMSS 2019 International Database](https://timss2019.org/international-database/) and [TIMSS 2023 International Database](https://timss2023.org/?p=3350).
+8. OECD. [*PISA 2022 Results (Volume I)*, chapter 5](https://www.oecd.org/en/publications/pisa-2022-results-volume-i_53f23881-en/full-report/changes-in-performance-and-equity-in-education-between-2018-and-2022_036321c5.html). 2023.
+9. Education Quality and Accountability Office. [Open data](https://www.eqao.com/about-eqao/open-data/): Grade 3 and Grade 6 achievement results, 2021–22 to 2025–26.
+10. Ontario Ministry of Education. [School information and student demographics](https://data.ontario.ca/dataset/school-information-and-student-demographics), 2017–18 to 2024–25.
+11. BC Ministry of Education and Child Care. [BC Schools: Foundation Skills Assessment](https://catalogue.data.gov.bc.ca/dataset/bc-schools-foundation-skills-assessment-fsa-). BC Data Catalogue.
+12. Statistics Canada. [English–French bilingualism in Canada: Recent trends after five decades of official bilingualism](https://www12.statcan.gc.ca/census-recensement/2021/as-sa/98-200-X/2021013/98-200-x2021013-eng.cfm). Census in Brief, 2023; and [Ethnicity, Language and Immigration Thematic Series, 89-657-X2026004](https://www150.statcan.gc.ca/n1/pub/89-657-x/89-657-x2026004-eng.htm).
+13. Council of Ministers of Education, Canada. [PCAP 2019: summary of results](https://cmec.ca/docs/pcap/pcap2019/PCAP2019-PowerPoint-EN.pdf).
+14. Vashchyshyn I, Chernoff EJ. [A formula for success? An examination of factors contributing to Quebec students' strong achievement in mathematics](https://journals.sfu.ca/cje/index.php/cje-rce/article/view/1986). *Canadian Journal of Education* 2016;39(1):1–26.
+15. Government of Alberta. [Mathematics curriculum](https://www.alberta.ca/curriculum-mathematics).
+16. Ontario College of Teachers. [Court reinstates Math Proficiency Test as teaching certification requirement](https://www.oct.ca/public/media/announcements/court-reinstates-math-proficiency-test-as-teaching-certification-requirement). November 28, 2023.
+17. CTV News Winnipeg. [Manitoba changing requirements for teacher certification](https://winnipeg.ctvnews.ca/manitoba-changing-requirements-for-teacher-certification-1.7103013). November 2024.
+18. Jones A. [Ontario to cut length of teachers' college, increase practical element](https://globalnews.ca/news/11773484/ontario-teacher-college-time-cut). The Canadian Press, April 10, 2026.
+19. Gouvernement du Québec. [About the ministerial examinations in elementary and secondary school](https://www.quebec.ca/en/education/preschool-elementary-and-secondary-schools/programs-training-evaluation/ministerial-examinations-evaluation-learning/ministerial-examinations/about).
