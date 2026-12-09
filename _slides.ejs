@@ -28,7 +28,7 @@ const slides = items.filter(i => i.image)
 <% }) %>
     </span>
     <button type="button" class="slide-next" aria-label="Next post">→</button>
-    <button type="button" class="slide-pause">Pause</button>
+    <button type="button" class="slide-pause" aria-label="Pause slideshow">❚❚</button>
   </div>
 </div>
 <script>
@@ -41,7 +41,7 @@ const slides = items.filter(i => i.image)
   if (slides.length < 2) { root.querySelector(".slide-controls").style.display = "none"; return; }
   var i = 0, timer = null, hovering = false;
   var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var playing = !reduce;               // no automatic movement if the visitor asked for less motion
+  var playing = true;                  // plays for everyone; reduced-motion visitors get a cut instead of a fade (see theme.scss)
   function show(n) {
     i = (n + slides.length) % slides.length;
     slides.forEach(function (s, k) {
@@ -53,10 +53,10 @@ const slides = items.filter(i => i.image)
     dots.forEach(function (d, k) { if (k === i) d.setAttribute("aria-current", "true"); else d.removeAttribute("aria-current"); });
   }
   function tick() { clearInterval(timer); timer = null; if (playing && !hovering && !document.hidden) timer = setInterval(function () { show(i + 1); }, 7000); }
-  function setPlaying(p) { playing = p; pauseBtn.textContent = p ? "Pause" : "Play"; tick(); }
-  root.querySelector(".slide-prev").addEventListener("click", function () { show(i - 1); setPlaying(false); });
-  root.querySelector(".slide-next").addEventListener("click", function () { show(i + 1); setPlaying(false); });
-  dots.forEach(function (d, k) { d.addEventListener("click", function () { show(k); setPlaying(false); }); });
+  function setPlaying(p) { playing = p; pauseBtn.textContent = p ? "❚❚" : "▶"; pauseBtn.setAttribute("aria-label", p ? "Pause slideshow" : "Play slideshow"); tick(); }
+  root.querySelector(".slide-prev").addEventListener("click", function () { show(i - 1); tick(); });
+  root.querySelector(".slide-next").addEventListener("click", function () { show(i + 1); tick(); });
+  dots.forEach(function (d, k) { d.addEventListener("click", function () { show(k); tick(); }); });
   pauseBtn.addEventListener("click", function () { setPlaying(!playing); });
   root.addEventListener("mouseenter", function () { hovering = true; tick(); });
   root.addEventListener("mouseleave", function () { hovering = false; tick(); });
