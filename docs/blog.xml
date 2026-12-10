@@ -199,16 +199,15 @@ Table&nbsp;1: Credits in required courses that are only about mathematics or tea
 
 
 
-<p>On December 7, SecondStreet.org released a policy brief, <em>Beyond Benchmarks: One in Three Patients Waits Too Long for Surgery</em> [1, 2]. It reports that at least 560,677 surgeries in 2025-26 were completed after the province’s own benchmark had passed. That is 30% of the 1,848,587 surgeries that had a benchmark. CTV News carried the figure the same day [3].</p>
-<p>SecondStreet posted the provincial responses beside the brief [4]. That is the right way to publish a count like this, and it is what makes a check possible. I compared each row of the brief’s table with its source document.</p>
-<p>Seven of the ten rows match. Ontario’s does not. Ontario Health’s response gives 119,002 surgeries past benchmark, and the brief’s table shows 199,002. With the figure in the response, Ontario’s share falls from 29% to 17%, and the national share falls from 30% to 26%. That is closer to one in four than to one in three. I wrote to SecondStreet.org about it. Its president, Colin Craig, replied the same day that the figure had been transcribed incorrectly and that the lower one is correct. That evening SecondStreet corrected its release, which now reads one in four, 480,677 surgeries, and 26%, and added a note describing the error [2]. This post describes the brief as first published on December 7, and what the check found.</p>
-<p>The check turned up a second finding, and it points the other way. Two provinces report their results by the length of the target. In both, cases with short targets are late more often than cases with long ones, and in Nova Scotia the difference is large.</p>
-<p>This is not an argument that waits are short. A quarter of surgeries past benchmark is a large number, and in two provinces the short-target cases are the ones late more often. The argument is narrower: the count should match its sources, and the sources hold more than the count uses.</p>
-<p>This is the second SecondStreet count I have checked. The first was its count of deaths on waiting lists [8].</p>
-<section id="the-claim" class="level2">
-<h2 class="anchored" data-anchor-id="the-claim">The claim</h2>
-<p>SecondStreet filed freedom of information requests in all ten provinces. Most asked for four numbers: the patients who received surgery in 2025, those whose case had a benchmark time, those whose benchmark time was exceeded, and those now waiting past the maximum recommended time. The brief’s Table 1 puts the first three side by side and adds them up.</p>
-<p><em>Table 1 of the brief, as first published on December 7 [1].</em></p>
+<p><em>Revised December 10, 2026, after SecondStreet.org corrected its figures, and shortened.</em></p>
+<p>On December 7, SecondStreet.org released a policy brief on surgery wait times [1, 2]. Its headline was that one patient in three received surgery after the province’s own benchmark had passed. On December 9, SecondStreet corrected a transcription error in Ontario’s row. The corrected figures are 480,677 surgeries past benchmark in 2025-26, 26% of the 1,848,587 that had a benchmark: one in four.</p>
+<p>SecondStreet posted the provincial responses beside the brief [4]. That is what makes a check possible, and it is how a count like this should be published. I compared each row of the brief’s table with its source document. With the correction, eight of the ten rows match. The other two, Alberta and Quebec, cannot be checked from what is published.</p>
+<p>The documents also hold two things the headline does not use. In the two provinces that report results by target length, cases with short targets were late more often than cases with long ones. And a single year cannot show whether things are getting better or worse.</p>
+<p>This is not an argument that waits are short. A quarter of surgeries past benchmark is a large share. The argument is narrower: the sources hold more than the count uses, and the rest is worth reading.</p>
+<section id="the-corrected-table" class="level2">
+<h2 class="anchored" data-anchor-id="the-corrected-table">The corrected table</h2>
+<p>SecondStreet filed freedom of information requests in all ten provinces. Most asked for the number of patients who received surgery in 2025, the number whose case had a benchmark time, and the number whose benchmark time was exceeded.</p>
+<p><em>Table 1 of the brief, as corrected on December 9 [1, 2].</em></p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 20%">
@@ -259,8 +258,8 @@ Table&nbsp;1: Credits in required courses that are only about mathematics or tea
 <td>Ontario</td>
 <td>685,995</td>
 <td>685,970</td>
-<td>199,002</td>
-<td>29%</td>
+<td>119,002</td>
+<td>17%</td>
 </tr>
 <tr class="even">
 <td>Quebec</td>
@@ -301,33 +300,28 @@ Table&nbsp;1: Credits in required courses that are only about mathematics or tea
 <td>Total</td>
 <td>2,155,226</td>
 <td>1,848,587</td>
-<td>560,677</td>
-<td>30%</td>
+<td>480,677</td>
+<td>26%</td>
 </tr>
 </tbody>
 </table>
-<p>For Alberta and Manitoba, which have no separate count of surgeries with a benchmark, the total uses all completed surgeries.</p>
-<p>The brief is open about its limits. It says that benchmarks are defined differently in each province, that the periods differ, and that the provinces should not be compared with one another on raw counts. It still adds the provinces together, and the headline rests on that sum.</p>
+<p>For Alberta and Manitoba, which give no separate count of surgeries with a benchmark, the total uses all completed surgeries. A dash marks a missing value, not a zero.</p>
+<p>The brief first gave Ontario’s figure as 199,002, which made Ontario 29% and the national share 30%. Ontario Health’s response gives 119,002 [4]. I wrote to SecondStreet on December 9. Its president replied the same day that the figure had been transcribed incorrectly, and the release was corrected that evening, with a note describing the error.</p>
+<p><img src="https://rckaruna.ca/posts/surgery-benchmark-count/fig-share-by-province.png" class="img-fluid" alt="Dot plot of the share of completed surgeries past benchmark in each province, as corrected. Ontario 17%, Quebec 19% (not verified), Canada 26%, British Columbia 35%, Nova Scotia 35%, Newfoundland and Labrador 36%, Manitoba 37%, Alberta 38% (not verified), Saskatchewan 38%, New Brunswick 52%, and Prince Edward Island 55%."></p>
 </section>
-<section id="seven-rows-match-their-sources" class="level2">
-<h2 class="anchored" data-anchor-id="seven-rows-match-their-sources">Seven rows match their sources</h2>
-<p><em>Rows of Table 1 that reproduce from the provincial responses [4].</em></p>
+<section id="what-the-26-adds-together" class="level2">
+<h2 class="anchored" data-anchor-id="what-the-26-adds-together">What the 26% adds together</h2>
+<p>The eight rows that match do not count the same thing.</p>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 16%">
-<col style="width: 16%">
-<col style="width: 16%">
-<col style="width: 16%">
-<col style="width: 16%">
-<col style="width: 16%">
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
 </colgroup>
 <thead>
 <tr class="header">
 <th>Province</th>
-<th>Response</th>
-<th>With a benchmark</th>
-<th>Past benchmark</th>
-<th>Share</th>
+<th>Source</th>
 <th>What the figure covers</th>
 </tr>
 </thead>
@@ -335,410 +329,93 @@ Table&nbsp;1: Credits in required courses that are only about mathematics or tea
 <tr class="odd">
 <td>British Columbia</td>
 <td>Ministry of Health, HTH-2026-60818</td>
-<td>282,887</td>
-<td>98,545</td>
-<td>35%</td>
-<td>Scheduled surgery, calendar 2025</td>
+<td>Scheduled surgery with a clinical benchmark, calendar 2025</td>
 </tr>
 <tr class="even">
 <td>Saskatchewan</td>
 <td>Ministry of Health, HE101-26G</td>
-<td>73,114</td>
-<td>27,945</td>
-<td>38%</td>
 <td>Excludes emergency and unknown priority, calendar 2025</td>
 </tr>
 <tr class="odd">
 <td>Manitoba</td>
 <td>Shared Health, SH2025/26-171</td>
-<td>52,091</td>
-<td>19,085</td>
-<td>37%</td>
-<td>All surgeries reported; the response states no period</td>
+<td>All surgeries reported; no period stated</td>
 </tr>
 <tr class="even">
+<td>Ontario</td>
+<td>Ontario Health, OH26-015</td>
+<td>Priority 2 to 4 cases in hospitals with full operating rooms, 2025</td>
+</tr>
+<tr class="odd">
 <td>New Brunswick</td>
 <td>Department of Health, ATI 11381</td>
-<td>4,140</td>
-<td>2,148</td>
-<td>52%</td>
 <td>Hip and knee replacement only, calendar 2025</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Nova Scotia</td>
 <td>Nova Scotia Health, FOIPOP 2026-032</td>
-<td>57,032</td>
-<td>20,225</td>
-<td>35%</td>
 <td>Cases with a surgeon-assigned priority level, calendar 2025</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Newfoundland and Labrador</td>
 <td>NL Health Services, NL-073-2026-045</td>
-<td>4,167</td>
-<td>1,480</td>
-<td>36%</td>
 <td>Hip, knee, and cataract, April to September 2025</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Prince Edward Island</td>
 <td>Health PEI, 2026-026</td>
-<td>3,908</td>
-<td>2,148</td>
-<td>55%</td>
 <td>Hip, knee, and cataract (first eye), January 1, 2025 to March 5, 2026</td>
 </tr>
 </tbody>
 </table>
-<p>New Brunswick and Prince Edward Island both show 2,148. I checked both against their documents, and the match is a coincidence. Prince Edward Island’s figure is the sum of 240 hips, 461 knees, and 1,447 cataracts.</p>
+<p>The three Atlantic provinces with two or three procedures supply 12,215 of the 1,848,587 benchmarked surgeries, less than 1%, so their high shares barely move the total. Ontario supplies 37%. The eight rows that can be checked give 25.0% on their own (290,578 of 1,163,309).</p>
+<p>The headline says patients. New Brunswick’s response states that its figures count procedures, and one patient can have more than one surgery in a year, so the count is closer to surgeries than to people.</p>
 </section>
-<section id="ontario-119002-in-the-response-199002-in-the-table" class="level2">
-<h2 class="anchored" data-anchor-id="ontario-119002-in-the-response-199002-in-the-table">Ontario: 119,002 in the response, 199,002 in the table</h2>
-<p>Ontario Health’s response (file OH26-015, dated May 12, 2026) gives four numbers [4].</p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Item</th>
-<th>Count</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>A. Patients who received surgery in 2025</td>
-<td>685,995</td>
-</tr>
-<tr class="even">
-<td>B. Of these, with a benchmark time</td>
-<td>685,970</td>
-</tr>
-<tr class="odd">
-<td>C. Of these, with the benchmark time exceeded</td>
-<td>119,002</td>
-</tr>
-<tr class="even">
-<td>D. Waiting past the maximum recommended time, October 1, 2025</td>
-<td>55,255</td>
-</tr>
-</tbody>
-</table>
-<p>The brief’s Table 1 shows 199,002 for item C, and 29%. The brief’s own text, on page 5, gives 119,002 and also calls it 29% of 685,970.</p>
-<p>119,002 is 17.3% of 685,970. The 29.0% is what 199,002 gives. SecondStreet.org has confirmed the error and corrected it. In reply to my email on December 9, Colin Craig wrote that the figure was transcribed incorrectly and that 119,002 is correct. The release was corrected the same evening. It now gives Ontario as 119,002 and 17%, and the national figure as 480,677 and 26%, the same numbers as in the table below. A note on the release says the figure was mistyped as 199,002.</p>
-<p>Ontario supplies 37% of the benchmarked surgeries in the table, so its row moves the total more than any other.</p>
-<p><em>The national share, as first published and with Ontario’s figure taken from the response.</em></p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-</colgroup>
-<thead>
-<tr class="header">
-<th></th>
-<th>Past benchmark</th>
-<th>Surgeries with a benchmark</th>
-<th>Share</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>As first published, December 7</td>
-<td>560,677</td>
-<td>1,848,587</td>
-<td>30.3%</td>
-</tr>
-<tr class="even">
-<td>With Ontario at 119,002, as corrected on December 9</td>
-<td>480,677</td>
-<td>1,848,587</td>
-<td>26.0%</td>
-</tr>
-<tr class="odd">
-<td>The eight rows that can be checked, with Ontario at 119,002</td>
-<td>290,578</td>
-<td>1,163,309</td>
-<td>25.0%</td>
-</tr>
-</tbody>
-</table>
-<p>With 119,002, Ontario has the lowest share in the table, below Quebec’s 19%.</p>
-<p><img src="https://rckaruna.ca/posts/surgery-benchmark-count/fig-published-vs-source.png" class="img-fluid" alt="Dot plot of the share of completed surgeries past benchmark in each province. Seven provinces match their source documents, between 35% and 55%. Ontario was first published at 29% and is 17% in the source. Canada was first published at 30% and is 26% with Ontario's source figure. Alberta at 38% and Quebec at 19% are not verified."></p>
-</section>
-<section id="alberta-is-an-estimate-and-quebec-cannot-be-reproduced" class="level2">
-<h2 class="anchored" data-anchor-id="alberta-is-an-estimate-and-quebec-cannot-be-reproduced">Alberta is an estimate, and Quebec cannot be reproduced</h2>
-<p><strong>Alberta.</strong> There is no response document. Alberta Health Services pointed SecondStreet to a public dashboard [5]. The brief takes 321,409 completed surgeries in 2025/26, applies 38% to them, and reports 122,135. Its footnote says it is not clear whether the total covers all surgeries or only those with a recommended time.</p>
-<p>The dashboard’s totals include emergent surgery. The labels on its chart show roughly 5,000 emergent cases a month in recent months, of 23,000 to 30,000 in total. Its notes describe the targets as a system for prioritizing scheduled surgery, and its chart is titled as a percentage of total surgeries. If the 38% describes scheduled cases only, applying it to the total overstates the count. I could not settle from the dashboard which it is.</p>
-<p><strong>Quebec.</strong> Santé Québec reports 454,447 surgeries across the province. The brief builds its two other Quebec figures from 19 of the 28 responses it received, which run to 84 pages. It does not list the figure it took from each health body, so the row cannot be reproduced from what is published. The brief itself advises “extreme caution” with Quebec, because many health bodies there use a one-year benchmark.</p>
-<p>A first reading of the responses shows why. One university hospital network reports 47% of its 2025 surgeries past its delay (20,968 of 44,857). Another reports 1,666 surgeries and none past its delay. A spread that wide suggests the health bodies are not measuring against the same standard.</p>
-</section>
-<section id="what-the-30-adds-together" class="level2">
-<h2 class="anchored" data-anchor-id="what-the-30-adds-together">What the 30% adds together</h2>
-<p>The seven matching rows do not count the same thing.</p>
-<ul>
-<li>New Brunswick’s benchmark figures cover hip and knee replacement only: 4,140 of the province’s 47,562 surgeries, or 9%.</li>
-<li>Newfoundland and Labrador’s cover three procedures over six months.</li>
-<li>Prince Edward Island’s cover three procedures over about 14 months.</li>
-<li>Ontario’s cover Priority 2 to 4 cases in hospitals with full operating rooms, and exclude emergency cases.</li>
-<li>Many Quebec bodies, according to the brief, use a one-year benchmark.</li>
-</ul>
-<p>The three Atlantic provinces with two or three procedures supply 12,215 of the 1,848,587 benchmarked surgeries, less than 1%. Their high shares (36% to 55%) barely move the national figure. The national figure is mostly Ontario, Quebec, Alberta, and British Columbia, and two of those four rows are the ones I could not verify.</p>
-<p>The headline also says patients. New Brunswick’s response states that its figures count procedures, not patients, and one patient can have more than one surgery in a year. The count is closer to surgeries than to people.</p>
+<section id="alberta-and-quebec-cannot-be-checked" class="level2">
+<h2 class="anchored" data-anchor-id="alberta-and-quebec-cannot-be-checked">Alberta and Quebec cannot be checked</h2>
+<p><strong>Alberta.</strong> There is no response document. Alberta Health Services pointed SecondStreet to a public dashboard [5]. The brief applies 38% to 321,409 completed surgeries to get 122,135, and its footnote says it is not clear whether that total covers all surgeries or only those with a recommended time. The dashboard’s totals include emergent surgery, and its notes describe the targets as a system for scheduled surgery. If the 38% describes scheduled cases only, applying it to the total overstates the count. I could not settle which from the dashboard, and I have asked SecondStreet.</p>
+<p><strong>Quebec.</strong> The brief builds Quebec’s figures from 19 of 28 responses and does not list the figure taken from each, so the row cannot be reproduced. The brief itself advises caution, because many Quebec health bodies use a one-year benchmark. The responses vary widely: one hospital network reports 47% of its 2025 surgeries past its delay, and another reports none.</p>
 </section>
 <section id="short-targets-are-missed-more-often-than-long-ones" class="level2">
 <h2 class="anchored" data-anchor-id="short-targets-are-missed-more-often-than-long-ones">Short targets are missed more often than long ones</h2>
-<p>Nova Scotia and Saskatchewan answered with more than the four numbers. Both gave their results by the length of the target, which is set by how urgent the case is. The brief does not report this breakdown.</p>
-<p><em>Nova Scotia, surgeries completed in 2025, by priority level. Source: Nova Scotia Health, FOIPOP 2026-032 [4].</em></p>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>Target</th>
-<th>Completed</th>
-<th>Past target</th>
-<th>Share past</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>7 days</td>
-<td>1,399</td>
-<td>735</td>
-<td>53%</td>
-</tr>
-<tr class="even">
-<td>21 days</td>
-<td>6,484</td>
-<td>4,070</td>
-<td>63%</td>
-</tr>
-<tr class="odd">
-<td>42 days</td>
-<td>11,437</td>
-<td>5,946</td>
-<td>52%</td>
-</tr>
-<tr class="even">
-<td>91 days</td>
-<td>15,564</td>
-<td>5,599</td>
-<td>36%</td>
-</tr>
-<tr class="odd">
-<td>182 days</td>
-<td>18,196</td>
-<td>3,238</td>
-<td>18%</td>
-</tr>
-<tr class="even">
-<td>365 days</td>
-<td>3,952</td>
-<td>637</td>
-<td>16%</td>
-</tr>
-<tr class="odd">
-<td>All</td>
-<td>57,032</td>
-<td>20,225</td>
-<td>35%</td>
-</tr>
-</tbody>
-</table>
-<p><em>Saskatchewan, surgeries performed in 2025, by target time frame. Source: Saskatchewan Ministry of Health, HE101-26G [4].</em></p>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>Target</th>
-<th>Performed</th>
-<th>Past target</th>
-<th>Share past</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>1 week</td>
-<td>600</td>
-<td>230</td>
-<td>38%</td>
-</tr>
-<tr class="even">
-<td>2 weeks</td>
-<td>5,579</td>
-<td>2,589</td>
-<td>46%</td>
-</tr>
-<tr class="odd">
-<td>3 weeks</td>
-<td>1,258</td>
-<td>834</td>
-<td>66%</td>
-</tr>
-<tr class="even">
-<td>4 weeks</td>
-<td>6,864</td>
-<td>3,106</td>
-<td>45%</td>
-</tr>
-<tr class="odd">
-<td>6 weeks</td>
-<td>13,664</td>
-<td>5,559</td>
-<td>41%</td>
-</tr>
-<tr class="even">
-<td>8 weeks</td>
-<td>680</td>
-<td>137</td>
-<td>20%</td>
-</tr>
-<tr class="odd">
-<td>12 weeks</td>
-<td>18,848</td>
-<td>9,692</td>
-<td>51%</td>
-</tr>
-<tr class="even">
-<td>26 weeks</td>
-<td>25,600</td>
-<td>5,798</td>
-<td>23%</td>
-</tr>
-<tr class="odd">
-<td>52 weeks</td>
-<td>21</td>
-<td>0</td>
-<td>0%</td>
-</tr>
-<tr class="even">
-<td>All</td>
-<td>73,114</td>
-<td>27,945</td>
-<td>38%</td>
-</tr>
-</tbody>
-</table>
-<p><img src="https://rckaruna.ca/posts/surgery-benchmark-count/fig-late-by-target.png" class="img-fluid" alt="Two bar charts. In Nova Scotia the share of surgeries completed past target is 53%, 63%, and 52% for targets of 1, 3, and 6 weeks, then 36%, 18%, and 16% for targets of 13, 26, and 52 weeks. In Saskatchewan it is between 38% and 66% for targets of 1 to 6 weeks, 51% at 12 weeks, and 23% at 26 weeks."></p>
-<p>In Nova Scotia, 56% of cases with a target of six weeks or less were late (10,751 of 19,320), against 25% of cases with a longer target (9,474 of 37,712). In Saskatchewan the figures are 44% (12,318 of 27,965) and 35% (15,627 of 45,149).</p>
-<p>The two provinces do not show the pattern equally. Nova Scotia’s shares fall steadily as the target lengthens. Saskatchewan’s do not: its 12-week group, at 51%, was late more often than its 1-week group, at 38%.</p>
-<p>Three cautions apply.</p>
-<ul>
-<li>The tables do not say how late. A 7-day target missed by two days and one missed by two months count the same, and a short target is easier to miss by a small margin.</li>
-<li>Both provinces warn about their own data. Nova Scotia says its priority levels rest on the judgment of individual surgeons and are not yet applied consistently. Saskatchewan says its 2025 cases mix more than one priority system and advises caution.</li>
-<li>Emergency surgery is excluded from both tables, so they say nothing about emergency care.</li>
-</ul>
-<p>With those cautions, the direction is the same in both provinces, and it is clear in Nova Scotia. Lateness is not concentrated in the long-target cases. Cases with short targets, which the system itself ranks as more urgent, are late more often.</p>
-</section>
-<section id="completed-surgeries-are-half-the-picture" class="level2">
-<h2 class="anchored" data-anchor-id="completed-surgeries-are-half-the-picture">Completed surgeries are half the picture</h2>
-<p>The 30% covers surgeries that were completed. The same responses report the people still waiting, and there the share past target is higher.</p>
+<p>Nova Scotia and Saskatchewan reported their results by the length of the target, which is set by how urgent the case is. The brief does not use this breakdown.</p>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
 </colgroup>
 <thead>
 <tr class="header">
 <th>Province</th>
-<th>Waiting past target</th>
-<th>Waiting, with a target</th>
-<th>Share</th>
-<th>As of</th>
+<th>Target of six weeks or less</th>
+<th>Longer target</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
+<td>Nova Scotia</td>
+<td>56% late (10,751 of 19,320)</td>
+<td>25% late (9,474 of 37,712)</td>
+</tr>
+<tr class="even">
 <td>Saskatchewan</td>
-<td>15,576</td>
-<td>32,255</td>
-<td>48%</td>
-<td>December 31, 2025</td>
-</tr>
-<tr class="even">
-<td>Manitoba</td>
-<td>10,799</td>
-<td>23,372</td>
-<td>46%</td>
-<td>Not stated</td>
-</tr>
-<tr class="odd">
-<td>Newfoundland and Labrador (hip, knee, cataract)</td>
-<td>2,971</td>
-<td>6,031</td>
-<td>49%</td>
-<td>December 31, 2025</td>
+<td>44% late (12,318 of 27,965)</td>
+<td>35% late (15,627 of 45,149)</td>
 </tr>
 </tbody>
 </table>
-<p>British Columbia reports 38,453 scheduled surgeries waiting past benchmark on March 31, 2026, and Ontario reports 55,255 on October 1, 2025.</p>
-<p>A share of completed surgeries also has a property that makes one year hard to read. When a province works through its longest waits, each of those cases is counted as late in the year it is done. The share past benchmark can rise in the year the backlog falls. To know the direction, the completed share has to be read beside the list of people still waiting.</p>
+<p><img src="https://rckaruna.ca/posts/surgery-benchmark-count/fig-late-by-target.png" class="img-fluid" alt="Two bar charts. In Nova Scotia the share of surgeries completed past target is 53%, 63%, and 52% for targets of 1, 3, and 6 weeks, then 36%, 18%, and 16% for targets of 13, 26, and 52 weeks. In Saskatchewan it is between 38% and 66% for targets of 1 to 6 weeks, 51% at 12 weeks, and 23% at 26 weeks."></p>
+<p>The two provinces do not show this equally. Nova Scotia’s shares fall steadily as the target lengthens. Saskatchewan’s do not: its 12-week group, at 51%, was late more often than its 1-week group, at 38%.</p>
+<p>Three cautions apply. The tables do not say how late a case was, and a short target is easier to miss by a small margin. Both provinces warn about their own priority data. And emergency surgery is excluded from both, so they say nothing about emergency care.</p>
+<p>With those cautions, the direction is the same in both provinces, and clear in Nova Scotia: lateness is not concentrated in long-target cases such as joint replacement.</p>
 </section>
-<section id="one-year-cannot-show-a-trend" class="level2">
-<h2 class="anchored" data-anchor-id="one-year-cannot-show-a-trend">One year cannot show a trend</h2>
-<p>The brief has no earlier year, so it cannot show whether 2025 was better or worse than 2024.</p>
-<p>For one province there is a long public record. British Columbia publishes waits for completed scheduled surgery back to 2009/10 [6]. I used the same file in an earlier post on the Fraser Institute’s wait-time survey [7].</p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Fiscal year</th>
-<th>Waiting at year end</th>
-<th>Completed</th>
-<th>Median wait (weeks)</th>
-<th>90th percentile (weeks)</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>2009/10</td>
-<td>72,119</td>
-<td>219,484</td>
-<td>5.3</td>
-<td>24.3</td>
-</tr>
-<tr class="even">
-<td>2017/18</td>
-<td>86,403</td>
-<td>236,867</td>
-<td>7.3</td>
-<td>33.3</td>
-</tr>
-<tr class="odd">
-<td>2020/21</td>
-<td>83,828</td>
-<td>235,612</td>
-<td>6.7</td>
-<td>38.3</td>
-</tr>
-<tr class="even">
-<td>2024/25</td>
-<td>95,200</td>
-<td>289,812</td>
-<td>6.3</td>
-<td>30.9</td>
-</tr>
-<tr class="odd">
-<td>2025/26</td>
-<td>97,963</td>
-<td>289,315</td>
-<td>6.0</td>
-<td>30.6</td>
-</tr>
-</tbody>
-</table>
+<section id="one-year-and-only-completed-surgeries" class="level2">
+<h2 class="anchored" data-anchor-id="one-year-and-only-completed-surgeries">One year, and only completed surgeries</h2>
+<p>The count covers surgeries that were completed. The same responses report people still waiting, and there the share past target is higher: 48% in Saskatchewan, 46% in Manitoba, and 49% in Newfoundland and Labrador for its three procedures.</p>
+<p>A completed share is also hard to read for a single year. When a province works through its longest waits, each of those cases is counted as late in the year it is done, so the share can rise in the year the backlog falls.</p>
+<p>The brief has no earlier year. British Columbia publishes a long record of waits for completed scheduled surgery [6], which I also used in an earlier post [7]. Its median wait was 6.0 weeks in 2025/26, against 7.3 weeks in 2017/18 and 5.3 weeks in 2009/10. Its 90th percentile has been close to 31 weeks for four years. That record measures weeks waited, not the share past benchmark, so it does not say whether British Columbia’s 35% has changed. It does show why one year’s share, read alone, cannot support a claim about direction.</p>
 <p><img src="https://rckaruna.ca/posts/surgery-benchmark-count/fig-bc-trend.png" class="img-fluid" alt="Line chart of British Columbia waits for completed scheduled surgery from 2009/10 to 2025/26. The median rises from 5.3 weeks to 7.3 weeks in 2017/18 and is 6.0 weeks in 2025/26. The 90th percentile rises from 24.3 weeks to a peak of 38.3 weeks in 2020/21 and is 30.6 weeks in 2025/26."></p>
-<p>Waits in British Columbia are longer than in 2009/10, shorter than at their peak, and nearly flat over the last four years. The province completes 32% more surgeries than in 2009/10, and its list is 36% longer.</p>
-<p>This file measures weeks waited, not the share past benchmark, so it does not say whether British Columbia’s 35% has changed. It does show that a single year’s share, read alone, cannot support a claim about direction.</p>
 </section>
 <section id="what-would-make-the-count-useful" class="level2">
 <h2 class="anchored" data-anchor-id="what-would-make-the-count-useful">What would make the count useful</h2>
@@ -746,27 +423,21 @@ Table&nbsp;1: Credits in required courses that are only about mathematics or tea
 <ul>
 <li>surgeries completed and patients still waiting;</li>
 <li>each split by target length or priority level;</li>
-<li>the number past target, and by how many days (the median and the 90th percentile);</li>
+<li>the number past target, and by how many days;</li>
 <li>the same figures for the year before.</li>
 </ul>
-<p>Saskatchewan and Nova Scotia already produce most of this. It is the same kind of table I asked for in the case of deaths on waiting lists: age group, procedure, and urgency [8].</p>
+<p>Saskatchewan and Nova Scotia already produce most of this. It is the same kind of table I asked for in the case of deaths on waiting lists [8].</p>
 </section>
 <section id="how-i-checked-this" class="level2">
 <h2 class="anchored" data-anchor-id="how-i-checked-this">How I checked this</h2>
-<p><strong>Documents.</strong> On December 9, 2026, I downloaded the brief and the nine provincial responses linked from SecondStreet’s release [2, 4].</p>
-<p><strong>Comparison.</strong> For each province I compared the three figures in Table 1 with the response. Where a response has its table as an image (Manitoba, Nova Scotia, and Newfoundland and Labrador), I read the figures from the page. I read Ontario’s page both as text and as an image.</p>
-<p><strong>Arithmetic.</strong> I recomputed every share and total. The column totals in Table 1 add up as published. The Saskatchewan and Nova Scotia breakdowns add up to their provincial totals.</p>
-<p><strong>Smaller points.</strong> Three slips in the text of the brief as first published do not affect its table. The Saskatchewan total is given as 98,233 in the text and 98,223 in the table and the response. The 73,114 Saskatchewan surgeries with a target are described as 77% of the total, and they are 74%. The summary says seven of ten provinces fall between 30% and 40%, and the table shows six. The revised brief corrects the first and the third.</p>
-<p><strong>Alberta.</strong> I viewed the province’s dashboard on December 9, 2026 [5].</p>
-<p><strong>SecondStreet’s reply.</strong> I emailed SecondStreet.org about the Ontario figure on December 9, 2026. Its president confirmed the transcription error the same day, and the release was corrected that evening. I viewed the corrected release and the revised brief on the night of December 9.</p>
-<p><strong>Not checked.</strong> The Quebec row, and the source of Alberta’s 38%.</p>
+<p>On December 9, 2026, I downloaded the brief and the nine provincial responses linked from SecondStreet’s release [2, 4]. For each province I compared the brief’s figures with the response, reading image tables from the page where needed, and recomputed every share and total. The Nova Scotia and Saskatchewan breakdowns add up to their provincial totals. I viewed Alberta’s dashboard the same day. SecondStreet confirmed the Ontario correction by email on December 9, and I read the corrected release that night.</p>
 <p>The transcribed tables and the script for the figures are available on request.</p>
 </section>
 <section id="references" class="level2">
 <h2 class="anchored" data-anchor-id="references">References</h2>
 <ol type="1">
-<li>Barua, B. <a href="https://secondstreet.org/wp-content/uploads/2026/12/Policy-Brief-Beyond-Benchmarks-WEB-final.pdf"><em>Beyond Benchmarks: One in Three Patients Waits Too Long for Surgery</em></a>. Policy brief, SecondStreet.org, December 2026, as first published. A <a href="https://secondstreet.org/wp-content/uploads/2026/12/Policy-Brief-Beyond-Benchmarks-WEB-final-2.pdf">revised version</a>, retitled <em>One in Four Patients Waits Too Long for Surgery</em>, was posted on December 9, 2026.</li>
-<li>SecondStreet.org. <a href="https://secondstreet.org/2026/12/07/one-in-three-canadian-patients-wait-too-long-for-surgery/">“One in Four Canadian Patients Wait Too Long for Surgery”</a>. News release, December 7, 2026, first titled “One in Three Canadian Patients Wait Too Long for Surgery” and corrected on December 9, 2026.</li>
+<li>Barua, B. <a href="https://secondstreet.org/wp-content/uploads/2026/12/Policy-Brief-Beyond-Benchmarks-WEB-final-2.pdf"><em>Beyond Benchmarks: One in Four Patients Waits Too Long for Surgery</em></a>. Policy brief, SecondStreet.org, December 2026, revised December 9. First published as <a href="https://secondstreet.org/wp-content/uploads/2026/12/Policy-Brief-Beyond-Benchmarks-WEB-final.pdf"><em>One in Three Patients Waits Too Long for Surgery</em></a>.</li>
+<li>SecondStreet.org. <a href="https://secondstreet.org/2026/12/07/one-in-three-canadian-patients-wait-too-long-for-surgery/">“One in Four Canadian Patients Wait Too Long for Surgery”</a>. News release, December 7, 2026, corrected December 9, 2026.</li>
 <li>Lepine, H., and Fieldberg, A. <a href="https://www.ctvnews.ca/calgary/article/reports-find-38-of-alberta-surgeries-exceed-recommended-wait-times/">“Surgery wait times exceed recommendations more than one-third of the time: report”</a>. CTV News Calgary, December 7, 2026.</li>
 <li>Provincial responses posted by SecondStreet.org with the brief: <a href="https://secondstreet.org/wp-content/uploads/2026/12/BC-Ministry-of-Health-Benchmark-2026.pdf">British Columbia</a>, <a href="https://secondstreet.org/wp-content/uploads/2026/12/SK-Benchmark-2026.pdf">Saskatchewan</a>, <a href="https://secondstreet.org/wp-content/uploads/2026/12/MB-Shared-Health-Benchmark-2026.pdf">Manitoba</a>, <a href="https://secondstreet.org/wp-content/uploads/2026/12/ON-Benchmark-2026.pdf">Ontario</a>, <a href="https://secondstreet.org/wp-content/uploads/2026/12/QB_Surgical_Wait_Times_Responses_Combined_2026.pdf">Quebec</a>, <a href="https://secondstreet.org/wp-content/uploads/2026/12/NB-Horizon-Vitalite-Benchmark-2026.pdf">New Brunswick</a>, <a href="https://secondstreet.org/wp-content/uploads/2026/12/NS-Benchmark-2026.pdf">Nova Scotia</a>, <a href="https://secondstreet.org/wp-content/uploads/2026/12/NL-Benchmark-2026.pdf">Newfoundland and Labrador</a>, and <a href="https://secondstreet.org/wp-content/uploads/2026/12/PEI-Benchmark-2026.pdf">Prince Edward Island</a>.</li>
 <li>Government of Alberta. <a href="https://healthanalytics.alberta.ca/SASVisualAnalytics/?reportUri=%2Freports%2Freports%2Fd0dd62a3-001d-443c-a395-9431b63f142b&amp;sectionIndex=0&amp;sso_guest=true&amp;reportViewOnly=true&amp;reportContextBar=false&amp;sas-welcome=false"><em>Alberta Surgical Initiative Dashboard</em></a>. Viewed December 9, 2026.</li>
@@ -784,7 +455,7 @@ Table&nbsp;1: Credits in required courses that are only about mathematics or tea
   <category>measurement</category>
   <guid>https://rckaruna.ca/posts/surgery-benchmark-count/</guid>
   <pubDate>Wed, 09 Dec 2026 08:00:00 GMT</pubDate>
-  <media:content url="https://rckaruna.ca/posts/surgery-benchmark-count/fig-published-vs-source.png" medium="image" type="image/png" height="90" width="144"/>
+  <media:content url="https://rckaruna.ca/posts/surgery-benchmark-count/fig-share-by-province.png" medium="image" type="image/png" height="86" width="144"/>
 </item>
 <item>
   <title>Mathematics is more than a subject, and Canada is losing ground in it</title>
