@@ -2,6 +2,7 @@
   {
     "listing": "/blog.html",
     "items": [
+      "/posts/drug-policy-poll/index.html",
       "/posts/twice-the-mathematics-for-teachers/index.html",
       "/posts/surgery-benchmark-count/index.html",
       "/posts/mathematics-more-than-a-subject/index.html",
@@ -37,6 +38,7 @@
   {
     "listing": "/index.html",
     "items": [
+      "/posts/drug-policy-poll/index.html",
       "/posts/twice-the-mathematics-for-teachers/index.html",
       "/posts/surgery-benchmark-count/index.html",
       "/posts/mathematics-more-than-a-subject/index.html",

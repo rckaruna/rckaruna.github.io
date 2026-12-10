@@ -1,0 +1,164 @@
+---
+title: "Two-thirds for recovery, and British Columbia most of all? What 1,522 poll responses can support"
+description: "A Leger poll for SecondStreet.org found that 66% of Canadians want governments to focus on recovery programs rather than harm reduction. The national figure and the gap by age hold up. The claim that support was highest in British Columbia does not, and the poll asked nothing about prescribed safe supply."
+author: "Ruwan C. Karunanayaka"
+date: "2026-12-10"
+categories: [public data, public health, measurement, methodology]
+image: fig-regions.png
+image-alt: "Two dot plots of poll results by region with 95% intervals. On whether the situation in the community has gotten worse, British Columbia at 69% sits clearly above Alberta, Ontario, and Quebec. On whether governments should focus on recovery programs, British Columbia at 71% overlaps Alberta, Ontario, Quebec, and Atlantic Canada, and only Saskatchewan and Manitoba at 55% is clearly lower."
+draft: false
+---
+
+On December 10, SecondStreet.org released a poll on drug policy, run for it by Leger [1, 2, 3]. The headline is that 66% of Canadians want governments to focus on recovery programs, against 20% who want the focus on harm reduction. The release adds that support for recovery was "highest in British Columbia (71%)". Its president links that to the province's history: British Columbia adopted harm reduction early, has lost the most people to opioids for its size, and its residents are now the most in favour of a change of course [2].
+
+I read the Leger report, the brief, and the federal data the brief cites. Four things came out of the check.
+
+- The national results hold up, and so does a gap by age. Younger adults were less likely to choose recovery programs.
+- The regional ranking does not. Even under assumptions generous to the poll, British Columbia's 71% cannot be told apart from Alberta, Ontario, Quebec, or Atlantic Canada. Only Saskatchewan and Manitoba are clearly lower.
+- The poll asked nothing about prescribed safe supply, though the release and the brief speak of governments providing free drugs.
+- The federal counts in the brief match their source, with three small slips.
+
+This post takes no position on drug policy. It is about what the poll and the counts behind the brief can support. It is the third SecondStreet.org report I have checked [8, 9].
+
+## What the poll asked
+
+Leger put four questions to 1,522 adults on its online panel from November 13 to 16, 2026 [3]. The fourth question has a base of 1,505, and the report does not say why.
+
+| | What the question asked | National result |
+|---|---|---|
+| 1 | Thinking of safety and of people addicted to drugs and living on the streets, has the situation in your community improved or gotten worse over five years? | Worse 57%, improved 15%, don't know 28% |
+| 2 | Should your government strengthen its laws to forbid open-air hard drug use in public spaces? | Yes 79%, no 12%, don't know 9% |
+| 3 | Which is the best policy for people addicted to hard drugs: a focus on recovery programs, or a focus on harm reduction programs? | Recovery 66%, harm reduction 20%, don't know 14% |
+| 4 | When someone is passed out on the street from hard drugs, should family be able to request a treatment order, or should the person be allowed to return to the streets? | Treatment order 71%, return to the streets 9%, don't know 20% |
+
+: The four questions, paraphrased, and the national results [3]. The exact wording is in the Leger report. {#tbl-questions}
+
+Leger states a margin of error of ±2.5 points "for comparison purposes": it is the margin a probability sample of 1,522 people would have. An online panel is not a probability sample, so the true margin is not known. Leger's reports for other clients say this directly: no margin of error can be attached to a sample drawn from its panel, and the probability-sample figure is given for comparison only [10]. The national majorities are far enough from half that this is unlikely to reverse any of them.
+
+## The national results and the age gap hold up
+
+Leger shades the results it found significantly higher. On question 3, it shades a gap by age: 57% of adults aged 18 to 34 chose recovery programs, against 72% of those 55 and older, and 32% of the younger group chose harm reduction, against 12% of the older group. The brief reports the same pattern.
+
+## "Highest in British Columbia"
+
+Leger reports six regions. On question 3 they range from 55% to 71% for recovery programs.
+
+| Region | Recovery | Harm reduction | Don't know |
+|---|---|---|---|
+| British Columbia | 71% | 18% | 11% |
+| Alberta | 68% | 21% | 11% |
+| Saskatchewan and Manitoba | 55% | 22% | 23% |
+| Ontario | 65% | 20% | 15% |
+| Quebec | 66% | 22% | 13% |
+| Atlantic Canada | 69% | 13% | 19% |
+
+: Question 3 by region, as published by Leger [3]. {#tbl-q3}
+
+Leger does not publish how many people answered in each region. To see how much a regional figure can move by chance, I made three assumptions. Each region's share of the sample is its share of the population of the ten provinces [6], which puts about 209 of the 1,522 respondents in British Columbia. Each region is a simple random sample. Weighting adds nothing to the variance. The last two are generous to the poll: an online panel is not a random sample, and weighting widens intervals. The first could err in either direction.
+
+Even so, British Columbia's 71% has a 95% interval from about 65% to 77%. Its lead over the rest of Canada is about 6 points, and the interval for that lead runs from −1 to +12 points. Against single regions, British Columbia is 3 points above Alberta, 2 above Atlantic Canada, 5 above Quebec, and 6 above Ontario. None of these gaps can be told apart from chance. The one region that is clearly lower is Saskatchewan and Manitoba, 16 points below British Columbia (interval 5 to 27 points).
+
+The first assumption matters less than it might seem. For British Columbia's 6-point lead over the rest of Canada to clear chance, about 300 people would have had to answer there, some 40% more than its share, and the sample would still have to be treated as random. Its leads of 3 points over Alberta and 2 points over Atlantic Canada would not clear chance even if every one of the 1,522 respondents had lived in one of the two regions being compared.
+
+The same method does find a regional difference where the poll has one. On question 1, 69% of British Columbians said the situation in their community had gotten worse, against about 55% in the rest of Canada. That gap of 14 points has an interval from 7 to 21 points.
+
+![](fig-regions.png){fig-alt="Two dot plots by region with 95% intervals under assumptions generous to the poll. Left panel, situation has gotten worse: British Columbia 69%, Alberta 52%, Saskatchewan and Manitoba 66%, Ontario 57%, Quebec 47%, Atlantic 61%, against 57% for Canada. British Columbia's interval sits clear of Alberta, Ontario, and Quebec. Right panel, governments should focus on recovery programs: British Columbia 71%, Alberta 68%, Saskatchewan and Manitoba 55%, Ontario 65%, Quebec 66%, Atlantic 69%, against 66% for Canada. Every interval except Saskatchewan and Manitoba overlaps British Columbia's."}
+
+Leger's own report does not settle the regional question either way. It shades significant results by gender, by age, and on question 2 by community type and by view of the situation, but it shades none of the six regions on questions 1, 3, or 4, including question 1, where the gap is large. Its commentary on question 3 mentions age and does not mention region.
+
+So the poll can say that most respondents in every region chose recovery programs, and that Saskatchewan and Manitoba were the least likely to. It cannot rank British Columbia first. The link the release draws between British Columbia's history and its answer rests on that ranking. British Columbia's answer cannot be told apart from Alberta's, Ontario's, Quebec's, or Atlantic Canada's, so the poll gives that link no support.
+
+The brief makes two other regional statements of the same kind. On question 4, it says support was highest in Quebec (76%) and lowest in Saskatchewan and Manitoba (64%). Under the same assumptions, Quebec is clearly above Saskatchewan and Manitoba and above Alberta (65%), but it cannot be told apart from Ontario, British Columbia, or Atlantic Canada, all at 71%. Saskatchewan and Manitoba cannot be told apart from Alberta. On question 2, the brief says support ranged from 78% to 82% everywhere except Alberta, at 72%. Leger's published table for question 2 has no provincial breakdown, and its commentary says that no regional differences appear across provinces.
+
+## Figures in the brief that are not in the Leger report
+
+Leger reports age in three groups, 18 to 34, 35 to 55, and 55 and older, or in two on question 2. The brief quotes several figures that are not in those tables:
+
+- for question 2, support of 62% among those aged 18 to 24, 91% among those over 65, 80% among men, and 78% among women, and the provincial range given above;
+- for question 3, 59% among those aged 18 to 24, and "over 72%" among those 55 and older, where Leger's table shows 72%;
+- for question 1, 59% among urban, 57% among suburban, and 51% among rural respondents, where Leger's table for that question shows gender, age, and region only;
+- for question 4, 69% among men and 72% among women, where Leger's table shows age and region only.
+
+These may come from fuller tables that SecondStreet holds. They cannot be checked from what is published. The report also gives no base sizes for any subgroup and does not describe its weighting.
+
+## How the questions were worded
+
+Each result is a choice among the answers as worded. Three of the questions are worded in ways that limit what the answers can mean.
+
+Question 3 gives two answers, each with examples. Recovery programs are illustrated by treatment and counselling. Harm reduction programs are illustrated by decriminalization and supervised injection sites. There is no answer for both. The brief itself describes harm reduction more widely: naloxone kits, clean needles and pipes, supervised consumption sites, prescribed medications, and decriminalization [1]. The question names two of the five. Different examples could move the answers, and the poll cannot show by how much.
+
+Question 4 describes a person passed out on the street and offers two outcomes after any immediate medical treatment: a treatment order requested by family, or a return to the streets. It offers no third course, such as treatment offered on a voluntary basis. The 71% is the share of all respondents who chose the first of those two.
+
+Question 1 joins two things in one question: community safety, and the presence of people addicted to drugs and living on the streets. A respondent who sees a change in one but not the other has no way to say so.
+
+None of this makes the results wrong. It limits what they mean.
+
+## What the poll did not ask
+
+The release quotes SecondStreet's president on governments providing drugs at no cost and places to use them, and the brief's summary says Canadians want governments to move away from providing free drugs [1, 2]. No question in the poll mentions prescribed alternatives, safe supply, or medication of any kind. The poll gives no direct measure of what Canadians think of those programs.
+
+British Columbia is ending its prescribed alternatives program. I wrote last month about what the province's death count will and will not be able to show afterwards [7]. The brief also cites police seizures of hydromorphone tablets as evidence that prescribed drugs reach the illegal market. Seizures show that this happens. They do not show how often, and British Columbia's public data hold no measure of it [7].
+
+## The federal counts
+
+The brief cites the Public Health Agency of Canada's data on opioid- and stimulant-related harms [4]. I downloaded the file it names and added up the figures.
+
+These match:
+
+- 57,509 apparent opioid toxicity deaths from January 2016 to March 2026 (56,155 from 2016 to 2025, and 1,354 in the first three months of 2026);
+- 807 deaths in British Columbia in 2016, rising to 2,293 in 2023;
+- 2,832 deaths in Canada in 2016, rising to 8,083 in 2023;
+- 296,733 emergency medical services responses to suspected opioid overdoses from January 2017, and 228,861 emergency department visits for opioid poisoning from January 2016, both to March 2026 and both from the yearly rows of the file.
+
+Three things do not:
+
+1. **The table's title.** The brief's Table 1 is titled "Opioid and Stimulant-Related Deaths by Province (2016-2025)". Every row equals that province's opioid deaths alone. Stimulant deaths are a separate series that overlaps with opioid deaths: in the first three months of 2026, 62% of opioid deaths also involved a stimulant. The file has no stimulant death counts for Alberta or Prince Edward Island. The numbers are right and the title is not.
+2. **"Nearly doubling."** The brief says deaths nearly doubled from 2019 to 2020 in both Canada and British Columbia. They rose 72% in Canada (3,602 to 6,184) and 73% in British Columbia (903 to 1,563).
+3. **"Highest per capita."** Among provinces, British Columbia had the highest opioid death rate in every year from 2016 to the first three months of 2026. The brief says province. The release goes further and says British Columbia has suffered the "highest per capita loss of life from opioids in Canada". Yukon's rate was higher in 2016, 2021, and 2022. Yukon has about 50,000 people, so its rate moves a lot from year to year.
+
+![](fig-death-rates.png){fig-alt="Line chart of apparent opioid toxicity deaths per 100,000 people from 2016 to 2025. British Columbia rises from 16.6 in 2016 to a peak of 41.6 in 2023 and is 32.6 in 2025, above every other province throughout. Yukon, dashed, is above British Columbia in 2016, 2021 at 53.5, and 2022, and is 29.0 in 2025. Alberta is 22.9 in 2025 and Canada 13.7. The other provinces are in light grey, mostly below 30."}
+
+These are federal counts of apparent opioid toxicity deaths. They are not the BC Coroners Service counts of unregulated drug deaths that I used in the post on safe supply [7], and the two should not be mixed.
+
+## The Vancouver vote
+
+The brief says its question 2 was inspired by a question in Vancouver's 2026 civic election, which passed with 69%, and that its national poll found an even larger majority, 79% [1].
+
+The City of Vancouver reports 137,178 votes for and 62,880 against [5]. That is 68.6% of the yes and no votes, and 66.1% of the 207,489 plebiscite ballots cast. The City calls it a plebiscite, not a referendum.
+
+The two figures are not like for like. One is a vote by Vancouver electors, with turnout of 43.4%. The other is an online panel across Canada, and its question asks about "your government" in place of the City of Vancouver.
+
+The same ballot carried a second plebiscite question. It asked whether the City should ask the Province to convert part of the old St. Paul's Hospital, or a similar site, into a secure medical facility with acute voluntary beds and 100 or more involuntary care beds. It passed 135,509 to 63,722, or 68.0% [5]. The brief does not mention it, though its question 4 covers related ground.
+
+## What would make the poll checkable
+
+1. The number of respondents by region, age, and gender, before and after weighting.
+2. The weighting variables and targets.
+3. The full tables behind every figure in the brief.
+4. The reason question 4 has 1,505 respondents.
+5. If prescribed alternatives are the policy in question, a question that asks about them by name. Asking half the sample with one set of examples and half with another would show how much the examples move the answers.
+
+## How I checked this
+
+**Documents.** On December 10, 2026, I downloaded the brief, the release, and the Leger report [1, 2, 3]. I read Leger's tables from the rendered pages, including which cells it shades as significantly higher. Within every group, the three answers add to between 99% and 101%.
+
+**Federal data.** I downloaded the file the brief cites, last updated September 22, 2026 [4], and summed the overall counts and read the crude rates.
+
+**Regional intervals.** I set each region's sample size to its share of the ten provinces' population on July 1, 2026 [6], times the question's total base. Intervals for single regions are Wilson intervals. Intervals for differences use the normal approximation. The real intervals are likely wider, because the panel is not a probability sample and weighting adds to the variance. The published percentages are whole numbers, and I treated them as exact.
+
+**Vancouver.** I read the City's official results page [5].
+
+The data are from Leger, SecondStreet.org, the Public Health Agency of Canada, the City of Vancouver, and Statistics Canada. The inferences are mine. The scripts behind every number in this post are available on request. If you find an error, please [tell me](mailto:consulting@rckaruna.ca).
+
+## References
+
+1. Craig, C. [*Policy Brief: Poll Shows Canadians Want New Drug Crisis Strategy*](https://secondstreet.org/wp-content/uploads/2026/12/SSO-Policy-Brief-Poll-Shows-Canadians-Want-New-Drug-Crisis-Strategy-Dec-2026-WEB-final.pdf). SecondStreet.org, December 2026.
+2. SecondStreet.org. ["Poll: Two-thirds of Canadians want governments to focus on addiction recovery, not harm reduction"](https://secondstreet.org/2026/12/10/poll-two-thirds-of-canadians-want-governments-to-focus-on-addiction-recovery-not-harm-reduction/). News release, December 10, 2026.
+3. Leger. [*Safe Streets Survey: National Omnibus*](https://secondstreet.org/wp-content/uploads/2026/12/SecondStreet-Safe-Streets-Poll-2026.pdf). Survey report for SecondStreet.org, project 10019822, November 18, 2026.
+4. Public Health Agency of Canada. [*Opioid- and Stimulant-related Harms in Canada*](https://health-infobase.canada.ca/substance-related-harms/opioids-stimulants/). Data download updated September 22, 2026.
+5. City of Vancouver. ["Official 2026 Vancouver Election results"](https://vancouver.ca/news-calendar/official-2026-vancouver-election-results-oct-2026.aspx). October 21, 2026.
+6. Statistics Canada. ["Canada's population estimates, second quarter 2026"](https://www150.statcan.gc.ca/n1/daily-quotidien/260923/dq260923b-eng.htm). *The Daily*, September 23, 2026.
+7. Karunanayaka, R. C. ["Will we be able to tell what ending safe supply did?"](https://rckaruna.ca/posts/ending-safe-supply/). November 27, 2026.
+8. Karunanayaka, R. C. ["What does a count of 29,000 waiting-list deaths tell us?"](https://rckaruna.ca/posts/waiting-list-deaths/). November 25, 2026.
+9. Karunanayaka, R. C. ["One in three, or one in four? Checking a surgery benchmark count against its sources"](https://rckaruna.ca/posts/surgery-benchmark-count/). December 9, 2026.
+10. Leger. [*North American Tracker*, January 23, 2023 edition](https://leger360.com/wp-content/uploads/2024/02/Legers-North-American-Tracker-January232023.pdf). Methodology note. An example of Leger's usual statement on precision for panel samples.
