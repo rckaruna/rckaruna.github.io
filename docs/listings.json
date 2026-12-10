@@ -2,6 +2,7 @@
   {
     "listing": "/blog.html",
     "items": [
+      "/posts/twice-the-mathematics-for-teachers/index.html",
       "/posts/mathematics-more-than-a-subject/index.html",
       "/posts/counting-er-closures/index.html",
       "/posts/marks-rose-exam-did-not/index.html",
@@ -35,6 +36,7 @@
   {
     "listing": "/index.html",
     "items": [
+      "/posts/twice-the-mathematics-for-teachers/index.html",
       "/posts/mathematics-more-than-a-subject/index.html",
       "/posts/counting-er-closures/index.html",
       "/posts/marks-rose-exam-did-not/index.html",

@@ -17,7 +17,179 @@
 <width>144</width>
 </image>
 <generator>quarto-1.8.27</generator>
-<lastBuildDate>Tue, 08 Dec 2026 08:00:00 GMT</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>Quebec asks future elementary teachers for twice the mathematics. I could not tie that to its lead.</title>
+  <dc:creator>Ruwan C. Karunanayaka</dc:creator>
+  <link>https://rckaruna.ca/posts/twice-the-mathematics-for-teachers/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Yesterday <a href="../../posts/mathematics-more-than-a-subject/index.html">I wrote</a> that Quebec’s French-language schools lead Canada in mathematics from Grade 4, and that no one has tested why. One item on my list of what would settle it was a count: set the mathematics that each province’s elementary teaching degree requires beside its results. The claim that Quebec’s teachers study more mathematics is made often [1]. I had not seen the count, so I made it.</p>
+<p>The count is clear. Quebec’s French-language universities require about twice the mathematics that most programs elsewhere require. Whether that explains anything is not clear. I ran two checks against test results, and on the evidence in public files I cannot tie the requirement to Quebec’s lead.</p>
+<section id="how-i-counted" class="level2">
+<h2 class="anchored" data-anchor-id="how-i-counted">How I counted</h2>
+<p>On December 8 and 9, I read the calendars and program pages of 35 programs that prepare elementary teachers, at the main universities in every province. For each program I counted the credits in required courses that are only about mathematics or how to teach it.</p>
+<p>I kept three things out of the count and recorded them separately: courses that share mathematics with another subject, such as “science and mathematics”; a university mathematics course required for admission; and electives. I did the count alone. I then checked a second time the twelve rows I was least sure of. Four of the 35 rows still have a detail that the university should confirm, and they are marked. <a href="teacher-education-mathematics.csv">The table</a> has every course and a link to the source for every row.</p>
+</section>
+<section id="the-count" class="level2">
+<h2 class="anchored" data-anchor-id="the-count">The count</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://rckaruna.ca/posts/twice-the-mathematics-for-teachers/credits-by-program.png" class="img-fluid figure-img" alt="Dot plot of 35 programs. In Quebec, the eight French-language programs require 9 to 15 credits, with Laval at 15, four programs at 12, UQAM at 10, Sherbrooke at 9, and UQO at 8 or 9; Concordia requires 9 and McGill 6. In the other provinces, Moncton requires 15, Winnipeg and Victoria 12, Memorial 8 to 11, Alberta 9, most programs 3 to 6, UBC 2, and Simon Fraser, Calgary, and Ottawa's English program none. Open diamonds show that an admission course adds 3 to 6 credits at eight programs."></p>
+<figcaption>Credits of mathematics in required courses, program by program.</figcaption>
+</figure>
+</div>
+<div id="tbl-count" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-count-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;1: Credits in required courses that are only about mathematics or teaching it. Where a requirement can be read two ways, the higher reading is used.
+</figcaption>
+<div aria-describedby="tbl-count-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;"></th>
+<th style="text-align: right;">Programs</th>
+<th style="text-align: right;">Median credits</th>
+<th style="text-align: right;">Lowest</th>
+<th style="text-align: right;">Highest</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Quebec, French-language</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">15</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Quebec, English-language</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">9</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Other provinces, French-language</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">15</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Other provinces, English-language</td>
+<td style="text-align: right;">23</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">12</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>In Quebec’s French-language programs the usual pattern is four courses over four years. Laval requires 15 credits: a course in arithmetic, a course in geometry, and three courses in teaching mathematics [2]. Montréal requires four courses in teaching arithmetic, geometry, and mathematics, and its admission page describes a mathematics upgrading course outside the program as well [3].</p>
+<p>Outside Quebec the median English-language program requires 6 credits, which is two courses. Several require less. UBC’s 11-month program has one 2-credit course [4]. Simon Fraser’s calendar names no mathematics course in its teaching program [5]. At Calgary the only course required of every elementary student combines science, technology, engineering, and mathematics [6], and Ottawa’s English-language program has three courses that each pair mathematics with another subject [7]. Toronto requires one half-course and a non-credit seminar on mathematics concepts [8].</p>
+<p>Much of the difference comes from how the degrees are built. Quebec’s is a four-year degree that students enter after CEGEP. Most programs elsewhere take one or two years after a first degree, and there is less room. Many of them ask for a university mathematics course before admission instead. Counting those, the three Nova Scotia programs reach 12 credits [9]. The median outside Quebec stays at 6.</p>
+<p>Three programs do not follow their neighbours. McGill and Concordia, which prepare teachers for Quebec’s English-language schools, require 6 and 9 credits [10, 11]. Moncton, New Brunswick’s French-language university, requires 15: three courses in mathematics and two in teaching it [12]. Ottawa’s French-language program requires 3 [13].</p>
+</section>
+<section id="why-the-count-alone-proves-nothing" class="level2">
+<h2 class="anchored" data-anchor-id="why-the-count-alone-proves-nothing">Why the count alone proves nothing</h2>
+<p>Quebec’s French-language schools lead in mathematics, and Quebec’s French-language universities require more mathematics of teachers. Those two facts sit side by side, and that is all they do. Four things stand in the way of more.</p>
+<p>There are about a dozen school systems in the country, counting provinces and languages. With a dozen, anything that sets Quebec apart will line up with its results.</p>
+<p>The calendars are today’s. The teachers in today’s classrooms trained over the past thirty years.</p>
+<p>Teachers move, and I have no record of where the teachers in any school trained.</p>
+<p>The students PISA tests are 15 and have had secondary teachers for several years. Grade 4 is the closest match to an elementary teaching degree.</p>
+<p>So I looked for comparisons in which the count makes a prediction that could fail. I wrote each prediction down before I ran the numbers.</p>
+</section>
+<section id="first-check-new-brunswick" class="level2">
+<h2 class="anchored" data-anchor-id="first-check-new-brunswick">First check: New Brunswick</h2>
+<p>Moncton requires as much mathematics as Laval, and the Ontario French-language program I counted requires 3 credits. PISA has enough French-language schools in both provinces to compare them: 17 and 19 schools in New Brunswick in 2018 and 2022, and 47 and 55 in Ontario [14].</p>
+<p>The prediction was that New Brunswick’s French-language schools would be ahead of Ontario’s in mathematics. They were, by 11 points in 2018 and 5 in 2022. The average of the two is 8 points with a standard error of 6.4. The direction is as predicted, and the size is within sampling error.</p>
+<p>A second form of the comparison looks stronger. Provinces differ for many reasons, so I compared each French-language system with the English-language schools of its own province.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://rckaruna.ca/posts/twice-the-mathematics-for-teachers/new-brunswick-ontario.png" class="img-fluid figure-img" alt="Dot plot in two panels, 2018 and 2022. New Brunswick's French-language schools are 24 and 15 points ahead of its English-language schools in mathematics and 27 and 31 points behind in reading. Ontario's French-language schools are 17 and 23 points behind in mathematics and 71 and 68 points behind in reading."></p>
+<figcaption>French-language schools against English-language schools in the same province.</figcaption>
+</figure>
+</div>
+<p>In New Brunswick the French-language schools are ahead of the English-language schools in mathematics, by 24 and 15 points. In Ontario they are behind, by 17 and 23. The difference between the two provinces averages 39 points with a standard error of 7.4.</p>
+<p>Reading shows why this is not the support it seems. The same difference between the two provinces is 41 points in reading. Mathematics courses for teachers should not move reading scores. Whatever separates these four groups of schools is general, and it is not particular to mathematics. Among students with the same reading score, the difference in mathematics falls to 12 points with a standard error of 7.8.</p>
+<p>There is a plainer point as well. Against English-language schools outside Quebec, New Brunswick’s French-language schools are 7 points behind in mathematics and Ontario’s are 15 behind, while Quebec’s are 25 ahead. Moncton’s requirement matches Laval’s. New Brunswick’s French-language schools do not have Quebec’s result.</p>
+</section>
+<section id="second-check-quebecs-own-english-language-schools" class="level2">
+<h2 class="anchored" data-anchor-id="second-check-quebecs-own-english-language-schools">Second check: Quebec’s own English-language schools</h2>
+<p>Quebec’s English-language schools follow the same ministry program as its French-language schools. The two universities that prepare their teachers require 6 and 9 credits. In TIMSS at Grade 4, averaged over 2019 and 2023, the French-language schools are 23 points ahead of English-language schools in the other four participating provinces, and the English-language schools are 4 ahead with a standard error of 5.8 [15]. This is the comparison that fits the idea.</p>
+<p>It also allows a prediction about the program itself. If the program shapes what students are strong and weak in, the two sectors should share a pattern of strengths and weaknesses, whatever their level.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://rckaruna.ca/posts/twice-the-mathematics-for-teachers/quebec-two-sectors.png" class="img-fluid figure-img" alt="Dot plot, mean of 2019 and 2023. Relative to its own overall lead, Quebec's French-language sector is plus 2 in number, plus 9 in measurement and geometry, minus 12 in data, plus 11 in knowing, 0 in applying, and minus 14 in reasoning. The English-language sector is plus 2, plus 5, minus 8, plus 9, 0, and minus 8."></p>
+<figcaption>TIMSS Grade 4: each sector’s lead in a part of mathematics, relative to its own overall lead.</figcaption>
+</figure>
+</div>
+<p>They do. Relative to its own level, each sector is strongest in knowing and in geometry, and weakest in data and in reasoning. The level is what differs: 19 points at Grade 4, with a standard error of 6.0, and 20 points at age 15.</p>
+<p>The ministry program appears to shape what Quebec’s students are good at. Something else sets how far ahead they are. The mathematics required of teachers is one candidate. It is not the only one. The students differ, the school boards differ, and I do not know where the teachers in either sector trained. The English-language sample is 26 or 27 schools in each year.</p>
+</section>
+<section id="what-teachers-report" class="level2">
+<h2 class="anchored" data-anchor-id="what-teachers-report">What teachers report</h2>
+<p>TIMSS asks Grade 4 teachers about their own preparation, and I reported the answers yesterday. Fewer students in Quebec’s French-language schools have a teacher who reports a major or a specialization in mathematics: 9% against 14% in English-language schools elsewhere in 2019, and 6% against 19% in 2023. Fewer have a teacher who reports recent training in mathematics content: 36% against 74% in 2019.</p>
+<p>Those questions are about majors and workshops. TIMSS does not ask how many mathematics courses a teacher’s degree required. That one question, asked of the teachers whose students were tested, would do more than everything in this post.</p>
+</section>
+<section id="what-this-does-not-show" class="level2">
+<h2 class="anchored" data-anchor-id="what-this-does-not-show">What this does not show</h2>
+<p>It does not show that the mathematics in a teaching degree makes no difference. Both checks are weak. One rests on 17 schools in one province, on 15-year-olds, and on today’s calendars. A real effect of moderate size could be hidden in them.</p>
+<p>It does not show that the count is exact. One person read each calendar, most of them once. Credits differ in size. Mathematics taught inside a general course on curriculum is not counted. Neither is a special-education course on difficulties in mathematics, such as the one UQAM requires, because I did not look for those in every program. I looked at the main universities and not at every program.</p>
+<p>It says nothing about what the courses teach. Fifteen credits can be spent well or badly.</p>
+<p>It does not cover secondary school. At Grade 8, 57% of students in Quebec’s French-language schools have a teacher who majored in mathematics, against 14% in Ontario. That is a larger difference than any in this post, and it needs its own count.</p>
+</section>
+<section id="what-would-settle-it" class="level2">
+<h2 class="anchored" data-anchor-id="what-would-settle-it">What would settle it</h2>
+<ol type="1">
+<li>Ask the teachers. One question on the TIMSS or PCAP teacher questionnaire would do it: how many university courses did you complete in mathematics, and in teaching mathematics? CMEC administers both assessments in Canada.</li>
+<li>Use certification records. Each province knows where its teachers trained. Linked to school results, those records would allow the comparison inside one province and one curriculum.</li>
+<li>Plan for Ontario. Its teaching programs go from four semesters to three in May 2027 [16]. A comparison of teachers trained before and after has to be designed now.</li>
+<li>Correct my table. If you teach in one of these programs, or run one, and I have your row wrong, please <a href="mailto:consulting@rckaruna.ca">tell me</a>.</li>
+</ol>
+<p>Quebec’s French-language universities ask future elementary teachers for about twice the mathematics. Quebec’s two school sectors share a program and a pattern of strengths, and they differ in level. Those are the two things I can report. I cannot report that the first explains the second.</p>
+<p>The R scripts behind these numbers are available on request.</p>
+</section>
+<section id="references" class="level2">
+<h2 class="anchored" data-anchor-id="references">References</h2>
+<ol type="1">
+<li>Vashchyshyn I, Chernoff EJ. <a href="https://journals.sfu.ca/cje/index.php/cje-rce/article/view/1986">A formula for success? An examination of factors contributing to Quebec students’ strong achievement in mathematics</a>. <em>Canadian Journal of Education</em> 2016;39(1):1–26.</li>
+<li>Université Laval. <a href="https://www.ulaval.ca/etudes/programmes/baccalaureat-en-education-au-prescolaire-et-en-enseignement-au-primaire">Baccalauréat en éducation au préscolaire et en enseignement au primaire</a>.</li>
+<li>Université de Montréal. <a href="https://admission.umontreal.ca/programmes/baccalaureat-en-education-prescolaire-et-enseignement-primaire/structure-du-programme/">Baccalauréat en éducation préscolaire et enseignement primaire: structure du programme</a>.</li>
+<li>University of British Columbia. <a href="https://vancouver.calendar.ubc.ca/faculties-colleges-and-schools/faculty-education/bachelor-education/degree-requirements-elementary-middle-years-teacher-education">Bachelor of Education: degree requirements for Elementary and Middle Years teacher education</a>.</li>
+<li>Simon Fraser University. <a href="https://www.sfu.ca/students/calendar/2027/spring/programs/teacher-education-pdp-/professional-development-program.html">Professional Development Program</a>. Academic Calendar, Spring 2027.</li>
+<li>University of Calgary, Werklund School of Education. <a href="https://werklund.ucalgary.ca/undergraduate-programs/future-students/pathways-and-admissions/four-year-campus-bachelor-education">Four-Year On-Campus Bachelor of Education</a>.</li>
+<li>University of Ottawa. <a href="https://catalogue.uottawa.ca/en/undergrad/teacher-education-primary-junior-division/">Teacher Education, Primary/Junior Division</a>.</li>
+<li>Ontario Institute for Studies in Education, University of Toronto. <a href="https://oise.academic-guide.utoronto.ca/node/13148">Master of Teaching</a>.</li>
+<li>Mount Saint Vincent University. <a href="https://www.msvu.ca/academics/faculty-of-education/bachelor-of-education-elementary-secondary/program-requirements-bachelor-of-education/">Bachelor of Education: program requirements</a>.</li>
+<li>McGill University. <a href="https://coursecatalogue.mcgill.ca/en/undergraduate/education/integrated-studies-education/kindergarten-elementary-bed/">Kindergarten and Elementary Education (B.Ed.)</a>.</li>
+<li>Concordia University. <a href="https://www.concordia.ca/academics/undergraduate/calendar/current/section-31-faculty-of-arts-and-science/section-31-090-department-of-education/ba-specialization-in-early-childhood-and-elementary-education.html">BA Specialization in Early Childhood and Elementary Education</a>.</li>
+<li>Université de Moncton. <a href="https://www.umoncton.ca/institutionnel/modules/repertoire/pdf/2354.pdf">Baccalauréat ès arts – Baccalauréat en éducation (primaire): feuille de route</a>.</li>
+<li>Université d’Ottawa. <a href="https://www.catalogue.uottawa.ca/en/undergrad/formation-a-lenseignement-cycles-primaire-moyen/">Formation à l’enseignement, cycles primaire/moyen</a>.</li>
+<li>OECD. <a href="https://webfs.oecd.org/pisa2022/index.html">PISA database</a>: student questionnaire files, 2018 and 2022.</li>
+<li>IEA TIMSS &amp; PIRLS International Study Center. <a href="https://timss2019.org/international-database/">TIMSS 2019 International Database</a> and <a href="https://timss2023.org/?p=3350">TIMSS 2023 International Database</a>.</li>
+<li>Ontario College of Teachers. <a href="https://www.oct.ca/news-and-resources/news-and-news-releases/government-announcement-about-changes-to-initial-teacher-education-program">Initial Teacher Education Program Moving to a 12-Month Model on May 1, 2027</a>. September 1, 2026.</li>
+</ol>
+
+
+</section>
+
+ ]]></description>
+  <category>public data</category>
+  <category>education</category>
+  <category>measurement</category>
+  <category>methodology</category>
+  <guid>https://rckaruna.ca/posts/twice-the-mathematics-for-teachers/</guid>
+  <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://rckaruna.ca/posts/twice-the-mathematics-for-teachers/credits-by-program.png" medium="image" type="image/png" height="163" width="144"/>
+</item>
 <item>
   <title>Mathematics is more than a subject, and Canada is losing ground in it</title>
   <dc:creator>Ruwan C. Karunanayaka</dc:creator>
@@ -183,7 +355,7 @@ Table&nbsp;1: PISA mean scores at age 15, Canada.
   <category>measurement</category>
   <category>methodology</category>
   <guid>https://rckaruna.ca/posts/mathematics-more-than-a-subject/</guid>
-  <pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
+  <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
   <media:content url="https://rckaruna.ca/posts/mathematics-more-than-a-subject/quebec-school-language.png" medium="image" type="image/png" height="74" width="144"/>
 </item>
 <item>
@@ -463,7 +635,7 @@ Table&nbsp;1: PISA mean scores at age 15, Canada.
   <category>measurement</category>
   <category>methodology</category>
   <guid>https://rckaruna.ca/posts/counting-er-closures/</guid>
-  <pubDate>Mon, 07 Dec 2026 08:00:00 GMT</pubDate>
+  <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
   <media:content url="https://rckaruna.ca/posts/counting-er-closures/fig-rank-shift.png" medium="image" type="image/png" height="137" width="144"/>
 </item>
 <item>
@@ -705,7 +877,7 @@ Table&nbsp;1: PISA mean scores at age 15, Canada.
   <category>measurement</category>
   <category>methodology</category>
   <guid>https://rckaruna.ca/posts/marks-rose-exam-did-not/</guid>
-  <pubDate>Mon, 07 Dec 2026 08:00:00 GMT</pubDate>
+  <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
   <media:content url="https://rckaruna.ca/posts/marks-rose-exam-did-not/fig-three-yardsticks.png" medium="image" type="image/png" height="90" width="144"/>
 </item>
 <item>
@@ -860,7 +1032,7 @@ Table&nbsp;1: PISA mean scores at age 15, Canada.
   <category>measurement</category>
   <category>methodology</category>
   <guid>https://rckaruna.ca/posts/school-rank-give-or-take-250/</guid>
-  <pubDate>Sun, 06 Dec 2026 08:00:00 GMT</pubDate>
+  <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
   <media:content url="https://rckaruna.ca/posts/school-rank-give-or-take-250/fig-rank-intervals.png" medium="image" type="image/png" height="112" width="144"/>
 </item>
 <item>
@@ -1123,7 +1295,7 @@ Table&nbsp;1: PISA mean scores at age 15, Canada.
   <category>measurement</category>
   <category>methodology</category>
   <guid>https://rckaruna.ca/posts/record-wait-or-noise/</guid>
-  <pubDate>Sun, 06 Dec 2026 08:00:00 GMT</pubDate>
+  <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>Up 2,400%, then a seven-month low: what Surrey’s extortion count can support</title>
@@ -1403,7 +1575,7 @@ Table&nbsp;1: PISA mean scores at age 15, Canada.
   <category>measurement</category>
   <category>methodology</category>
   <guid>https://rckaruna.ca/posts/surrey-extortion-count/</guid>
-  <pubDate>Sun, 06 Dec 2026 08:00:00 GMT</pubDate>
+  <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
   <media:content url="https://rckaruna.ca/posts/surrey-extortion-count/fig-decline.png" medium="image" type="image/png" height="117" width="144"/>
 </item>
 <item>
@@ -1522,7 +1694,7 @@ Table&nbsp;1: Private schools by delivery mode, October 2, 2026. The 48 applican
   <category>measurement</category>
   <category>open data</category>
   <guid>https://rckaruna.ca/posts/ontario-private-school-credits/</guid>
-  <pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate>
+  <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
   <media:content url="https://rckaruna.ca/posts/ontario-private-school-credits/credit-schools-by-delivery.png" medium="image" type="image/png" height="68" width="144"/>
 </item>
 <item>
@@ -1662,7 +1834,7 @@ Table&nbsp;1: Published death rates used in this post. The first is 207 deaths o
   <category>measurement</category>
   <category>methodology</category>
   <guid>https://rckaruna.ca/posts/ending-safe-supply/</guid>
-  <pubDate>Fri, 27 Nov 2026 08:00:00 GMT</pubDate>
+  <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
   <media:content url="https://rckaruna.ca/posts/ending-safe-supply/detectable-vs-expected.png" medium="image" type="image/png" height="64" width="144"/>
 </item>
 <item>
@@ -1847,7 +2019,7 @@ Table&nbsp;2: Ontario Grade 3 reading, share meeting the provincial standard, En
   <category>measurement</category>
   <category>methodology</category>
   <guid>https://rckaruna.ca/posts/one-in-three-cannot-read/</guid>
-  <pubDate>Thu, 26 Nov 2026 08:00:00 GMT</pubDate>
+  <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
   <media:content url="https://rckaruna.ca/posts/one-in-three-cannot-read/bc-fsa-grade4.png" medium="image" type="image/png" height="79" width="144"/>
 </item>
 <item>
@@ -1969,7 +2141,7 @@ Table&nbsp;1: PISA reading, Canada. Level 2 is the OECD’s baseline of proficie
   <category>measurement</category>
   <category>methodology</category>
   <guid>https://rckaruna.ca/posts/reading-at-15/</guid>
-  <pubDate>Thu, 26 Nov 2026 08:00:00 GMT</pubDate>
+  <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
   <media:content url="https://rckaruna.ca/posts/reading-at-15/pisa-percentiles.png" medium="image" type="image/png" height="77" width="144"/>
 </item>
 <item>
@@ -2207,7 +2379,7 @@ Table&nbsp;1: PISA reading, Canada. Level 2 is the OECD’s baseline of proficie
   <category>measurement</category>
   <category>methodology</category>
   <guid>https://rckaruna.ca/posts/waiting-list-deaths/</guid>
-  <pubDate>Wed, 25 Nov 2026 08:00:00 GMT</pubDate>
+  <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
   <media:content url="https://rckaruna.ca/posts/waiting-list-deaths/fig-rates-as-ages.png" medium="image" type="image/png" height="128" width="144"/>
 </item>
 <item>
@@ -2257,7 +2429,7 @@ Table&nbsp;1: PISA reading, Canada. Level 2 is the OECD’s baseline of proficie
   <category>soccer</category>
   <category>measurement</category>
   <guid>https://rckaruna.ca/posts/finishing-skill-xg/</guid>
-  <pubDate>Mon, 23 Nov 2026 08:00:00 GMT</pubDate>
+  <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>What a GPS vest can tell a soccer coach, and what it cannot</title>
@@ -2308,7 +2480,7 @@ Table&nbsp;1: PISA reading, Canada. Level 2 is the OECD’s baseline of proficie
   <category>soccer</category>
   <category>measurement</category>
   <guid>https://rckaruna.ca/posts/gps-numbers/</guid>
-  <pubDate>Mon, 23 Nov 2026 08:00:00 GMT</pubDate>
+  <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>You cannot test every combination, and you may not need to</title>
@@ -2494,7 +2666,7 @@ Table&nbsp;1: PISA reading, Canada. Level 2 is the OECD’s baseline of proficie
   <category>design of experiments</category>
   <category>software testing</category>
   <guid>https://rckaruna.ca/posts/covering-arrays/</guid>
-  <pubDate>Sun, 22 Nov 2026 08:00:00 GMT</pubDate>
+  <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>How do you put a number on a health state?</title>
@@ -2536,7 +2708,7 @@ Table&nbsp;1: PISA reading, Canada. Level 2 is the OECD’s baseline of proficie
   <category>health</category>
   <category>design of experiments</category>
   <guid>https://rckaruna.ca/posts/valuing-health-states/</guid>
-  <pubDate>Sun, 22 Nov 2026 08:00:00 GMT</pubDate>
+  <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>What P.Stat. means for a client</title>
@@ -2574,7 +2746,7 @@ Table&nbsp;1: PISA reading, Canada. Level 2 is the OECD’s baseline of proficie
  ]]></description>
   <category>consulting</category>
   <guid>https://rckaruna.ca/posts/what-pstat-means/</guid>
-  <pubDate>Sun, 22 Nov 2026 08:00:00 GMT</pubDate>
+  <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>Does the order of deliveries matter?</title>
@@ -2613,7 +2785,7 @@ Table&nbsp;1: PISA reading, Canada. Level 2 is the OECD’s baseline of proficie
   <category>sports</category>
   <category>cricket</category>
   <guid>https://rckaruna.ca/posts/bowling-sequences/</guid>
-  <pubDate>Sun, 22 Nov 2026 08:00:00 GMT</pubDate>
+  <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>Why the usual reliability number is wrong for counts</title>
@@ -2660,7 +2832,7 @@ Table&nbsp;1: PISA reading, Canada. Level 2 is the OECD’s baseline of proficie
   <category>measurement</category>
   <category>methodology</category>
   <guid>https://rckaruna.ca/posts/reliability-for-counts/</guid>
-  <pubDate>Sun, 22 Nov 2026 08:00:00 GMT</pubDate>
+  <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>How many judgments does an LLM-as-judge score need?</title>
@@ -2811,40 +2983,7 @@ font-style: inherit;">VarCorr</span>(fit)</span></code></pre></div></div>
   <category>AI</category>
   <category>measurement</category>
   <guid>https://rckaruna.ca/posts/how-many-judgments/</guid>
-  <pubDate>Sun, 22 Nov 2026 08:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>What can a Combine tell you about Sundays?</title>
-  <dc:creator>Ruwan C. Karunanayaka</dc:creator>
-  <link>https://rckaruna.ca/posts/combine-to-sundays/</link>
-  <description><![CDATA[ 
-
-
-
-
-<p>Every spring, NFL teams gather the year’s draft prospects and time them. A player runs forty yards in shorts, alone, on a clean surface, and the result follows him for the rest of his career. Then he is drafted, and what matters is what he does in pads, on grass, with a three-hundred-pound opponent in the way.</p>
-<p>This year’s NFL Big Data Bowl asks entrants to connect the two: tracking data from the Combine on one side, and what the same players did in regular-season games on the other. I entered, and my entry looks at defensive linemen. The results will wait until the competition closes in January. The question is worth a post now, because it is a measurement problem before it is a football problem.</p>
-<section id="three-reasons-the-link-is-hard-to-measure" class="level2">
-<h2 class="anchored" data-anchor-id="three-reasons-the-link-is-hard-to-measure">Three reasons the link is hard to measure</h2>
-<p><strong>The players you can check are not the players you measured.</strong> Hundreds of prospects run at the Combine. Game data exist only for those who were drafted, made a roster, and played. Teams choose those players partly on the Combine numbers themselves. So the group with both measurements has already been filtered on one of them, and any relationship seen in that group is weaker than the one in the full pool. A scout who concludes that a drill “does not predict much” may be looking at the filter and not at the drill.</p>
-<p><strong>One trial is a noisy reading.</strong> A prospect runs a drill once or twice. A start can be a few hundredths early or late for reasons that have nothing to do with ability. Before asking whether a Combine number predicts game performance, it is fair to ask how well it would predict itself on a second day. If the answer is “moderately”, then no game outcome can be predicted better than that.</p>
-<p><strong>The same word names two different events.</strong> A “first step” at the Combine is a reaction to the player’s own decision to go. A first step in a game is a reaction to the snap, taken from a stance chosen for the play, against a blocker who is also moving. Both can be clocked, and both are called get-off. Whether they measure the same quality is the thing to be shown, not assumed.</p>
-</section>
-<section id="what-a-useful-answer-looks-like" class="level2">
-<h2 class="anchored" data-anchor-id="what-a-useful-answer-looks-like">What a useful answer looks like</h2>
-<p>A front office does not need a correlation. It needs to know, for a given position, how much a tenth of a second at the Combine is worth in the games, and how sure anyone can be about that figure. An answer with honest uncertainty attached is more useful than a sharper one that falls apart when the next draft class arrives. It should also say where it does not apply. A result for defensive linemen says little about receivers.</p>
-<p>That is the standard I have tried to hold the entry to. I will write about what it found after the January deadline.</p>
-<p><em>Measurement problems of this kind, where the number in hand is a noisy stand-in for the thing you care about, are a large part of my <a href="../../consulting.html">consulting practice</a>.</em></p>
-
-
-</section>
-
- ]]></description>
-  <category>sports</category>
-  <category>NFL</category>
-  <category>measurement</category>
-  <guid>https://rckaruna.ca/posts/combine-to-sundays/</guid>
-  <pubDate>Sun, 22 Nov 2026 08:00:00 GMT</pubDate>
+  <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>

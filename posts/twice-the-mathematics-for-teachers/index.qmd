@@ -1,0 +1,127 @@
+---
+title: "Quebec asks future elementary teachers for twice the mathematics. I could not tie that to its lead."
+description: "I counted the mathematics required in 35 elementary teaching programs across Canada. Quebec's French-language universities require about twice as much as most. Two checks against test results do not show that this explains Quebec's lead."
+date: 2026-12-09
+categories: [public data, education, measurement, methodology]
+image: credits-by-program.png
+image-alt: "Dot plot of the credits of mathematics required in 35 elementary teaching programs, grouped into Quebec and the other provinces"
+---
+
+Yesterday [I wrote](../mathematics-more-than-a-subject/index.qmd) that Quebec's French-language schools lead Canada in mathematics from Grade 4, and that no one has tested why. One item on my list of what would settle it was a count: set the mathematics that each province's elementary teaching degree requires beside its results. The claim that Quebec's teachers study more mathematics is made often [1]. I had not seen the count, so I made it.
+
+The count is clear. Quebec's French-language universities require about twice the mathematics that most programs elsewhere require. Whether that explains anything is not clear. I ran two checks against test results, and on the evidence in public files I cannot tie the requirement to Quebec's lead.
+
+## How I counted
+
+On December 8 and 9, I read the calendars and program pages of 35 programs that prepare elementary teachers, at the main universities in every province. For each program I counted the credits in required courses that are only about mathematics or how to teach it.
+
+I kept three things out of the count and recorded them separately: courses that share mathematics with another subject, such as "science and mathematics"; a university mathematics course required for admission; and electives. I did the count alone. I then checked a second time the twelve rows I was least sure of. Four of the 35 rows still have a detail that the university should confirm, and they are marked. [The table](teacher-education-mathematics.csv) has every course and a link to the source for every row.
+
+## The count
+
+![Credits of mathematics in required courses, program by program.](credits-by-program.png){fig-alt="Dot plot of 35 programs. In Quebec, the eight French-language programs require 9 to 15 credits, with Laval at 15, four programs at 12, UQAM at 10, Sherbrooke at 9, and UQO at 8 or 9; Concordia requires 9 and McGill 6. In the other provinces, Moncton requires 15, Winnipeg and Victoria 12, Memorial 8 to 11, Alberta 9, most programs 3 to 6, UBC 2, and Simon Fraser, Calgary, and Ottawa's English program none. Open diamonds show that an admission course adds 3 to 6 credits at eight programs."}
+
+| | Programs | Median credits | Lowest | Highest |
+| :--- | ---: | ---: | ---: | ---: |
+| Quebec, French-language | 8 | 12 | 9 | 15 |
+| Quebec, English-language | 2 | | 6 | 9 |
+| Other provinces, French-language | 2 | | 3 | 15 |
+| Other provinces, English-language | 23 | 6 | 0 | 12 |
+
+: Credits in required courses that are only about mathematics or teaching it. Where a requirement can be read two ways, the higher reading is used. {#tbl-count}
+
+In Quebec's French-language programs the usual pattern is four courses over four years. Laval requires 15 credits: a course in arithmetic, a course in geometry, and three courses in teaching mathematics [2]. Montréal requires four courses in teaching arithmetic, geometry, and mathematics, and its admission page describes a mathematics upgrading course outside the program as well [3].
+
+Outside Quebec the median English-language program requires 6 credits, which is two courses. Several require less. UBC's 11-month program has one 2-credit course [4]. Simon Fraser's calendar names no mathematics course in its teaching program [5]. At Calgary the only course required of every elementary student combines science, technology, engineering, and mathematics [6], and Ottawa's English-language program has three courses that each pair mathematics with another subject [7]. Toronto requires one half-course and a non-credit seminar on mathematics concepts [8].
+
+Much of the difference comes from how the degrees are built. Quebec's is a four-year degree that students enter after CEGEP. Most programs elsewhere take one or two years after a first degree, and there is less room. Many of them ask for a university mathematics course before admission instead. Counting those, the three Nova Scotia programs reach 12 credits [9]. The median outside Quebec stays at 6.
+
+Three programs do not follow their neighbours. McGill and Concordia, which prepare teachers for Quebec's English-language schools, require 6 and 9 credits [10, 11]. Moncton, New Brunswick's French-language university, requires 15: three courses in mathematics and two in teaching it [12]. Ottawa's French-language program requires 3 [13].
+
+## Why the count alone proves nothing
+
+Quebec's French-language schools lead in mathematics, and Quebec's French-language universities require more mathematics of teachers. Those two facts sit side by side, and that is all they do. Four things stand in the way of more.
+
+There are about a dozen school systems in the country, counting provinces and languages. With a dozen, anything that sets Quebec apart will line up with its results.
+
+The calendars are today's. The teachers in today's classrooms trained over the past thirty years.
+
+Teachers move, and I have no record of where the teachers in any school trained.
+
+The students PISA tests are 15 and have had secondary teachers for several years. Grade 4 is the closest match to an elementary teaching degree.
+
+So I looked for comparisons in which the count makes a prediction that could fail. I wrote each prediction down before I ran the numbers.
+
+## First check: New Brunswick
+
+Moncton requires as much mathematics as Laval, and the Ontario French-language program I counted requires 3 credits. PISA has enough French-language schools in both provinces to compare them: 17 and 19 schools in New Brunswick in 2018 and 2022, and 47 and 55 in Ontario [14].
+
+The prediction was that New Brunswick's French-language schools would be ahead of Ontario's in mathematics. They were, by 11 points in 2018 and 5 in 2022. The average of the two is 8 points with a standard error of 6.4. The direction is as predicted, and the size is within sampling error.
+
+A second form of the comparison looks stronger. Provinces differ for many reasons, so I compared each French-language system with the English-language schools of its own province.
+
+![French-language schools against English-language schools in the same province.](new-brunswick-ontario.png){fig-alt="Dot plot in two panels, 2018 and 2022. New Brunswick's French-language schools are 24 and 15 points ahead of its English-language schools in mathematics and 27 and 31 points behind in reading. Ontario's French-language schools are 17 and 23 points behind in mathematics and 71 and 68 points behind in reading."}
+
+In New Brunswick the French-language schools are ahead of the English-language schools in mathematics, by 24 and 15 points. In Ontario they are behind, by 17 and 23. The difference between the two provinces averages 39 points with a standard error of 7.4.
+
+Reading shows why this is not the support it seems. The same difference between the two provinces is 41 points in reading. Mathematics courses for teachers should not move reading scores. Whatever separates these four groups of schools is general, and it is not particular to mathematics. Among students with the same reading score, the difference in mathematics falls to 12 points with a standard error of 7.8.
+
+There is a plainer point as well. Against English-language schools outside Quebec, New Brunswick's French-language schools are 7 points behind in mathematics and Ontario's are 15 behind, while Quebec's are 25 ahead. Moncton's requirement matches Laval's. New Brunswick's French-language schools do not have Quebec's result.
+
+## Second check: Quebec's own English-language schools
+
+Quebec's English-language schools follow the same ministry program as its French-language schools. The two universities that prepare their teachers require 6 and 9 credits. In TIMSS at Grade 4, averaged over 2019 and 2023, the French-language schools are 23 points ahead of English-language schools in the other four participating provinces, and the English-language schools are 4 ahead with a standard error of 5.8 [15]. This is the comparison that fits the idea.
+
+It also allows a prediction about the program itself. If the program shapes what students are strong and weak in, the two sectors should share a pattern of strengths and weaknesses, whatever their level.
+
+![TIMSS Grade 4: each sector's lead in a part of mathematics, relative to its own overall lead.](quebec-two-sectors.png){fig-alt="Dot plot, mean of 2019 and 2023. Relative to its own overall lead, Quebec's French-language sector is plus 2 in number, plus 9 in measurement and geometry, minus 12 in data, plus 11 in knowing, 0 in applying, and minus 14 in reasoning. The English-language sector is plus 2, plus 5, minus 8, plus 9, 0, and minus 8."}
+
+They do. Relative to its own level, each sector is strongest in knowing and in geometry, and weakest in data and in reasoning. The level is what differs: 19 points at Grade 4, with a standard error of 6.0, and 20 points at age 15.
+
+The ministry program appears to shape what Quebec's students are good at. Something else sets how far ahead they are. The mathematics required of teachers is one candidate. It is not the only one. The students differ, the school boards differ, and I do not know where the teachers in either sector trained. The English-language sample is 26 or 27 schools in each year.
+
+## What teachers report
+
+TIMSS asks Grade 4 teachers about their own preparation, and I reported the answers yesterday. Fewer students in Quebec's French-language schools have a teacher who reports a major or a specialization in mathematics: 9% against 14% in English-language schools elsewhere in 2019, and 6% against 19% in 2023. Fewer have a teacher who reports recent training in mathematics content: 36% against 74% in 2019.
+
+Those questions are about majors and workshops. TIMSS does not ask how many mathematics courses a teacher's degree required. That one question, asked of the teachers whose students were tested, would do more than everything in this post.
+
+## What this does not show
+
+It does not show that the mathematics in a teaching degree makes no difference. Both checks are weak. One rests on 17 schools in one province, on 15-year-olds, and on today's calendars. A real effect of moderate size could be hidden in them.
+
+It does not show that the count is exact. One person read each calendar, most of them once. Credits differ in size. Mathematics taught inside a general course on curriculum is not counted. Neither is a special-education course on difficulties in mathematics, such as the one UQAM requires, because I did not look for those in every program. I looked at the main universities and not at every program.
+
+It says nothing about what the courses teach. Fifteen credits can be spent well or badly.
+
+It does not cover secondary school. At Grade 8, 57% of students in Quebec's French-language schools have a teacher who majored in mathematics, against 14% in Ontario. That is a larger difference than any in this post, and it needs its own count.
+
+## What would settle it
+
+1. Ask the teachers. One question on the TIMSS or PCAP teacher questionnaire would do it: how many university courses did you complete in mathematics, and in teaching mathematics? CMEC administers both assessments in Canada.
+2. Use certification records. Each province knows where its teachers trained. Linked to school results, those records would allow the comparison inside one province and one curriculum.
+3. Plan for Ontario. Its teaching programs go from four semesters to three in May 2027 [16]. A comparison of teachers trained before and after has to be designed now.
+4. Correct my table. If you teach in one of these programs, or run one, and I have your row wrong, please [tell me](mailto:consulting@rckaruna.ca).
+
+Quebec's French-language universities ask future elementary teachers for about twice the mathematics. Quebec's two school sectors share a program and a pattern of strengths, and they differ in level. Those are the two things I can report. I cannot report that the first explains the second.
+
+The R scripts behind these numbers are available on request.
+
+## References
+
+1. Vashchyshyn I, Chernoff EJ. [A formula for success? An examination of factors contributing to Quebec students' strong achievement in mathematics](https://journals.sfu.ca/cje/index.php/cje-rce/article/view/1986). *Canadian Journal of Education* 2016;39(1):1–26.
+2. Université Laval. [Baccalauréat en éducation au préscolaire et en enseignement au primaire](https://www.ulaval.ca/etudes/programmes/baccalaureat-en-education-au-prescolaire-et-en-enseignement-au-primaire).
+3. Université de Montréal. [Baccalauréat en éducation préscolaire et enseignement primaire: structure du programme](https://admission.umontreal.ca/programmes/baccalaureat-en-education-prescolaire-et-enseignement-primaire/structure-du-programme/).
+4. University of British Columbia. [Bachelor of Education: degree requirements for Elementary and Middle Years teacher education](https://vancouver.calendar.ubc.ca/faculties-colleges-and-schools/faculty-education/bachelor-education/degree-requirements-elementary-middle-years-teacher-education).
+5. Simon Fraser University. [Professional Development Program](https://www.sfu.ca/students/calendar/2027/spring/programs/teacher-education-pdp-/professional-development-program.html). Academic Calendar, Spring 2027.
+6. University of Calgary, Werklund School of Education. [Four-Year On-Campus Bachelor of Education](https://werklund.ucalgary.ca/undergraduate-programs/future-students/pathways-and-admissions/four-year-campus-bachelor-education).
+7. University of Ottawa. [Teacher Education, Primary/Junior Division](https://catalogue.uottawa.ca/en/undergrad/teacher-education-primary-junior-division/).
+8. Ontario Institute for Studies in Education, University of Toronto. [Master of Teaching](https://oise.academic-guide.utoronto.ca/node/13148).
+9. Mount Saint Vincent University. [Bachelor of Education: program requirements](https://www.msvu.ca/academics/faculty-of-education/bachelor-of-education-elementary-secondary/program-requirements-bachelor-of-education/).
+10. McGill University. [Kindergarten and Elementary Education (B.Ed.)](https://coursecatalogue.mcgill.ca/en/undergraduate/education/integrated-studies-education/kindergarten-elementary-bed/).
+11. Concordia University. [BA Specialization in Early Childhood and Elementary Education](https://www.concordia.ca/academics/undergraduate/calendar/current/section-31-faculty-of-arts-and-science/section-31-090-department-of-education/ba-specialization-in-early-childhood-and-elementary-education.html).
+12. Université de Moncton. [Baccalauréat ès arts – Baccalauréat en éducation (primaire): feuille de route](https://www.umoncton.ca/institutionnel/modules/repertoire/pdf/2354.pdf).
+13. Université d'Ottawa. [Formation à l'enseignement, cycles primaire/moyen](https://www.catalogue.uottawa.ca/en/undergrad/formation-a-lenseignement-cycles-primaire-moyen/).
+14. OECD. [PISA database](https://webfs.oecd.org/pisa2022/index.html): student questionnaire files, 2018 and 2022.
+15. IEA TIMSS & PIRLS International Study Center. [TIMSS 2019 International Database](https://timss2019.org/international-database/) and [TIMSS 2023 International Database](https://timss2023.org/?p=3350).
+16. Ontario College of Teachers. [Initial Teacher Education Program Moving to a 12-Month Model on May 1, 2027](https://www.oct.ca/news-and-resources/news-and-news-releases/government-announcement-about-changes-to-initial-teacher-education-program). September 1, 2026.
