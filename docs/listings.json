@@ -2,6 +2,8 @@
   {
     "listing": "/blog.html",
     "items": [
+      "/posts/chilliwack-crime-housing/index.html",
+      "/posts/chilliwack-crime-severity/index.html",
       "/posts/drug-policy-poll/index.html",
       "/posts/twice-the-mathematics-for-teachers/index.html",
       "/posts/surgery-benchmark-count/index.html",
@@ -38,6 +40,8 @@
   {
     "listing": "/index.html",
     "items": [
+      "/posts/chilliwack-crime-housing/index.html",
+      "/posts/chilliwack-crime-severity/index.html",
       "/posts/drug-policy-poll/index.html",
       "/posts/twice-the-mathematics-for-teachers/index.html",
       "/posts/surgery-benchmark-count/index.html",

@@ -1,0 +1,1209 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.27">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Ruwan C. Karunanayaka">
+<meta name="dcterms.date" content="2026-12-10">
+<meta name="description" content="Statistics Canada’s Crime Severity Index put the Chilliwack metro area first among Canada’s metro areas in 2024 and 2025. Chilliwack is among the highest-scoring metro areas, but first place is not firm: it is third over five years and third on violent crime, and Kamloops could as easily have ranked first. The City’s own crime map shows break-ins and vehicle crime concentrated in Chilliwack Proper and Sardis, mostly near commercial land, with much lower rates in most other neighbourhoods.">
+
+<title>Highest crime severity in Canada? What Chilliwack’s ranking can support, and where in the city the crime is – Ruwan C. Karunanayaka</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<link href="../../assets/favicon.png" rel="icon" type="image/png">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-72ed6bc24164debcbbe5ff6fce37c57a.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-63b1688afece6b837bb95bcfc5910d4b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<script>
+window.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll("a[href^='http']").forEach(function (a) {
+    if (a.hostname && a.hostname !== window.location.hostname) {
+      a.setAttribute("target", "_blank");
+      a.setAttribute("rel", "noopener");
+    }
+  });
+  // Conversion events: contact intent
+  function track(name) {
+    if (window.goatcounter && window.goatcounter.count) {
+      window.goatcounter.count({ path: name, title: name, event: true });
+    }
+  }
+  document.querySelectorAll("a[href^='mailto:']").forEach(function (a) {
+    a.addEventListener("click", function () { track("contact-email-click"); });
+  });
+  var c = document.getElementById("copyEmail");
+  if (c) { c.addEventListener("click", function () { track("contact-copy-address"); }); }
+});
+</script>
+<script data-goatcounter="https://rckaruna.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://rckaruna.ca/#person",
+      "name": "Ruwan C. Karunanayaka",
+      "jobTitle": "Associate Professor of Statistics; Statistical Consultant",
+      "honorificSuffix": "Ph.D., P.Stat.",
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "name": "P.Stat. (Professional Statistician)",
+        "credentialCategory": "Professional accreditation",
+        "recognizedBy": { "@type": "Organization", "name": "Statistical Society of Canada" }
+      },
+      "worksFor": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of the Fraser Valley"
+      },
+      "alumniOf": [
+        { "@type": "CollegeOrUniversity", "name": "Simon Fraser University" },
+        { "@type": "CollegeOrUniversity", "name": "Sam Houston State University" },
+        { "@type": "CollegeOrUniversity", "name": "University of Kelaniya" }
+      ],
+      "url": "https://rckaruna.ca",
+      "image": "https://rckaruna.ca/assets/ruwan.jpg",
+      "email": "mailto:consulting@rckaruna.ca",
+      "sameAs": [
+        "https://orcid.org/0009-0008-2459-1569",
+        "https://github.com/rckaruna",
+        "https://www.linkedin.com/in/rckaruna",
+        "https://www.researchgate.net/profile/Ruwan-Karunanayaka"
+      ],
+      "knowsAbout": [
+        "statistical consulting",
+        "design of experiments",
+        "generalizability theory",
+        "measurement reliability",
+        "sample size and power analysis",
+        "AI evaluation",
+        "sports analytics",
+        "R programming"
+      ]
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://rckaruna.ca/#service",
+      "name": "Ruwan C. Karunanayaka, Statistical Consulting",
+      "founder": { "@id": "https://rckaruna.ca/#person" },
+      "url": "https://rckaruna.ca/consulting.html",
+      "description": "Statistical consulting: experimental design, sample size and power, mixed models, measurement reliability, AI and machine-learning evaluation audits, and interactive dashboards.",
+      "areaServed": [
+        { "@type": "AdministrativeArea", "name": "British Columbia" },
+        { "@type": "Country", "name": "Canada" },
+        { "@type": "Place", "name": "Remote / Worldwide" }
+      ]
+    }
+  ]
+}
+</script>
+
+
+<meta property="og:title" content="Highest crime severity in Canada? What Chilliwack’s ranking can support, and where in the city the crime is – Ruwan C. Karunanayaka">
+<meta property="og:description" content="Statistics Canada’s Crime Severity Index put the Chilliwack metro area first among Canada’s metro areas in 2024 and 2025. Chilliwack is among the highest-scoring metro areas, but first place is not firm: it is third over five years and third on violent crime, and Kamloops could as easily have ranked first. The City’s own crime map shows break-ins and vehicle crime concentrated in Chilliwack Proper and Sardis, mostly near commercial land, with much lower rates in most other neighbourhoods.">
+<meta property="og:image" content="https://rckaruna.ca/posts/chilliwack-crime-severity/fig-neighbourhood-map.png">
+<meta property="og:site_name" content="Ruwan C. Karunanayaka">
+<meta property="og:image:height" content="1720">
+<meta property="og:image:width" content="1800">
+<meta property="og:image:alt" content="Map of the City of Chilliwack's neighbourhoods shaded by property crime severity per 1,000 residents from June to November 2026. Chilliwack Proper at 1,036 and Sardis at 830 are shaded darkest. Vedder at 308, Promontory at 156, Yarrow at 160, Fairfield at 337, Eastern Hillsides at 382, Chilliwack Mountain at 354, and the area outside the named neighbourhoods at 330 are shaded light. Ryder Lake, Village West, Rosedale, Cattermole, Greendale, and Little Mountain are hatched because they have fewer than 1,000 residents or fewer than 10 reports.">
+<meta name="twitter:title" content="Highest crime severity in Canada? What Chilliwack’s ranking can support, and where in the city the crime is – Ruwan C. Karunanayaka">
+<meta name="twitter:description" content="Statistics Canada’s Crime Severity Index put the Chilliwack metro area first among Canada’s metro areas in 2024 and 2025. Chilliwack is among the highest-scoring metro areas, but first place is not firm: it is third over five years and third on violent crime, and Kamloops could as easily have ranked first. The City’s own crime map shows break-ins and vehicle crime concentrated in Chilliwack Proper and Sardis, mostly near commercial land, with much lower rates in most other neighbourhoods.">
+<meta name="twitter:image" content="https://rckaruna.ca/posts/chilliwack-crime-severity/fig-neighbourhood-map.png">
+<meta name="twitter:image-height" content="1720">
+<meta name="twitter:image-width" content="1800">
+<meta name="twitter:image:alt" content="Map of the City of Chilliwack's neighbourhoods shaded by property crime severity per 1,000 residents from June to November 2026. Chilliwack Proper at 1,036 and Sardis at 830 are shaded darkest. Vedder at 308, Promontory at 156, Yarrow at 160, Fairfield at 337, Eastern Hillsides at 382, Chilliwack Mountain at 354, and the area outside the named neighbourhoods at 330 are shaded light. Ryder Lake, Village West, Rosedale, Cattermole, Greendale, and Little Mountain are hatched because they have fewer than 1,000 residents or fewer than 10 reports.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://rckaruna.ca/posts/chilliwack-crime-severity/">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">Ruwan C. Karunanayaka, Ph.D., P.Stat.</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-consulting" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Consulting</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-consulting">    
+        <li>
+    <a class="dropdown-item" href="../../consulting.html">
+ <span class="dropdown-text">Consulting overview</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
+    <a class="dropdown-item" href="../../for/graduate-students-and-faculty.html">
+ <span class="dropdown-text">Graduate students and faculty</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../for/health-researchers.html">
+ <span class="dropdown-text">Health researchers</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../for/engineering-and-manufacturing.html">
+ <span class="dropdown-text">Engineering and manufacturing</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../for/sports-organizations.html">
+ <span class="dropdown-text">Sports organizations</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../for/ai-and-product-teams.html">
+ <span class="dropdown-text">AI and product teams</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
+    <a class="dropdown-item" href="../../preparing.html">
+ <span class="dropdown-text">Preparing for a consultation</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../../blog.html"> 
+<span class="menu-text">Blog</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../projects.html"> 
+<span class="menu-text">Projects</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-about" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">About</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-about">    
+        <li>
+    <a class="dropdown-item" href="../../about.html">
+ <span class="dropdown-text">About me</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
+    <a class="dropdown-item" href="../../research.html">
+ <span class="dropdown-text">Research</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../teaching.html">
+ <span class="dropdown-text">Teaching</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../contact.html"> 
+<span class="menu-text">Contact</span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/rckaruna"> <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#what-the-index-measures" id="toc-what-the-index-measures" class="nav-link active" data-scroll-target="#what-the-index-measures">What the index measures</a></li>
+  <li><a href="#first-for-two-years-third-over-five" id="toc-first-for-two-years-third-over-five" class="nav-link" data-scroll-target="#first-for-two-years-third-over-five">First for two years, third over five</a></li>
+  <li><a href="#how-firm-is-first-place" id="toc-how-firm-is-first-place" class="nav-link" data-scroll-target="#how-firm-is-first-place">How firm is first place?</a></li>
+  <li><a href="#what-makes-up-the-score" id="toc-what-makes-up-the-score" class="nav-link" data-scroll-target="#what-makes-up-the-score">What makes up the score</a></li>
+  <li><a href="#where-in-chilliwack" id="toc-where-in-chilliwack" class="nav-link" data-scroll-target="#where-in-chilliwack">Where in Chilliwack</a></li>
+  <li><a href="#why-chilliwack-proper-and-sardis" id="toc-why-chilliwack-proper-and-sardis" class="nav-link" data-scroll-target="#why-chilliwack-proper-and-sardis">Why Chilliwack Proper and Sardis?</a></li>
+  <li><a href="#what-the-citys-map-does-not-show" id="toc-what-the-citys-map-does-not-show" class="nav-link" data-scroll-target="#what-the-citys-map-does-not-show">What the City’s map does not show</a></li>
+  <li><a href="#what-would-help" id="toc-what-would-help" class="nav-link" data-scroll-target="#what-would-help">What would help</a></li>
+  <li><a href="#how-i-checked-this" id="toc-how-i-checked-this" class="nav-link" data-scroll-target="#how-i-checked-this">How I checked this</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Highest crime severity in Canada? What Chilliwack’s ranking can support, and where in the city the crime is</h1>
+  <div class="quarto-categories">
+    <div class="quarto-category">public data</div>
+    <div class="quarto-category">public safety</div>
+    <div class="quarto-category">measurement</div>
+    <div class="quarto-category">methodology</div>
+  </div>
+  </div>
+
+<div>
+  <div class="description">
+    Statistics Canada’s Crime Severity Index put the Chilliwack metro area first among Canada’s metro areas in 2024 and 2025. Chilliwack is among the highest-scoring metro areas, but first place is not firm: it is third over five years and third on violent crime, and Kamloops could as easily have ranked first. The City’s own crime map shows break-ins and vehicle crime concentrated in Chilliwack Proper and Sardis, mostly near commercial land, with much lower rates in most other neighbourhoods.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Ruwan C. Karunanayaka </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">December 10, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>On July 22, Statistics Canada released police-reported crime statistics for 2025 [1]. The Chilliwack census metropolitan area had a Crime Severity Index of 134.3, the highest of any metro area in Canada for the second year in a row [2]. The national index was 75.0. Coverage the next day called Chilliwack’s score “by far the highest” in Canada [3].</p>
+<p>I live in Chilliwack, and the ranking surprised me. Where I live, I feel safe. When I was interviewed about the ranking, that is what I said. One number for a metro area of 131,000 people cannot show where in that area the crime happens. So this post asks two questions. How firm is the ranking? And where in Chilliwack is the crime?</p>
+<p>Six things came out of the check.</p>
+<ul>
+<li>Chilliwack ranked first in 2024 and 2025. Over the five years from 2021 to 2025 it ranks third, behind Red Deer and Kamloops. Its score was higher in 2023, when it ranked second, than in either year it ranked first.</li>
+<li>It is first on the overall index, third on the violent crime index, and second on the non-violent index.</li>
+<li>Its lead over Kamloops is larger than chance would produce, but not larger than the ordinary swings in these scores from one year to the next. Allowing for those swings, Chilliwack comes out first about two times in three, and Kamloops about one time in four.</li>
+<li>Child sexual abuse material and online luring add 15.9 points to Chilliwack’s score, against 3.5 points to the national score. That is the largest single part of the gap between Chilliwack and Canada. Set those offences aside and Chilliwack still ranks first.</li>
+<li>The City of Chilliwack’s crime map covers break-ins and vehicle crime only. Weighted by severity, those reports are concentrated in Chilliwack Proper and Sardis. Neighbourhoods holding 58% of the city’s residents had rates one-third or less of Chilliwack Proper’s.</li>
+<li>Much of that pattern follows land use. Reports cluster within a few hundred metres of land designated for commercial and mixed use, where shops, services, and parked cars are. That accounts for Sardis’s rate and part of Chilliwack Proper’s.</li>
+</ul>
+<p>This post takes no position on policing, justice policy, or any party. It is about what the index and the City’s map can support. A follow-up post looks at home values, renting, and homelessness [14].</p>
+<section id="what-the-index-measures" class="level2">
+<h2 class="anchored" data-anchor-id="what-the-index-measures">What the index measures</h2>
+<p>The Crime Severity Index counts the offences police record, gives each one a weight for its seriousness, and divides the total by the population [4, 5]. The weights come from court sentencing over the previous five years: offences that more often lead to prison, and to longer sentences, carry more weight [5]. The index is scaled so that Canada in 2006 equals 100. Statistics Canada also publishes separate indexes for violent and non-violent offences.</p>
+<p>The current weights are not in Statistics Canada’s published tables. I recovered them from the tables themselves (the method is at the end) and put them on the scale of Statistics Canada’s 2009 examples, where a break-in counts 187. On that scale, a vehicle theft counts 83, a theft of $5,000 or less 36, a theft from a vehicle 33, a level 1 assault 25, and a robbery about 520. One break-in counts as much as five or six thefts from vehicles.</p>
+<p>Statistics Canada adjusts each metro area to follow policing boundaries. For Chilliwack, the population it uses for 2025 is 131,310, which takes in the city and the surrounding areas in the metro area. Statistics Canada also publishes the index for the Chilliwack RCMP’s municipal and rural units. Both are high: 134.4 and 125.4 in 2025 [6].</p>
+<p>Statistics Canada says in the release that the index is not meant to be read in isolation or as a general measure of safety [1]. Its guide to the index makes the same point: understanding crime in a community takes more than any single indicator [5].</p>
+</section>
+<section id="first-for-two-years-third-over-five" class="level2">
+<h2 class="anchored" data-anchor-id="first-for-two-years-third-over-five">First for two years, third over five</h2>
+<div id="tbl-ranks" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ranks-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;1: Chilliwack’s Crime Severity Index and its rank among the 41 areas in Statistics Canada’s table, which lists Ottawa and Gatineau, the Ontario and Quebec parts of one metro area, separately [4].
+</figcaption>
+<div aria-describedby="tbl-ranks-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Year</th>
+<th>Chilliwack’s index</th>
+<th>Chilliwack’s rank</th>
+<th>Ranked first</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2021</td>
+<td>135.1</td>
+<td>2</td>
+<td>Red Deer, 174.2</td>
+</tr>
+<tr class="even">
+<td>2022</td>
+<td>126.1</td>
+<td>5</td>
+<td>Red Deer, 164.3</td>
+</tr>
+<tr class="odd">
+<td>2023</td>
+<td>158.1</td>
+<td>2</td>
+<td>Kamloops, 165.3</td>
+</tr>
+<tr class="even">
+<td>2024</td>
+<td>139.2</td>
+<td>1</td>
+<td>Chilliwack</td>
+</tr>
+<tr class="odd">
+<td>2025</td>
+<td>134.3</td>
+<td>1</td>
+<td>Chilliwack</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Chilliwack’s index fell from 158.1 in 2023 to 139.2 in 2024 and 134.3 in 2025. Red Deer’s and Kamloops’ fell further, and Chilliwack moved from second to first. Over the five years from 2021 to 2025, Red Deer averaged 143.8, Kamloops 141.1, and Chilliwack 138.5.</p>
+<p><img src="fig-five-years.png" class="img-fluid" alt="Line chart of the Crime Severity Index from 2021 to 2025 for Chilliwack, Kamloops, Red Deer, Thunder Bay, and Winnipeg, with Canada for reference. Red Deer is highest in 2021 at 174 and 2022 at 164, then falls to 114 in 2025. Kamloops is highest in 2023 at 165 and falls to 126 in 2025. Chilliwack peaks at 158 in 2023 and is highest in 2024 at 139 and 2025 at 134. Canada stays between 73 and 81."></p>
+<p>The overall index combines violent and non-violent offences. On the violent crime index for 2025, Chilliwack is third (164.7), behind Thunder Bay (195.1) and Winnipeg (170.1). On the non-violent index it is second (123.2), behind Kamloops (126.2). It ranks first overall because it is high on both.</p>
+</section>
+<section id="how-firm-is-first-place" class="level2">
+<h2 class="anchored" data-anchor-id="how-firm-is-first-place">How firm is first place?</h2>
+<p>Chilliwack’s 134.3 is 8.1 points above Kamloops’ 126.2. Two things make an area’s index move from year to year.</p>
+<p>The first is chance. Even if nothing changed, the number of each kind of offence would vary from one year to the next. In a metro area of 131,000 people, a single second-degree murder adds about 0.9 points to the index. I treated each offence count as a Poisson count and redrew the counts for all 41 areas 20,000 times. Chance alone moves Chilliwack’s index by about 3 points (one standard deviation). Chilliwack stays first in 98% of the draws.</p>
+<p>The second is everything else that moves an index from year to year: the arrest or release of a few prolific offenders, a change in police priorities or in how incidents are recorded, or a one-year surge in a single kind of offence. To measure these swings, I fitted each metro area’s index from 2016 to 2025 with its own trend and a common effect for each year, and measured how far each year fell from the fit. For metro areas under 300,000 people, a typical year falls about 8% off the fit, more than three times what chance alone would produce. For larger metro areas the figure is about 6%.</p>
+<p>Allowing for swings of that size, Chilliwack comes out first in 65% of draws, Kamloops in 25%, Red Deer in 4%, and Thunder Bay in 3%. Chilliwack is in the top three in 95% of draws, and its 95% range of ranks runs from first to fourth.</p>
+<p>So the index places Chilliwack among the two or three highest-scoring metro areas in Canada, and it has done so in four of the last five years. Whether Chilliwack or Kamloops is first in a given year is not something the index can settle. On the violent crime index, the same method puts Thunder Bay first in 87% of draws, Winnipeg in 7%, and Chilliwack in 5%.</p>
+</section>
+<section id="what-makes-up-the-score" class="level2">
+<h2 class="anchored" data-anchor-id="what-makes-up-the-score">What makes up the score</h2>
+<p>Weighting each offence count and dividing by the population gives the points each kind of offence adds to the index. <a href="#fig-score" class="quarto-xref">Figure&nbsp;1</a> groups them.</p>
+<div id="fig-score" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Grouped horizontal bar chart of the points each group of offences adds to the 2025 Crime Severity Index, Chilliwack against Canada. Theft, vehicle theft, and stolen property: 18.8 against 12.4. Child sexual abuse material and online luring: 15.9 against 3.5. Breaking and entering: 14.7 against 9.2. Fraud and identity offences: 11.4 against 8.2. Other violent offences: 10.8 against 5.8. Mischief and arson: 8.8 against 4.6. Assault: 8.7 against 5.8. Robbery: 8.6 against 5.3. Other sexual offences: 8.3 against 6.2. Drug offences: 8.2 against 3.8. Other offences: 7.2 against 2.6. Breaches and disturbing the peace: 5.1 against 2.8. Traffic offences: 4.0 against 2.3. Homicide and attempted murder: 3.9 against 2.4.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-score-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="fig-what-makes-up-the-score.png" id="fig-score" class="img-fluid figure-img" alt="Grouped horizontal bar chart of the points each group of offences adds to the 2025 Crime Severity Index, Chilliwack against Canada. Theft, vehicle theft, and stolen property: 18.8 against 12.4. Child sexual abuse material and online luring: 15.9 against 3.5. Breaking and entering: 14.7 against 9.2. Fraud and identity offences: 11.4 against 8.2. Other violent offences: 10.8 against 5.8. Mischief and arson: 8.8 against 4.6. Assault: 8.7 against 5.8. Robbery: 8.6 against 5.3. Other sexual offences: 8.3 against 6.2. Drug offences: 8.2 against 3.8. Other offences: 7.2 against 2.6. Breaches and disturbing the peace: 5.1 against 2.8. Traffic offences: 4.0 against 2.3. Homicide and attempted murder: 3.9 against 2.4.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-score-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1
+</figcaption>
+</figure>
+</div>
+<p>Chilliwack is above the national level in every group. Of the 59.3 points between Chilliwack’s index and Canada’s, the largest parts come from child sexual abuse material and online luring (12.4 points), theft (6.5), breaking and entering (5.4), and other violent offences such as uttering threats (5.0).</p>
+<p>The first of these needs a closer look. Police in the Chilliwack metro area recorded 154 incidents of making, distributing, possessing, or accessing child sexual abuse material in 2021, 205 in 2022, 380 in 2023, 261 in 2024, and 191 in 2025 [7]. These offences carry heavy weights: making or distributing counts about 490 on the scale above. They added 14.3 points to the index in 2022 and 27.3 in 2023, about 13 of the 32 points by which Chilliwack’s index rose that year. Kamloops’ count also rose in 2023, to 417. Incidents of luring a child by computer numbered 11, 4, and 13 in 2021 to 2023, then 53 in 2024 and 55 in 2025.</p>
+<p>These are serious offences, and they belong in the index. Statistics Canada cautions in the release that police counts of them understate how often they occur, that the yearly counts likely reflect the number of investigations rather than all identified cases, and that police services may lack the resources to investigate every case [1]. Nationally, the rate rose 54% in 2023, the same year Chilliwack’s and Kamloops’ counts jumped [1]. A change in the count can therefore reflect how many cases a detachment receives and can investigate, as well as how much offending there is.</p>
+<p>Setting these offences aside does not move Chilliwack from first. Without child sexual abuse material and luring, Chilliwack’s 2025 index would be 118.4, followed by Red Deer at 113.0, Winnipeg at 111.5, Thunder Bay at 111.0, and Kamloops at 110.5.</p>
+</section>
+<section id="where-in-chilliwack" class="level2">
+<h2 class="anchored" data-anchor-id="where-in-chilliwack">Where in Chilliwack</h2>
+<p>The index cannot answer the question I started with. The City of Chilliwack’s online crime map can, in part [8]. It shows seven kinds of property crime reported to the Chilliwack RCMP: residential, commercial, and other break-ins; thefts of vehicles; thefts of other vehicles such as motorhomes and ATVs; thefts from vehicles; and bicycle thefts. On December 10, I downloaded every report the map held from its public data service [9]. They ran from June 1 to November 30, 2026: 655 reports, 654 of them with an offence type.</p>
+<p>The City attaches terms to the map, and they shape what follows. The data are preliminary records from the RCMP’s system, supplied by the people who reported them and not always verified. They are not charges or convictions. Each icon is moved at random away from the address for privacy, and any attempt to work out addresses is prohibited. The City also says the data should not be relied on “for comparison purposes over time or for any reason” [8].</p>
+<p>I have kept to those terms as closely as a summary can:</p>
+<ul>
+<li>I report totals for the City’s 14 named neighbourhoods and for the area outside them, and nothing smaller. No address, block, or file number appears here or in my files.</li>
+<li>I do not compare these counts with Statistics Canada’s figures, or with any earlier period, and readers should not either. The City’s map covers the City of Chilliwack only, a smaller area than the metro area that Statistics Canada ranks.</li>
+<li>The comparisons I make are between parts of the city over the same six months. The City’s terms advise against any comparison, so these should be read as a description of six months of preliminary reports, not as settled rates.</li>
+</ul>
+<p>To weigh the reports by seriousness, I gave each one the index weight of its offence: 187 for a break-in, 83 for a vehicle theft, 36 for a bicycle theft, and 33 for a theft from a vehicle. The weights change the picture. Break-ins are 29% of the reports but 63% of the weighted total. Thefts from vehicles are 44% of the reports but 17% of the weighted total. I then divided by the number of residents in each neighbourhood, using the City’s layer of 2021 census areas [10]. Its 147 census areas hold 98,161 residents.</p>
+<p><img src="fig-neighbourhood-map.png" class="img-fluid" alt="Map of the City of Chilliwack's neighbourhoods shaded by property crime severity per 1,000 residents from June to November 2026. Chilliwack Proper at 1,036 and Sardis at 830 are shaded darkest. Vedder at 308, Promontory at 156, Yarrow at 160, Fairfield at 337, Eastern Hillsides at 382, Chilliwack Mountain at 354, and the area outside the named neighbourhoods at 330 are shaded light. Ryder Lake, Village West, Rosedale, Cattermole, Greendale, and Little Mountain are hatched and labelled with their number of reports because they have fewer than 1,000 residents or fewer than 10 reports."></p>
+<p>An <a href="interactive-map.html">interactive version of this map</a> shows each neighbourhood’s numbers on hover or tap, and can switch between severity, reports per resident, 2021 home values, and renting. Like the figure, it shows neighbourhood totals only.</p>
+<iframe src="interactive-map.html" title="Interactive map of property crime in Chilliwack by neighbourhood" width="100%" height="960" style="border:0;" loading="lazy"></iframe>
+<div id="tbl-neighbourhoods" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-neighbourhoods-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;2: Property crime reports on the City of Chilliwack’s crime map, June to November 2026, by neighbourhood [8, 9, 10]. Severity per 1,000 residents is not calculated where fewer than 1,000 people lived in 2021.
+</figcaption>
+<div aria-describedby="tbl-neighbourhoods-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Neighbourhood</th>
+<th>Residents, 2021</th>
+<th>Reports</th>
+<th>Share of reports</th>
+<th>Severity per 1,000 residents</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Chilliwack Proper</td>
+<td>28,287</td>
+<td>349</td>
+<td>53%</td>
+<td>1,036</td>
+</tr>
+<tr class="even">
+<td>Sardis</td>
+<td>5,993</td>
+<td>65</td>
+<td>10%</td>
+<td>830</td>
+</tr>
+<tr class="odd">
+<td>Ryder Lake</td>
+<td>1,252</td>
+<td>4</td>
+<td>1%</td>
+<td>597 (very uncertain)</td>
+</tr>
+<tr class="even">
+<td>Eastern Hillsides</td>
+<td>3,356</td>
+<td>14</td>
+<td>2%</td>
+<td>382</td>
+</tr>
+<tr class="odd">
+<td>Chilliwack Mountain</td>
+<td>1,801</td>
+<td>10</td>
+<td>2%</td>
+<td>354</td>
+</tr>
+<tr class="even">
+<td>Fairfield</td>
+<td>3,228</td>
+<td>13</td>
+<td>2%</td>
+<td>337</td>
+</tr>
+<tr class="odd">
+<td>Outside the named neighbourhoods</td>
+<td>23,507</td>
+<td>66</td>
+<td>10%</td>
+<td>330</td>
+</tr>
+<tr class="even">
+<td>Vedder</td>
+<td>16,065</td>
+<td>62</td>
+<td>9%</td>
+<td>308</td>
+</tr>
+<tr class="odd">
+<td>Yarrow</td>
+<td>3,291</td>
+<td>10</td>
+<td>2%</td>
+<td>160</td>
+</tr>
+<tr class="even">
+<td>Promontory</td>
+<td>9,541</td>
+<td>25</td>
+<td>4%</td>
+<td>156</td>
+</tr>
+<tr class="odd">
+<td>Little Mountain</td>
+<td>1,136</td>
+<td>0</td>
+<td>0%</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td>Village West</td>
+<td>102</td>
+<td>27</td>
+<td>4%</td>
+<td>Not calculated</td>
+</tr>
+<tr class="odd">
+<td>Other small areas (Cattermole, Rosedale, Greendale)</td>
+<td>602</td>
+<td>9</td>
+<td>1%</td>
+<td>Not calculated</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Chilliwack Proper, which includes downtown, has 29% of the residents and 53% of the reports. Sardis has the second-highest rate. Across Vedder, Promontory, Yarrow, Fairfield, Little Mountain, and the mostly rural area outside the named neighbourhoods, which together hold 58% of the residents, the weighted rate was one-third or less of Chilliwack Proper’s. In Promontory and Yarrow it was about 15% of Chilliwack Proper’s. The reports are concentrated in smaller areas too: the 15 census areas with the most reports, one-tenth of the total, had 41% of the reports, and 29 census areas had none.</p>
+<p>Per-resident rates can overstate what residents face in an area with shops, offices, and a downtown, because many of the vehicles and buildings there are not residents’. Chilliwack Proper had 34 of the city’s 73 commercial break-ins, and Village West, with 102 residents in 2021, had 27 reports, 11 of them commercial break-ins. Residential break-ins, where a rate per resident makes the most sense, show the same pattern. The map has 58 of them in six months, 33 in Chilliwack Proper. That is one for every 860 residents in Chilliwack Proper, and one for every 2,800 residents in the rest of the city.</p>
+<p>The counts are small, and some of the differences between neighbourhoods are within what chance could produce. <a href="#fig-rates" class="quarto-xref">Figure&nbsp;2</a> shows approximate 95% intervals. Chilliwack Proper’s interval sits clear of every other neighbourhood’s except Sardis and Ryder Lake. Sardis’s sits clear of Vedder, Promontory, Yarrow, Fairfield, and the area outside the named neighbourhoods. Ryder Lake’s figure rests on four reports, and its interval runs from near zero to about 1,180.</p>
+<div id="fig-rates" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Dot plot of severity points per 1,000 residents by neighbourhood from June to November 2026, with approximate 95% intervals. Chilliwack Proper 1,036 from 349 reports, interval about 900 to 1,180. Sardis 830 from 65 reports, about 570 to 1,090. Ryder Lake 597 from 4 reports, from near zero to about 1,180. Eastern Hillsides 382 from 14 reports. Chilliwack Mountain 354 from 10 reports. Fairfield 337 from 13 reports. Outside the named neighbourhoods 330 from 66 reports. Vedder 308 from 62 reports. Yarrow 160 from 10 reports. Promontory 156 from 25 reports.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-rates-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="fig-neighbourhood-rates.png" id="fig-rates" class="img-fluid figure-img" alt="Dot plot of severity points per 1,000 residents by neighbourhood from June to November 2026, with approximate 95% intervals. Chilliwack Proper 1,036 from 349 reports, interval about 900 to 1,180. Sardis 830 from 65 reports, about 570 to 1,090. Ryder Lake 597 from 4 reports, from near zero to about 1,180. Eastern Hillsides 382 from 14 reports. Chilliwack Mountain 354 from 10 reports. Fairfield 337 from 13 reports. Outside the named neighbourhoods 330 from 66 reports. Vedder 308 from 62 reports. Yarrow 160 from 10 reports. Promontory 156 from 25 reports.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-rates-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2
+</figcaption>
+</figure>
+</div>
+<p>So for break-ins and vehicle crime, Chilliwack is not one place. Over these six months, most of the city’s residents lived in neighbourhoods where the weighted rate was a fraction of Chilliwack Proper’s.</p>
+</section>
+<section id="why-chilliwack-proper-and-sardis" class="level2">
+<h2 class="anchored" data-anchor-id="why-chilliwack-proper-and-sardis">Why Chilliwack Proper and Sardis?</h2>
+<p>Chilliwack Proper and Sardis hold most of the city’s commercial land and bus stops. In the City’s 2050 land-use plan, I took the land designated commercial, mixed use, mixed-use core (downtown), or mixed employment [12]. Chilliwack Proper has 108 hectares of it and Sardis 60. Village West, with few residents, has 34, and Vedder 16. Most other neighbourhoods have little or none. Of the 269 bus stops in the City’s layer, 107 are in Chilliwack Proper and 50 in Sardis [12].</p>
+<p>Only 3% of the reports fall inside any area that the land-use plan designates, which suggests that the map places reports on streets. So I measured distance instead. Land within 250 metres of commercial or mixed-use land makes up 6% of the city’s area and holds 26% of its residents. It had 57% of the reports and 60% of the weighted total. Per resident, that is about 3.8 times the rate in the rest of the city.</p>
+<p>Some of this is expected. Most commercial break-ins (77%) and thefts from vehicles (54%) were within 250 metres of commercial land, where the businesses and parked cars are. Residential break-ins show the same pattern: 53% of them were within that distance, a rate per resident about 3.3 times the rate in the rest of the city. The choice of 250 metres does not drive the result. Within 100 metres, the rate per resident is 5.1 times the rate elsewhere, and within 500 metres, 3.0 times.</p>
+<p>Researchers have long found that property crime gathers where many people and much property come together, such as shopping areas and transit hubs [13]. Chilliwack fits that pattern.</p>
+<p>Does land use explain the two neighbourhoods? To check, I compared census areas that have similar numbers of residents and similar amounts of commercial and mixed-use land in and near them, using a negative binomial regression of each census area’s count of reports.</p>
+<ul>
+<li><strong>Sardis does not stand out</strong> once reports are compared census area by census area. Of its reports, 69% were within 250 metres of commercial or mixed-use land. Its census areas have no more reports than areas elsewhere with similar numbers of residents, with or without allowing for land use (rate ratios 0.84 and 0.56, with 95% intervals of 0.39 to 1.84 and 0.30 to 1.06). Its high rate per resident reflects reports near its shopping areas.</li>
+<li><strong>For Chilliwack Proper, land use explains part of the gap.</strong> Of its reports, 76% were within 250 metres of commercial or mixed-use land. Before allowing for land use, its census areas had about 2.3 times as many reports as areas elsewhere with the same number of residents (95% interval 1.6 to 3.3). After, they still had about 1.8 times as many (1.4 to 2.5).</li>
+<li><strong>Bus stops add nothing</strong> once commercial land is counted (rate ratio 1.02 per stop, 0.96 to 1.10).</li>
+</ul>
+<p>What makes up the rest of Chilliwack Proper’s gap, the City’s layers cannot say. The follow-up post adds home values and renting from the census [14]. The census-area comparison also has a weakness of its own: a report placed on a street that forms the boundary between two census areas can be counted on either side. That adds noise to the census-area comparison. The distance comparison is less affected.</p>
+</section>
+<section id="what-the-citys-map-does-not-show" class="level2">
+<h2 class="anchored" data-anchor-id="what-the-citys-map-does-not-show">What the City’s map does not show</h2>
+<p>The map answers a narrower question than the index.</p>
+<ul>
+<li><strong>It has no violent crime.</strong> Nor does it have shoplifting, fraud, mischief, drug offences, or offences committed online. The offences it covers, break-ins and thefts of and from vehicles, add about 21 of Chilliwack’s 134.3 points, about one-sixth of the index [7]. (Bicycle thefts are counted with other thefts of $5,000 or less in Statistics Canada’s tables and cannot be separated out.) The map can show where break-ins and vehicle crime were reported. It cannot show where the index as a whole comes from.</li>
+<li><strong>It covers six months.</strong> Summer and fall may not be typical of the year. The map held only these six months when I downloaded it, so a longer series cannot be built from it after the fact.</li>
+<li><strong>The locations are approximate.</strong> Reports are placed on streets, and the icons are moved at random for privacy. A report near a neighbourhood boundary can fall on the wrong side of it. Totals over whole neighbourhoods are much less affected than counts by block, which is one reason I report nothing smaller.</li>
+<li><strong>The reports are preliminary.</strong> They are not charges or convictions, and some may later be reclassified or found unfounded.</li>
+<li><strong>The populations are from 2021.</strong> Chilliwack has grown since, and growth has not been even across neighbourhoods. Rates in fast-growing areas are likely overstated a little.</li>
+</ul>
+</section>
+<section id="what-would-help" class="level2">
+<h2 class="anchored" data-anchor-id="what-would-help">What would help</h2>
+<ol type="1">
+<li><strong>Statistics Canada</strong> could publish the current weights with each release, so that anyone can see what drives an index without recovering the weights. It could also publish, with the ranking of metro areas, a note on how much each area’s index moves from year to year, so that close ranks are not read as firm.</li>
+<li><strong>Reports of the ranking</strong> could give the violent and non-violent indexes and the five-year picture alongside the one-year rank.</li>
+<li><strong>The City and the Chilliwack RCMP</strong> could publish neighbourhood totals for all offence types, including violent offences, every quarter, with an archive. Totals at that level protect privacy better than a map of points, and an archive would allow a series over time.</li>
+<li><strong>The City</strong> could publish census population by neighbourhood with its map, so that rates per resident do not have to be assembled from census areas.</li>
+</ol>
+</section>
+<section id="how-i-checked-this" class="level2">
+<h2 class="anchored" data-anchor-id="how-i-checked-this">How I checked this</h2>
+<p><strong>Statistics Canada data.</strong> On December 10, 2026, I downloaded tables 35-10-0026-01 (the index by metro area), 35-10-0063-01 (the index by police service in British Columbia), and 35-10-0177-01 (incidents by offence) [4, 6, 7]. The 2025 values for Canada and all 41 areas match the table in the release [2].</p>
+<p><strong>Recovered weights.</strong> For each area and year, the index times the population, divided by 100, equals a weighted sum of the offence counts. I fitted that sum by non-negative least squares across 1,339 area-years from 1998 to 2025 and 270 offence codes. The fitted weights reproduce the published index within 0.5% for a typical area and year, and within 1.8% for 95% of them. One set of weights fits the early years as well as the recent ones, which suggests that the published series is calculated with the current weights throughout. Weights for rare offences are poorly determined, but rare offences add little to any area’s index. To see how firm the weights for common offences are, I refitted them 56 times, leaving out one area each time. The weights of the four offences on the City’s map moved by no more than 6%. Those of robbery, fraud, mischief, and murder moved by no more than 5%, level 1 assault by up to 10%, and luring a child by computer, a less common offence, by up to 19%. None of the conclusions here depends on differences of that size. Scaled so that a break-in counts 187, the recovered weights for common offences are close to the examples Statistics Canada published in 2009 [11]. Weights are updated over time, so they should not match exactly.</p>
+<div id="tbl-weights" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-weights-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;3: Recovered weights for common offences against the examples in Statistics Canada’s 2009 methodology [11]. Breaking and entering is fixed at 187 in both.
+</figcaption>
+<div aria-describedby="tbl-weights-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Offence</th>
+<th>Recovered weight</th>
+<th>Published example, 2009</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Murder, first degree</td>
+<td>7,277</td>
+<td>7,042</td>
+</tr>
+<tr class="even">
+<td>Murder, second degree</td>
+<td>6,428</td>
+<td>7,042</td>
+</tr>
+<tr class="odd">
+<td>Manslaughter</td>
+<td>1,620</td>
+<td>1,822</td>
+</tr>
+<tr class="even">
+<td>Attempted murder</td>
+<td>1,709</td>
+<td>1,411</td>
+</tr>
+<tr class="odd">
+<td>Robbery</td>
+<td>516</td>
+<td>583</td>
+</tr>
+<tr class="even">
+<td>Fraud</td>
+<td>94</td>
+<td>109</td>
+</tr>
+<tr class="odd">
+<td>Vehicle theft</td>
+<td>83</td>
+<td>84</td>
+</tr>
+<tr class="even">
+<td>Assault, level 2</td>
+<td>61</td>
+<td>77</td>
+</tr>
+<tr class="odd">
+<td>Uttering threats</td>
+<td>41</td>
+<td>46</td>
+</tr>
+<tr class="even">
+<td>Theft of $5,000 or less</td>
+<td>36</td>
+<td>37</td>
+</tr>
+<tr class="odd">
+<td>Mischief</td>
+<td>28</td>
+<td>30</td>
+</tr>
+<tr class="even">
+<td>Assault, level 1</td>
+<td>25</td>
+<td>23</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p><strong>Points by offence.</strong> The points an offence adds are its weight times its count, divided by the population, scaled so that each area’s points add to its published index.</p>
+<p><strong>Chance.</strong> I drew every offence count for every metro area from a Poisson distribution with mean equal to the 2025 count, 20,000 times, and recalculated each index and the ranks.</p>
+<p><strong>Year-to-year swings.</strong> I fitted the logarithm of each metro area’s index from 2016 to 2025 with an intercept and a linear trend for each area and an effect for each year common to all areas. The standard deviation of what is left over is 0.079 for metro areas under 300,000 people and 0.060 for larger ones. In each of 20,000 draws, I multiplied each area’s 2025 index by a random factor with that spread and recalculated the ranks.</p>
+<p><strong>The City’s map.</strong> I downloaded the crime layer, the neighbourhood boundaries, and the 2021 census areas with their populations from the City’s public map service [9, 10]. Each report is assigned to the neighbourhood that contains its displayed location. Each census area is assigned to the neighbourhood that contains a point inside it. Intervals for counts are exact Poisson intervals. Intervals for weighted totals use a normal approximation with variance equal to the sum of the squared weights. My files hold the offence type and the neighbourhood of each report, and no address, block, or file number. The interactive map is drawn with Leaflet from the same neighbourhood totals; it holds no report locations, and its roads are unnamed lines from the City’s road layer.</p>
+<p><strong>Land use.</strong> From the same map service, I downloaded the 2050 land-use plan, the bus stops, and the business improvement areas [12]. Distances are in metres in UTM zone 10. For each buffer, residents inside it are estimated by assuming that each census area’s residents are spread evenly over its land. The census-area comparison is a negative binomial regression of each area’s count of reports on the logarithm of its residents plus one, its hectares of commercial and mixed-use land, the hectares of such land within 250 metres of it, its bus stops, whether it contains part of the downtown core, and whether it lies in Chilliwack Proper or Sardis. Residential break-ins (57 in census areas) are too few for this model, so for them I report only the distance comparison. I report no count for any single census area.</p>
+<p>The data are from Statistics Canada and the City of Chilliwack. The inferences are mine. The scripts behind every number in this post are available on request. If you find an error, please <a href="mailto:consulting@rckaruna.ca">tell me</a>.</p>
+</section>
+<section id="references" class="level2">
+<h2 class="anchored" data-anchor-id="references">References</h2>
+<ol type="1">
+<li>Statistics Canada. <a href="https://www150.statcan.gc.ca/n1/daily-quotidien/260722/dq260722a-eng.htm">“Police-reported crime statistics in Canada, 2025”</a>. <em>The Daily</em>, July 22, 2026.</li>
+<li>Statistics Canada. <a href="https://www150.statcan.gc.ca/n1/daily-quotidien/260722/t004a-eng.htm">“Police-reported Crime Severity Index and crime rate, by census metropolitan area, 2025”</a>. Table 4 of <em>The Daily</em>, July 22, 2026.</li>
+<li>Daily Hive. <a href="https://dailyhive.com/vancouver/bc-city-highest-crime">“Burgeoning B.C. city has highest Crime Severity Index in Canada, again”</a>. July 23, 2026.</li>
+<li>Statistics Canada. <a href="https://doi.org/10.25318/3510002601-eng">Table 35-10-0026-01, Crime severity index and weighted clearance rates, Canada, provinces, territories and Census Metropolitan Areas</a>. Downloaded December 10, 2026.</li>
+<li>Statistics Canada. <a href="https://www.statcan.gc.ca/en/statistical-programs/document/3302_D17_V1">“Infosheet: Understanding and using the Crime Severity Index”</a>. Modified June 11, 2026.</li>
+<li>Statistics Canada. <a href="https://doi.org/10.25318/3510006301-eng">Table 35-10-0063-01, Crime severity index and weighted clearance rates, police services in British Columbia</a>. Downloaded December 10, 2026.</li>
+<li>Statistics Canada. <a href="https://doi.org/10.25318/3510017701-eng">Table 35-10-0177-01, Incident-based crime statistics, by detailed violations, Canada, provinces, territories, census metropolitan areas and Canadian Forces Military Police</a>. Downloaded December 10, 2026.</li>
+<li>City of Chilliwack. <a href="https://www.chilliwack.com/main/page.cfm?id=2645">“Crime Prevention Toolkit (Crime Mapping)”</a>, with the crime map’s terms and conditions. Accessed December 10, 2026.</li>
+<li>City of Chilliwack. <a href="https://mapping.chilliwack.com/ArcGIS/rest/services/External/Dynamic_PublicSafety/MapServer/7">Public map service, public safety layer 7 (crime)</a>. Reports for June 1 to November 30, 2026, downloaded December 10, 2026.</li>
+<li>City of Chilliwack. Public map service, <a href="https://mapping.chilliwack.com/ArcGIS/rest/services/External/Dynamic_Neighbourhoods2050/MapServer/1">neighbourhood boundaries</a> and <a href="https://mapping.chilliwack.com/ArcGIS/rest/services/External/Dynamic_Population_Density/MapServer/0">2021 census population by dissemination area</a>. Downloaded December 10, 2026.</li>
+<li>Statistics Canada. <a href="https://www150.statcan.gc.ca/n1/pub/85-004-x/85-004-x2009001-eng.htm"><em>Measuring Crime in Canada: Introducing the Crime Severity Index and Improvements to the Uniform Crime Reporting Survey</em></a>. Catalogue no. 85-004-X, 2009.</li>
+<li>City of Chilliwack. Public map service, <a href="https://mapping.chilliwack.com/ArcGIS/rest/services/External/Dynamic_OCP2050/MapServer/3">2050 Official Community Plan land use</a>, <a href="https://mapping.chilliwack.com/ArcGIS/rest/services/External/Dynamic_Bus/MapServer/0">bus stops</a>, and <a href="https://mapping.chilliwack.com/ArcGIS/rest/services/External/Dynamic_Property/MapServer/23">business improvement areas</a>. Downloaded December 10, 2026.</li>
+<li>Brantingham, P., and Brantingham, P. (1995). <a href="https://doi.org/10.1007/BF02242925">Criminality of place: Crime generators and crime attractors</a>. <em>European Journal on Criminal Policy and Research</em>, 3(3), 5 to 26.</li>
+<li>Karunanayaka, R. C. <a href="https://rckaruna.ca/posts/chilliwack-crime-housing/">“Home values, renting, and homelessness: follow-up questions on Chilliwack’s property crime”</a>. December 10, 2026.</li>
+</ol>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/rckaruna\.ca");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Ruwan C. Karunanayaka, Ph.D., P.Stat. · Associate Professor, University of the Fraser Valley. Consulting is a private practice, separate from my university role.</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="mailto:consulting@rckaruna.ca">
+<p>consulting@rckaruna.ca</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="../../privacy.html">
+<p>Privacy</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://github.com/rckaruna">
+<p>GitHub</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://www.linkedin.com/in/rckaruna">
+<p>LinkedIn</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://orcid.org/0009-0008-2459-1569">
+<p>ORCID</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://www.researchgate.net/profile/Ruwan-Karunanayaka">
+<p>ResearchGate</p>
+</a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
+<div class="post-footer">
+  <a href="../../blog.html">← All posts</a>
+  <a href="../../consulting.html">Statistical consulting</a>
+  <a href="../../contact.html">Get in touch</a>
+</div>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var f = document.querySelector(".post-footer"), m = document.querySelector("main.content");
+  if (f && m) { m.appendChild(f); }
+});
+</script>
+
+
+
+
+<script src="../../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>
