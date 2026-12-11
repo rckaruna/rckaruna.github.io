@@ -44,7 +44,7 @@
 </section>
 <section id="home-values-by-neighbourhood" class="level2">
 <h2 class="anchored" data-anchor-id="home-values-by-neighbourhood">Home values by neighbourhood</h2>
-<p><img src="https://rckaruna.ca/posts/chilliwack-crime-housing/fig-home-values.png" class="img-fluid" alt="Two panels for neighbourhoods of Chilliwack with 1,000 or more residents, ordered by typical 2021 home value. Left, typical home value: Chilliwack Proper $521,000, Sardis $641,000, Vedder $701,000, Promontory $781,000, Chilliwack Mountain and Fairfield $850,000, the area outside the named neighbourhoods $858,000, Little Mountain $920,000, Eastern Hillsides $985,000, Yarrow $1,047,000, and Ryder Lake $1,239,000. Right, property crime severity per 1,000 residents with approximate 95% intervals: Chilliwack Proper 1,036 and Sardis 830 are highest; the others are between 0 and 382, except Ryder Lake at 597 with a very wide interval."></p>
+<p><img src="https://rckaruna.ca/posts/chilliwack-crime-housing/fig-home-values.png" class="img-fluid" alt="Two panels for neighbourhoods of Chilliwack with 1,000 or more residents, ordered by typical 2021 home value. Left, typical home value: Chilliwack Proper $521,000, Sardis $641,000, Vedder $701,000, Promontory $781,000, Chilliwack Mountain and Fairfield $850,000, the area outside the named neighbourhoods $858,000, Little Mountain $920,000, Eastern Hillsides $985,000, Yarrow $1,047,000, and Ryder Lake $1,239,000. Right, property crime severity per 1,000 residents with approximate 95% intervals: Chilliwack Proper 1,036 and Sardis 830 are highest; the others are between 156 and 382, except Ryder Lake at 597 from four reports, with a very wide interval. Little Mountain had no reports, so no rate is drawn for it."></p>
 <div id="tbl-homes" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-homes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -83,7 +83,7 @@ Table&nbsp;1: Home values and renting from the 2021 census, with property crime 
 <td>Ryder Lake</td>
 <td>$1,239,000</td>
 <td>18%</td>
-<td>597 (very uncertain)</td>
+<td>597 (four reports; very uncertain)</td>
 </tr>
 <tr class="even">
 <td>Eastern Hillsides</td>
@@ -131,7 +131,7 @@ Table&nbsp;1: Home values and renting from the 2021 census, with property crime 
 <td>Little Mountain</td>
 <td>$920,000</td>
 <td>14%</td>
-<td>0</td>
+<td>0 (no reports)</td>
 </tr>
 </tbody>
 </table>
@@ -274,7 +274,7 @@ Table&nbsp;2: Census areas grouped by their median home value in 2021, with prop
   <category>methodology</category>
   <guid>https://rckaruna.ca/posts/chilliwack-crime-housing/</guid>
   <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
-  <media:content url="https://rckaruna.ca/posts/chilliwack-crime-housing/fig-home-values.png" medium="image" type="image/png" height="93" width="144"/>
+  <media:content url="https://rckaruna.ca/posts/chilliwack-crime-housing/fig-home-values.png" medium="image" type="image/png" height="98" width="144"/>
 </item>
 <item>
   <title>Highest crime severity in Canada? What Chilliwack’s ranking can support, and where in the city the crime is</title>

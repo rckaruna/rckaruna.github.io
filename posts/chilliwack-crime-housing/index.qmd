@@ -5,7 +5,7 @@ author: "Ruwan C. Karunanayaka"
 date: "2026-12-10"
 categories: [public data, public safety, housing, methodology]
 image: fig-home-values.png
-image-alt: "Two panels for neighbourhoods of Chilliwack with 1,000 or more residents, ordered by typical 2021 home value. Left, typical home value: Chilliwack Proper $521,000, Sardis $641,000, Vedder $701,000, Promontory $781,000, Chilliwack Mountain and Fairfield $850,000, the area outside the named neighbourhoods $858,000, Little Mountain $920,000, Eastern Hillsides $985,000, Yarrow $1,047,000, and Ryder Lake $1,239,000. Right, property crime severity per 1,000 residents with approximate 95% intervals: Chilliwack Proper 1,036 and Sardis 830 are highest; the others are between 0 and 382, except Ryder Lake at 597 with a very wide interval."
+image-alt: "Two panels for neighbourhoods of Chilliwack with 1,000 or more residents, ordered by typical 2021 home value. Left, typical home value: Chilliwack Proper $521,000, Sardis $641,000, Vedder $701,000, Promontory $781,000, Chilliwack Mountain and Fairfield $850,000, the area outside the named neighbourhoods $858,000, Little Mountain $920,000, Eastern Hillsides $985,000, Yarrow $1,047,000, and Ryder Lake $1,239,000. Right, property crime severity per 1,000 residents with approximate 95% intervals: Chilliwack Proper 1,036 and Sardis 830 are highest; the others are between 156 and 382, except Ryder Lake at 597 from four reports, with a very wide interval. Little Mountain had no reports, so no rate is drawn for it."
 draft: false
 ---
 
@@ -30,13 +30,13 @@ I have no good source of current home prices by neighbourhood. Listings cover on
 
 ## Home values by neighbourhood
 
-![](fig-home-values.png){fig-alt="Two panels for neighbourhoods of Chilliwack with 1,000 or more residents, ordered by typical 2021 home value. Left, typical home value: Chilliwack Proper $521,000, Sardis $641,000, Vedder $701,000, Promontory $781,000, Chilliwack Mountain and Fairfield $850,000, the area outside the named neighbourhoods $858,000, Little Mountain $920,000, Eastern Hillsides $985,000, Yarrow $1,047,000, and Ryder Lake $1,239,000. Right, property crime severity per 1,000 residents with approximate 95% intervals: Chilliwack Proper 1,036 and Sardis 830 are highest; the others are between 0 and 382, except Ryder Lake at 597 with a very wide interval."}
+![](fig-home-values.png){fig-alt="Two panels for neighbourhoods of Chilliwack with 1,000 or more residents, ordered by typical 2021 home value. Left, typical home value: Chilliwack Proper $521,000, Sardis $641,000, Vedder $701,000, Promontory $781,000, Chilliwack Mountain and Fairfield $850,000, the area outside the named neighbourhoods $858,000, Little Mountain $920,000, Eastern Hillsides $985,000, Yarrow $1,047,000, and Ryder Lake $1,239,000. Right, property crime severity per 1,000 residents with approximate 95% intervals: Chilliwack Proper 1,036 and Sardis 830 are highest; the others are between 156 and 382, except Ryder Lake at 597 from four reports, with a very wide interval. Little Mountain had no reports, so no rate is drawn for it."}
 
 | Neighbourhood | Typical home value, 2021 | Households renting | Severity per 1,000 residents |
 |---|---|---|---|
 | Chilliwack Proper | $521,000 | 43% | 1,036 |
 | Sardis | $641,000 | 12% | 830 |
-| Ryder Lake | $1,239,000 | 18% | 597 (very uncertain) |
+| Ryder Lake | $1,239,000 | 18% | 597 (four reports; very uncertain) |
 | Eastern Hillsides | $985,000 | 13% | 382 |
 | Chilliwack Mountain | $850,000 | 7% | 354 |
 | Fairfield | $850,000 | 18% | 337 |
@@ -44,7 +44,7 @@ I have no good source of current home prices by neighbourhood. Listings cover on
 | Vedder | $701,000 | 23% | 308 |
 | Yarrow | $1,047,000 | 11% | 160 |
 | Promontory | $781,000 | 17% | 156 |
-| Little Mountain | $920,000 | 14% | 0 |
+| Little Mountain | $920,000 | 14% | 0 (no reports) |
 
 : Home values and renting from the 2021 census, with property crime severity from the City's map, for neighbourhoods with 1,000 or more residents [3, 4, 6]. The typical home value is the average of the census areas' median values, weighted by owner households. {#tbl-homes}
 
