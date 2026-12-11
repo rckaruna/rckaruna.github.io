@@ -57,12 +57,16 @@ h1{font-size:18px;margin:0 0 2px}
 .info .grid div span{color:var(--muted)}
 details{margin-top:12px}
 summary{cursor:pointer;color:var(--accent);font-size:13px}
-table.list{border-collapse:collapse;width:100%;font-size:12.5px;margin-top:6px;background:var(--card)}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-top:6px}
+table.list{border-collapse:collapse;width:100%;font-size:12.5px;background:var(--card)}
 table.list th,table.list td{border-bottom:1px solid var(--rule);padding:5px 8px;text-align:right;font-variant-numeric:tabular-nums}
 table.list th:first-child,table.list td:first-child{text-align:left}
-table.list th{background:#e8ebe5;font-weight:600}
+table.list th{background:#e8ebe5;font-weight:600;vertical-align:bottom}
+table.list th .u{font-weight:400}
+.tnote{color:var(--muted);font-size:12px;margin:4px 0 0}
 .note{color:var(--muted);font-size:12px;margin-top:10px}
-@media (max-width:600px){.controls button{padding:6px 10px;font-size:12.5px}.nb-label span{font-size:10px}}
+@media (max-width:600px){.controls button{padding:6px 10px;font-size:12.5px}.nb-label span{font-size:10px}
+  table.list{font-size:11px} table.list th,table.list td{padding:5px 3px} table.list th .u{display:block} table.list th .c{display:none}}
 </style>
 </head>
 <body>
@@ -81,7 +85,9 @@ table.list th{background:#e8ebe5;font-weight:600}
 <div class="info" id="info" aria-live="polite"><span class="muted">Hover over or tap a neighbourhood to see its numbers here.</span></div>
 <details id="tbl">
   <summary>Show the numbers as a table</summary>
-  <table class="list" id="list"></table>
+  <p class="tnote" id="swipe" hidden>Swipe the table sideways to see every column.</p>
+  <div class="tablewrap"><table class="list" id="list"></table></div>
+  <p class="tnote">* Fewer than 10 reports: very uncertain. n/a: rate not calculated (fewer than 1,000 residents) or value not published.</p>
 </details>
 <p class="note">Severity weights each report by its Crime Severity Index weight: break-in 187, vehicle theft 83, bicycle theft 36, theft from a vehicle 33. Intervals are approximate 95% intervals for chance variation. Rates are not calculated for areas with fewer than 1,000 residents in 2021, and areas with fewer than 10 reports are not shaded. Home values are owners' estimates from the 2021 census. The map shows neighbourhood totals only: the City randomizes report locations for privacy and advises against relying on its data for comparisons, and no individual report is shown here. Sources: City of Chilliwack crime map and map service; Statistics Canada, 2021 Census Profile. Analysis by Ruwan C. Karunanayaka, rckaruna.ca.</p>
 </div>
@@ -125,7 +131,8 @@ const layer = L.geoJSON(DATA.neighbourhoods,{style:styleFor,onEachFeature:(f,l)=
 map.getPanes().overlayPane.querySelector("svg").insertAdjacentHTML("afterbegin",'<defs><pattern id="nodata" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(45)"><rect width="6" height="6" fill="#eceee9"/><line x1="0" y1="0" x2="0" y2="6" stroke="#b6bcb3" stroke-width="2"/></pattern></defs>');
 layer.setStyle(styleFor);
 let touched=false; map.on("zoomstart dragstart",()=>{touched=true;});
-window.addEventListener("resize",()=>{map.invalidateSize(); if(!touched) map.fitBounds(BOUNDS,{padding:[10,10]}); postHeight();});
+function swipeHint(){ const tw=document.querySelector(".tablewrap"); document.getElementById("swipe").hidden = !document.getElementById("tbl").open || tw.scrollWidth <= tw.clientWidth+1; }
+window.addEventListener("resize",()=>{map.invalidateSize(); if(!touched) map.fitBounds(BOUNDS,{padding:[10,10]}); swipeHint(); postHeight();});
 const zone = L.geoJSON(DATA.zone,{pane:"zonePane",interactive:false,style:{color:css("--zone"),weight:1.8,opacity:.95,fillColor:css("--zone"),fillOpacity:.06,dashArray:"4 3"}});
 // Labels, largest population first. Each area comes with a few interior points; a label takes the first
 // point where it overlaps no label already placed and no map control, and is hidden at this zoom if
@@ -187,16 +194,16 @@ function legend(){
 }
 function list(){
   const rows=DATA.neighbourhoods.features.map(f=>f.properties).sort((a,b)=>(val(b,current)??-1)-(val(a,current)??-1));
-  let h=`<tr><th>Neighbourhood</th><th>Residents</th><th>Reports</th><th>Severity per 1,000</th><th>Home value, 2021</th><th>Renting</th></tr>`;
+  let h=`<tr><th>Neighbourhood</th><th>Residents</th><th>Reports</th><th>Severity<span class="u"> per 1,000</span></th><th>Home value<span class="c">,</span><span class="u"> 2021</span></th><th>Renting</th></tr>`;
   for(const p of rows){h+=`<tr><td>${p.name}</td><td>${n(p.residents)}</td><td>${p.reports}</td><td>${rateOK(p)?n(Math.round(p.sev))+(shadeOK(p)?"":"*"):"n/a"}</td><td>${p.value?"$"+n(Math.round(p.value/1000))+"k":"n/a"}</td><td>${p.rent!==null&&p.rent!==undefined?Math.round(p.rent*100)+"%":"n/a"}</td></tr>`;}
-  document.getElementById("list").innerHTML=h+`<caption style="caption-side:bottom;text-align:left;color:var(--muted);padding-top:4px">* Fewer than 10 reports: very uncertain. n/a: rate not calculated (fewer than 1,000 residents) or value not published.</caption>`;
+  document.getElementById("list").innerHTML=h;
 }
 document.querySelectorAll(".controls button").forEach(b=>b.addEventListener("click",()=>{
   current=b.dataset.m; document.querySelectorAll(".controls button").forEach(x=>x.setAttribute("aria-pressed",x===b));
   layer.setStyle(styleFor); legend(); list();
 }));
 document.getElementById("zone").addEventListener("change",e=>{ e.target.checked?zone.addTo(map):map.removeLayer(zone); legend(); });
-document.getElementById("tbl").addEventListener("toggle",postHeight);
+document.getElementById("tbl").addEventListener("toggle",()=>{swipeHint(); postHeight();});
 legend(); list(); placeLabels();
 window.addEventListener("load",()=>{placeLabels(); postHeight();}); setTimeout(()=>{placeLabels(); postHeight();},300);
 </script>
