@@ -99,7 +99,12 @@ To weigh the reports by seriousness, I gave each one the index weight of its off
 An [interactive version of this map](interactive-map.html) shows each neighbourhood's numbers on hover or tap, and can switch between severity, reports per resident, 2021 home values, and renting. Like the figure, it shows neighbourhood totals only.
 
 ```{=html}
-<iframe src="interactive-map.html" title="Interactive map of property crime in Chilliwack by neighbourhood" width="100%" height="960" style="border:0;" loading="lazy"></iframe>
+<iframe id="chwk-map" src="interactive-map.html" title="Interactive map of property crime in Chilliwack by neighbourhood" width="100%" height="900" style="border:0;display:block;" scrolling="no" loading="lazy"></iframe>
+<script>
+window.addEventListener("message", function (e) {
+  if (e.data && e.data.chwkMapHeight) { document.getElementById("chwk-map").style.height = (e.data.chwkMapHeight + 4) + "px"; }
+});
+</script>
 ```
 
 | Neighbourhood | Residents, 2021 | Reports | Share of reports | Severity per 1,000 residents |
