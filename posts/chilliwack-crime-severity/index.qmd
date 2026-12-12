@@ -1,8 +1,9 @@
 ---
 title: "Highest crime severity in Canada? What Chilliwack's ranking can support, and where in the city the crime is"
-description: "Statistics Canada's Crime Severity Index put the Chilliwack metro area first among Canada's metro areas in 2024 and 2025. Chilliwack is among the highest-scoring metro areas, but first place is not firm: it is third over five years and third on violent crime, and Kamloops could as easily have ranked first. The City's own crime map shows break-ins and vehicle crime concentrated in Chilliwack Proper and Sardis, mostly near commercial land, with much lower rates in most other neighbourhoods."
+description: "Statistics Canada's Crime Severity Index put the Chilliwack metro area first among Canada's metro areas in 2024 and 2025. Chilliwack is among the highest-scoring metro areas, but first place is not firm: it is third over five years and third on violent crime, and ordinary year-to-year swings would put another metro area first about one time in three. The City's own crime map shows break-ins and vehicle crime concentrated in Chilliwack Proper and along the commercial corridor in Sardis, with much lower rates in most other neighbourhoods."
 author: "Ruwan C. Karunanayaka"
 date: "2026-12-10"
+date-modified: "2026-12-11"
 categories: [public data, public safety, measurement, methodology]
 image: fig-neighbourhood-map.png
 resources:
@@ -11,18 +12,21 @@ image-alt: "Map of the City of Chilliwack's neighbourhoods shaded by property cr
 draft: false
 ---
 
+*Revised December 11, 2026. The changes are listed [at the end](#revisions).*
+
 On July 22, Statistics Canada released police-reported crime statistics for 2025 [1]. The Chilliwack census metropolitan area had a Crime Severity Index of 134.3, the highest of any metro area in Canada for the second year in a row [2]. The national index was 75.0. Coverage the next day called Chilliwack's score "by far the highest" in Canada [3].
 
 I live in Chilliwack, and the ranking surprised me. Where I live, I feel safe. When I was interviewed about the ranking, that is what I said. One number for a metro area of 131,000 people cannot show where in that area the crime happens. So this post asks two questions. How firm is the ranking? And where in Chilliwack is the crime?
 
-Six things came out of the check.
+Seven things came out of the check.
 
 - Chilliwack ranked first in 2024 and 2025. Over the five years from 2021 to 2025 it ranks third, behind Red Deer and Kamloops. Its score was higher in 2023, when it ranked second, than in either year it ranked first.
 - It is first on the overall index, third on the violent crime index, and second on the non-violent index.
+- The ranking covers metro areas of 100,000 people or more, and nothing smaller. In British Columbia alone, 36 police jurisdictions had a higher index in 2025 than the Chilliwack RCMP's municipal unit.
 - Its lead over Kamloops is larger than chance would produce, but not larger than the ordinary swings in these scores from one year to the next. Allowing for those swings, Chilliwack comes out first about two times in three, and Kamloops about one time in four.
-- Child sexual abuse material and online luring add 15.9 points to Chilliwack's score, against 3.5 points to the national score. That is the largest single part of the gap between Chilliwack and Canada. Set those offences aside and Chilliwack still ranks first.
-- The City of Chilliwack's crime map covers break-ins and vehicle crime only. Weighted by severity, those reports are concentrated in Chilliwack Proper and Sardis. Neighbourhoods holding 58% of the city's residents had rates one-third or less of Chilliwack Proper's.
-- Much of that pattern follows land use. Reports cluster within a few hundred metres of land designated for commercial and mixed use, where shops, services, and parked cars are. That accounts for Sardis's rate and part of Chilliwack Proper's.
+- Child sexual abuse material and online luring add 15.9 points to Chilliwack's score, against 3.5 points to the national score. That is the largest single part of the gap between Chilliwack and Canada. These offences add about as much in Kamloops and Nanaimo, and far less in the high-scoring metro areas outside British Columbia. Set them aside and Chilliwack still has the highest score, but it comes out first in about two draws in five, down from two in three.
+- The City of Chilliwack's crime map covers break-ins and vehicle crime only. Weighted by severity, those reports are concentrated in Chilliwack Proper, which has 29% of the city's residents and 53% of the reports. Vedder, Promontory, Yarrow, and Fairfield, with one-third of the residents, had rates one-third or less of Chilliwack Proper's on every way of counting that I tried.
+- Much of that pattern follows land use. Reports cluster within a few hundred metres of land designated for commercial and mixed use, where shops, services, and parked cars are. Sardis's high rate comes mostly from reports in census areas along its commercial corridor, whose residents are counted outside Sardis. In Chilliwack Proper, land use accounts for part of the gap, and the downtown business improvement area, 6% of its land, had 22% of its reports.
 
 This post takes no position on policing, justice policy, or any party. It is about what the index and the City's map can support. A follow-up post looks at home values, renting, and homelessness [14].
 
@@ -50,9 +54,15 @@ Statistics Canada says in the release that the index is not meant to be read in 
 
 Chilliwack's index fell from 158.1 in 2023 to 139.2 in 2024 and 134.3 in 2025. Red Deer's and Kamloops' fell further, and Chilliwack moved from second to first. Over the five years from 2021 to 2025, Red Deer averaged 143.8, Kamloops 141.1, and Chilliwack 138.5.
 
+Statistics Canada revises the previous year's figures with each release, and @tbl-ranks uses the current ones. Chilliwack's index for 2023 was 156.2 when first published and is 158.1 now. Its index for 2024 was 141.7 when first published and is 139.2 now [15, 16]. Its rank in each year is the same on either figure. Revisions of two points are worth keeping in mind when ranks are separated by less.
+
 ![](fig-five-years.png){fig-alt="Line chart of the Crime Severity Index from 2021 to 2025 for Chilliwack, Kamloops, Red Deer, Thunder Bay, and Winnipeg, with Canada for reference. Red Deer is highest in 2021 at 174 and 2022 at 164, then falls to 114 in 2025. Kamloops is highest in 2023 at 165 and falls to 126 in 2025. Chilliwack peaks at 158 in 2023 and is highest in 2024 at 139 and 2025 at 134. Canada stays between 73 and 81."}
 
-The overall index combines violent and non-violent offences. On the violent crime index for 2025, Chilliwack is third (164.7), behind Thunder Bay (195.1) and Winnipeg (170.1). On the non-violent index it is second (123.2), behind Kamloops (126.2). It ranks first overall because it is high on both.
+The overall index combines violent and non-violent offences. On the violent crime index for 2025, Chilliwack is third (164.7), behind Thunder Bay (195.1) and Winnipeg (170.1). On the non-violent index it is second (123.2), behind Kamloops (126.2). It ranks first overall because it is high on both. Kamloops' overall index and its non-violent index both round to 126.2. That is a coincidence, not a misprint.
+
+The ranking covers census metropolitan areas only: areas of at least 100,000 people around an urban core. Chilliwack, Kamloops, Red Deer, Nanaimo, Fredericton, and Drummondville became metro areas with the 2021 census, and Statistics Canada first ranked them in its release for 2023 [15]. The ranks for 2021 and 2022 in @tbl-ranks come from the current table, which carries the new areas back to earlier years.
+
+Smaller places are not ranked. Statistics Canada publishes the index for 184 police jurisdictions in British Columbia for 2025 [6]. Thirty-six of them scored higher than the Chilliwack RCMP's municipal unit, 19 of them municipal and 17 rural. They include Prince George (193.8), Victoria (161.2), and Penticton (144.8), and smaller centres such as Quesnel (253.7), Williams Lake (220.4), and Port Alberni (206.0). Over the five years from 2021 to 2025, the Chilliwack municipal unit averaged 138.0, 18th of the 78 municipal units with an index in every year. An index for a small population swings widely from year to year, so these figures are no firmer than Chilliwack's. They do show that first among metro areas does not mean first in the province.
 
 ## How firm is first place?
 
@@ -78,7 +88,9 @@ The first of these needs a closer look. Police in the Chilliwack metro area reco
 
 These are serious offences, and they belong in the index. Statistics Canada cautions in the release that police counts of them understate how often they occur, that the yearly counts likely reflect the number of investigations rather than all identified cases, and that police services may lack the resources to investigate every case [1]. Nationally, the rate rose 54% in 2023, the same year Chilliwack's and Kamloops' counts jumped [1]. A change in the count can therefore reflect how many cases a detachment receives and can investigate, as well as how much offending there is.
 
-Setting these offences aside does not move Chilliwack from first. Without child sexual abuse material and luring, Chilliwack's 2025 index would be 118.4, followed by Red Deer at 113.0, Winnipeg at 111.5, Thunder Bay at 111.0, and Kamloops at 110.5.
+The pattern is not Chilliwack's alone. Among the ten highest-scoring metro areas, these offences add 10.8 to 15.9 points in the four in British Columbia (Chilliwack, Kamloops, Nanaimo, and Kelowna) and 0.9 to 6.3 points in the other six. Police recorded 146 incidents of child sexual abuse material per 100,000 people in Chilliwack, 141 in Kamloops, and 135 in Nanaimo, against 9 in Red Deer, 8 in Saskatoon, and 36 in Canada as a whole [7]. These tables cannot say whether that reflects more offending in British Columbia, more cases referred to its police, or a difference in how cases are counted. When counts of one heavily weighted offence differ more than tenfold between areas, the ranking depends a good deal on whatever lies behind the difference.
+
+Setting these offences aside does not move Chilliwack from first, but it changes how firm first place is. Without child sexual abuse material and luring, Chilliwack's 2025 index would be 118.4, followed by Red Deer at 113.0, Winnipeg at 111.5, Thunder Bay at 111.0, and Kamloops at 110.5. Kamloops moves from second to fifth, and Nanaimo from seventh to eleventh. Chilliwack's lead over the next area falls from 8.1 points to 5.4, and the top five sit within 8 points of one another. Repeating the draws of the previous section on these figures, Chilliwack comes out first in 41% of draws, Red Deer in 18%, Thunder Bay in 13%, and Kamloops in 12%. Chilliwack is in the top three in 76% of draws.
 
 ## Where in Chilliwack
 
@@ -88,18 +100,18 @@ The City attaches terms to the map, and they shape what follows. The data are pr
 
 I have kept to those terms as closely as a summary can:
 
-- I report totals for the City's 14 named neighbourhoods and for the area outside them, and nothing smaller. No address, block, or file number appears here or in my files.
+- I report totals for the City's 14 named neighbourhoods, for the area outside them, for the downtown business improvement area, and for groups of census areas. I report nothing for any single census area, block, or address. No address, block, or file number appears here or in my files.
 - I do not compare these counts with Statistics Canada's figures, or with any earlier period, and readers should not either. The City's map covers the City of Chilliwack only, a smaller area than the metro area that Statistics Canada ranks.
 - The comparisons I make are between parts of the city over the same six months. The City's terms advise against any comparison, so these should be read as a description of six months of preliminary reports, not as settled rates.
 
-To weigh the reports by seriousness, I gave each one the index weight of its offence: 187 for a break-in, 83 for a vehicle theft, 36 for a bicycle theft, and 33 for a theft from a vehicle. The weights change the picture. Break-ins are 29% of the reports but 63% of the weighted total. Thefts from vehicles are 44% of the reports but 17% of the weighted total. I then divided by the number of residents in each neighbourhood, using the City's layer of 2021 census areas [10]. Its 147 census areas hold 98,161 residents.
+To weigh the reports by seriousness, I gave each one the index weight of its offence: 187 for a break-in, 83 for a vehicle theft, 36 for a bicycle theft, and 33 for a theft from a vehicle. The weights change the picture. Break-ins are 29% of the reports but 63% of the weighted total. Thefts from vehicles are 44% of the reports but 17% of the weighted total. I then divided by the number of residents in each neighbourhood, using the City's layer of 2021 census areas [10]. Its 147 census areas hold 98,161 residents. That is 4,958 more than the 93,203 that the 2021 census counted in the City of Chilliwack [17]. The layer takes in 17 census areas where the City's land-use plan designates less than half the land, and most of them appear to be First Nations reserve land, which the census counts separately from the City. Those 17 areas hold 5,622 residents and 11 of the reports. I count them with the area outside the named neighbourhoods.
 
 ![](fig-neighbourhood-map.png){fig-alt="Map of the City of Chilliwack's neighbourhoods shaded by property crime severity per 1,000 residents from June to November 2026. Chilliwack Proper at 1,036 and Sardis at 830 are shaded darkest. Vedder at 308, Promontory at 156, Yarrow at 160, Fairfield at 337, Eastern Hillsides at 382, Chilliwack Mountain at 354, and the area outside the named neighbourhoods at 330 are shaded light. Ryder Lake, Village West, Rosedale, Cattermole, Greendale, and Little Mountain are hatched and labelled with their number of reports because they have fewer than 1,000 residents or fewer than 10 reports."}
 
-An [interactive version of this map](interactive-map.html) shows each neighbourhood's numbers on hover or tap, and can switch between severity, reports per resident, 2021 home values, and renting. Like the figure, it shows neighbourhood totals only.
+An [interactive version of this map](interactive-map.html) shows each neighbourhood's numbers on hover or tap, with a ranked chart and a table below it. It can switch between severity, reports per resident, 2021 home values, apartments, and renting, and it can outline the land within 250 metres of commercial land and the downtown business improvement area. Like the figure, it shows totals only, and no individual report.
 
 ```{=html}
-<iframe id="chwk-map" src="interactive-map.html?v=2" title="Interactive map of property crime in Chilliwack by neighbourhood" width="100%" height="900" style="border:0;display:block;" scrolling="no" loading="lazy"></iframe>
+<iframe id="chwk-map" src="interactive-map.html?v=3" title="Interactive map of property crime in Chilliwack by neighbourhood" width="100%" height="900" style="border:0;display:block;" scrolling="no" loading="lazy"></iframe>
 <script>
 window.addEventListener("message", function (e) {
   if (e.data && e.data.chwkMapHeight) { document.getElementById("chwk-map").style.height = (e.data.chwkMapHeight + 4) + "px"; }
@@ -125,7 +137,7 @@ window.addEventListener("message", function (e) {
 
 : Property crime reports on the City of Chilliwack's crime map, June to November 2026, by neighbourhood [8, 9, 10]. Severity per 1,000 residents is not calculated where fewer than 1,000 people lived in 2021. {#tbl-neighbourhoods}
 
-Chilliwack Proper, which includes downtown, has 29% of the residents and 53% of the reports. Sardis has the second-highest rate. Across Vedder, Promontory, Yarrow, Fairfield, Little Mountain, and the mostly rural area outside the named neighbourhoods, which together hold 58% of the residents, the weighted rate was one-third or less of Chilliwack Proper's. In Promontory and Yarrow it was about 15% of Chilliwack Proper's. The reports are concentrated in smaller areas too: the 15 census areas with the most reports, one-tenth of the total, had 41% of the reports, and 29 census areas had none.
+Chilliwack Proper, which includes downtown, has 29% of the residents and 53% of the reports. Sardis has the second-highest rate, for a reason taken up in the next section. Across Vedder, Promontory, Yarrow, Fairfield, Little Mountain, and the mostly rural area outside the named neighbourhoods, which together hold 58% of the residents, the weighted rate was one-third or less of Chilliwack Proper's. In Promontory and Yarrow it was about 15% of Chilliwack Proper's. The reports are concentrated in smaller areas too: the 15 census areas with the most reports, one-tenth of the total, had 41% of the reports, and 29 census areas had none.
 
 Per-resident rates can overstate what residents face in an area with shops, offices, and a downtown, because many of the vehicles and buildings there are not residents'. Chilliwack Proper had 34 of the city's 73 commercial break-ins, and Village West, with 102 residents in 2021, had 27 reports, 11 of them commercial break-ins. Residential break-ins, where a rate per resident makes the most sense, show the same pattern. The map has 58 of them in six months, 33 in Chilliwack Proper. That is one for every 860 residents in Chilliwack Proper, and one for every 2,800 residents in the rest of the city.
 
@@ -133,13 +145,41 @@ The counts are small, and some of the differences between neighbourhoods are wit
 
 ![](fig-neighbourhood-rates.png){#fig-rates fig-alt="Dot plot of severity points per 1,000 residents by neighbourhood from June to November 2026, with approximate 95% intervals. Chilliwack Proper 1,036 from 349 reports, interval about 900 to 1,180. Sardis 830 from 65 reports, about 570 to 1,090. Ryder Lake 597 from 4 reports, from near zero to about 1,180. Eastern Hillsides 382 from 14 reports. Chilliwack Mountain 354 from 10 reports. Fairfield 337 from 13 reports. Outside the named neighbourhoods 330 from 66 reports. Vedder 308 from 62 reports. Yarrow 160 from 10 reports. Promontory 156 from 25 reports."}
 
-So for break-ins and vehicle crime, Chilliwack is not one place. Over these six months, most of the city's residents lived in neighbourhoods where the weighted rate was a fraction of Chilliwack Proper's.
+A severity figure is easier to picture as break-in equivalents. Dividing by 187, the weight of one break-in, Chilliwack Proper's 1,036 is the weight of 5.5 break-ins per 1,000 residents over the six months. Sardis's figure is 4.4, Vedder's 1.6, and Promontory's 0.8. For the city as a whole it is 3.1.
+
+### How much the rates depend on where residents are counted
+
+The City publishes residents by census area, and census areas do not follow neighbourhood boundaries. To get residents for a neighbourhood, I placed each census area in the neighbourhood that contains a point inside it. That is one reasonable choice among several, so I recalculated the rates two other ways. The second spreads each census area's residents evenly over its land and counts the part inside each neighbourhood. The third treats reports the way the first treats residents: each report goes with the census area that contains it, and so to that census area's neighbourhood.
+
+| Neighbourhood | As published | Residents spread evenly | Reports and residents by census area |
+|---|---|---|---|
+| Chilliwack Proper | 1,036 | 1,041 | 1,010 |
+| Sardis | 830 | 777 | 277 |
+| Eastern Hillsides | 382 | 504 | Not shown |
+| Chilliwack Mountain | 354 | 592 | Not shown |
+| Fairfield | 337 | 328 | 301 |
+| Outside the named neighbourhoods | 330 | 319 | 477 |
+| Vedder | 308 | 303 | 313 |
+| Yarrow | 160 | 172 | 140 |
+| Promontory | 156 | 193 | 169 |
+
+: Severity per 1,000 residents on three ways of matching residents and reports to neighbourhoods, for neighbourhoods with 1,000 or more residents and 10 or more reports. The third figure is not shown where fewer than three census areas are placed in the neighbourhood, because it would describe one or two census areas. {#tbl-three-ways}
+
+Chilliwack Proper and Vedder move by 3% or less, and Fairfield and Yarrow by 13% or less. Chilliwack Proper is highest on all three ways, and Vedder, Promontory, Yarrow, and Fairfield, which hold one-third of the city's residents, are at one-third of its rate or less on all three. Three results do depend on the choice.
+
+- **Sardis** falls from 830 to 277 on the third way. The next section explains why.
+- **The hillside neighbourhoods** have large census areas that cross their boundaries, so their resident counts differ a good deal between the first two ways: Eastern Hillsides' from 3,356 to 2,540, Chilliwack Mountain's from 1,801 to 1,077, and Ryder Lake's from 1,252 to 3,429. Their rates should be read as approximate.
+- **The 58% figure** above includes the area outside the named neighbourhoods, which holds 24% of the residents. That area is at one-third of Chilliwack Proper's rate or less on the first two ways and above it on the third, which gives it the reports of census areas that straddle a neighbourhood boundary, including 41 of Sardis's. On the three ways, the share of residents in neighbourhoods at one-third or less is 58%, 60%, and 39%.
+
+Residents counted by dissemination block, the smallest census unit, would settle most of this. I have not done that here.
+
+So for break-ins and vehicle crime, Chilliwack is not one place. Over these six months, on each of the three ways of counting, more than 60% of the city's residents lived in neighbourhoods where the weighted rate was less than half of Chilliwack Proper's.
 
 ## Why Chilliwack Proper and Sardis?
 
 Chilliwack Proper and Sardis hold most of the city's commercial land and bus stops. In the City's 2050 land-use plan, I took the land designated commercial, mixed use, mixed-use core (downtown), or mixed employment [12]. Chilliwack Proper has 108 hectares of it and Sardis 60. Village West, with few residents, has 34, and Vedder 16. Most other neighbourhoods have little or none. Of the 269 bus stops in the City's layer, 107 are in Chilliwack Proper and 50 in Sardis [12].
 
-Only 3% of the reports fall inside any area that the land-use plan designates, which suggests that the map places reports on streets. So I measured distance instead. Land within 250 metres of commercial or mixed-use land makes up 6% of the city's area and holds 26% of its residents. It had 57% of the reports and 60% of the weighted total. Per resident, that is about 3.8 times the rate in the rest of the city.
+Only 3% of the reports fall inside land that the plan designates for any use, residential or commercial. The rest sit on land the plan leaves undesignated, such as road allowances, which suggests that the map places reports on streets. So I measured distance instead. Land within 250 metres of commercial or mixed-use land makes up 6% of the city's area and holds 26% of its residents. It had 57% of the reports and 60% of the weighted total. Per resident, that is about 3.8 times the rate in the rest of the city.
 
 Some of this is expected. Most commercial break-ins (77%) and thefts from vehicles (54%) were within 250 metres of commercial land, where the businesses and parked cars are. Residential break-ins show the same pattern: 53% of them were within that distance, a rate per resident about 3.3 times the rate in the rest of the city. The choice of 250 metres does not drive the result. Within 100 metres, the rate per resident is 5.1 times the rate elsewhere, and within 500 metres, 3.0 times.
 
@@ -147,11 +187,34 @@ Researchers have long found that property crime gathers where many people and mu
 
 Does land use explain the two neighbourhoods? To check, I compared census areas that have similar numbers of residents and similar amounts of commercial and mixed-use land in and near them, using a negative binomial regression of each census area's count of reports.
 
-- **Sardis does not stand out** once reports are compared census area by census area. Of its reports, 69% were within 250 metres of commercial or mixed-use land. Its census areas have no more reports than areas elsewhere with similar numbers of residents, with or without allowing for land use (rate ratios 0.84 and 0.56, with 95% intervals of 0.39 to 1.84 and 0.30 to 1.06). Its high rate per resident reflects reports near its shopping areas.
+- **Sardis's rate comes from its commercial corridor.** Of the 65 reports inside Sardis's boundary, 41 are in five census areas that straddle the boundary along the corridor and hold 34 hectares of commercial and mixed-use land. Less than half of each lies in Sardis, and each is placed with the area outside the named neighbourhoods. Their 3,885 residents are therefore counted outside Sardis, while their reports on the Sardis side are counted inside. The other 24 reports are in the eight census areas placed in Sardis, which hold all 5,993 of the residents counted there. That is 4.0 reports per 1,000 residents, about the same as Vedder's 3.9. Of Sardis's reports, 69% were within 250 metres of commercial or mixed-use land, and 40 of the 65 were thefts from vehicles or of bicycles. In the regression, Sardis's census areas have no more reports than areas elsewhere with similar numbers of residents, before allowing for land use or after (rate ratios 0.84 and 0.56, with 95% intervals of 0.39 to 1.84 and 0.30 to 1.06). So the 830 in @tbl-neighbourhoods overstates what Sardis's residents faced. It describes a shopping corridor more than a residential neighbourhood.
 - **For Chilliwack Proper, land use explains part of the gap.** Of its reports, 76% were within 250 metres of commercial or mixed-use land. Before allowing for land use, its census areas had about 2.3 times as many reports as areas elsewhere with the same number of residents (95% interval 1.6 to 3.3). After, they still had about 1.8 times as many (1.4 to 2.5).
 - **Bus stops add nothing** once commercial land is counted (rate ratio 1.02 per stop, 0.96 to 1.10).
+- **The result does not rest on where each census area is placed.** Counting each census area by the share of its land in each neighbourhood, instead of placing it wholly in one, gives Sardis 1.31 (0.53 to 3.21) before land use and 0.57 (0.28 to 1.14) after, and Chilliwack Proper 2.4 (1.7 to 3.5) before and 1.9 (1.4 to 2.6) after.
 
-What makes up the rest of Chilliwack Proper's gap, the City's layers cannot say. The follow-up post adds home values and renting from the census [14]. The census-area comparison also has a weakness of its own: a report placed on a street that forms the boundary between two census areas can be counted on either side. That adds noise to the census-area comparison. The distance comparison is less affected.
+What makes up the rest of Chilliwack Proper's gap, the City's layers cannot say. The follow-up post adds home values, renting, and apartments from the census [14]. The census-area comparison also has a weakness of its own: a report placed on a street that forms the boundary between two census areas can be counted on either side. That adds noise to the census-area comparison. The distance comparison is less affected.
+
+### Downtown
+
+Chilliwack Proper is large: 28,287 residents on about 1,080 hectares. The City publishes the boundary of the downtown business improvement area [12], which covers 68 hectares inside Chilliwack Proper, 6% of its land. That area had 78 of Chilliwack Proper's 349 reports, or 22%, and 12% of the city's: 26 break-ins, 12 of them commercial, 4 vehicle thefts, and 48 thefts from vehicles or of bicycles. The icons are moved at random, so a report near the boundary can fall on either side of it. Counting reports inside the area or within 50 metres of it gives 109.
+
+I have not calculated a rate per resident for downtown. Few people live there, and most of the property at risk is not theirs. For commercial break-ins, the amount of business land is a better denominator. @tbl-business-land divides commercial break-ins by the hectares designated commercial, mixed use, or industrial.
+
+| Area | Commercial break-ins | Business land, hectares | Break-ins per hectare (95% interval) |
+|---|---|---|---|
+| Vedder | 8 | 16 | 0.49 (0.21 to 0.97) |
+| Downtown business improvement area | 12 | 34 | 0.35 (0.18 to 0.61) |
+| Rest of Chilliwack Proper | 22 | 90 | 0.24 (0.15 to 0.37) |
+| Outside the named neighbourhoods | 11 | 92 | 0.12 (0.06 to 0.21) |
+| Sardis | 6 | 60 | 0.10 (0.04 to 0.22) |
+| Village West | 11 | 209 | 0.05 (0.03 to 0.09) |
+| City of Chilliwack | 73 | 654 | 0.11 (0.09 to 0.14) |
+
+: Commercial break-ins from June to November 2026 per hectare of land designated commercial, mixed use, or industrial [9, 12]. Areas with fewer than five commercial break-ins are not shown. {#tbl-business-land}
+
+Downtown's figure is about three times the city's. Vedder's is higher still, but it rests on 8 break-ins and 16 hectares, and its interval is wide. Downtown's is higher than the rest of Chilliwack Proper's, though their intervals overlap. Sardis's is close to the city's, and Village West's, where most of the business land is industrial, is the lowest in the table.
+
+Hectares are a rough stand-in. A hectare downtown holds many more businesses than a hectare of industrial land, so the right denominator is the number of business premises, which the City's layers do not give. In the regression above, the four census areas that contain part of the downtown core had about 1.8 times as many reports as otherwise similar census areas, with a wide interval (0.9 to 3.3).
 
 ## What the City's map does not show
 
@@ -159,20 +222,21 @@ The map answers a narrower question than the index.
 
 - **It has no violent crime.** Nor does it have shoplifting, fraud, mischief, drug offences, or offences committed online. The offences it covers, break-ins and thefts of and from vehicles, add about 21 of Chilliwack's 134.3 points, about one-sixth of the index [7]. (Bicycle thefts are counted with other thefts of $5,000 or less in Statistics Canada's tables and cannot be separated out.) The map can show where break-ins and vehicle crime were reported. It cannot show where the index as a whole comes from.
 - **It covers six months.** Summer and fall may not be typical of the year. The map held only these six months when I downloaded it, so a longer series cannot be built from it after the fact.
-- **The locations are approximate.** Reports are placed on streets, and the icons are moved at random for privacy. A report near a neighbourhood boundary can fall on the wrong side of it. Totals over whole neighbourhoods are much less affected than counts by block, which is one reason I report nothing smaller.
+- **The locations are approximate.** Reports are placed on streets, and the icons are moved at random for privacy. A report near a neighbourhood boundary can fall on the wrong side of it. Totals over whole neighbourhoods are much less affected than counts by block, which is one reason I report nothing for a single block or census area. The downtown total is the most exposed: 78 reports lie inside its boundary, and 109 inside it or within 50 metres.
 - **The reports are preliminary.** They are not charges or convictions, and some may later be reclassified or found unfounded.
 - **The populations are from 2021.** Chilliwack has grown since, and growth has not been even across neighbourhoods. Rates in fast-growing areas are likely overstated a little.
 
 ## What would help
 
 1. **Statistics Canada** could publish the current weights with each release, so that anyone can see what drives an index without recovering the weights. It could also publish, with the ranking of metro areas, a note on how much each area's index moves from year to year, so that close ranks are not read as firm.
-2. **Reports of the ranking** could give the violent and non-violent indexes and the five-year picture alongside the one-year rank.
+2. **Reports of the ranking** could give the violent and non-violent indexes and the five-year picture alongside the one-year rank, and could say that the ranking covers metro areas only.
 3. **The City and the Chilliwack RCMP** could publish neighbourhood totals for all offence types, including violent offences, every quarter, with an archive. Totals at that level protect privacy better than a map of points, and an archive would allow a series over time.
-4. **The City** could publish census population by neighbourhood with its map, so that rates per resident do not have to be assembled from census areas.
+4. **The City** could publish census population by neighbourhood with its map, so that rates per resident do not have to be assembled from census areas. The Sardis figures above show how much that assembly can matter.
+5. **A count of business premises by area**, from the City's business licences or the business improvement association, would let commercial break-ins be reported per business.
 
 ## How I checked this
 
-**Statistics Canada data.** On December 10, 2026, I downloaded tables 35-10-0026-01 (the index by metro area), 35-10-0063-01 (the index by police service in British Columbia), and 35-10-0177-01 (incidents by offence) [4, 6, 7]. The 2025 values for Canada and all 41 areas match the table in the release [2].
+**Statistics Canada data.** On December 10, 2026, I downloaded tables 35-10-0026-01 (the index by metro area), 35-10-0063-01 (the index by police service in British Columbia), and 35-10-0177-01 (incidents by offence) [4, 6, 7]. The 2025 values for Canada and all 41 areas match the table in the release [2]. On December 11, I read the first-published figures for 2023 and 2024 in the releases of July 2024 and July 2025 [15, 16].
 
 **Recovered weights.** For each area and year, the index times the population, divided by 100, equals a weighted sum of the offence counts. I fitted that sum by non-negative least squares across 1,339 area-years from 1998 to 2025 and 270 offence codes. The fitted weights reproduce the published index within 0.5% for a typical area and year, and within 1.8% for 95% of them. One set of weights fits the early years as well as the recent ones, which suggests that the published series is calculated with the current weights throughout. Weights for rare offences are poorly determined, but rare offences add little to any area's index. To see how firm the weights for common offences are, I refitted them 56 times, leaving out one area each time. The weights of the four offences on the City's map moved by no more than 6%. Those of robbery, fraud, mischief, and murder moved by no more than 5%, level 1 assault by up to 10%, and luring a child by computer, a less common offence, by up to 19%. None of the conclusions here depends on differences of that size. Scaled so that a break-in counts 187, the recovered weights for common offences are close to the examples Statistics Canada published in 2009 [11]. Weights are updated over time, so they should not match exactly.
 
@@ -197,13 +261,30 @@ The map answers a narrower question than the index.
 
 **Chance.** I drew every offence count for every metro area from a Poisson distribution with mean equal to the 2025 count, 20,000 times, and recalculated each index and the ranks.
 
-**Year-to-year swings.** I fitted the logarithm of each metro area's index from 2016 to 2025 with an intercept and a linear trend for each area and an effect for each year common to all areas. The standard deviation of what is left over is 0.079 for metro areas under 300,000 people and 0.060 for larger ones. In each of 20,000 draws, I multiplied each area's 2025 index by a random factor with that spread and recalculated the ranks.
+**Year-to-year swings.** I fitted the logarithm of each metro area's index from 2016 to 2025 with an intercept and a linear trend for each area and an effect for each year common to all areas. The standard deviation of what is left over is 0.079 for metro areas under 300,000 people and 0.060 for larger ones. In each of 20,000 draws, I multiplied each area's 2025 index by a random factor with that spread and recalculated the ranks. The draws without child sexual abuse material and luring use the same spreads on each area's index without those offences.
 
-**The City's map.** I downloaded the crime layer, the neighbourhood boundaries, and the 2021 census areas with their populations from the City's public map service [9, 10]. Each report is assigned to the neighbourhood that contains its displayed location. Each census area is assigned to the neighbourhood that contains a point inside it. Intervals for counts are exact Poisson intervals. Intervals for weighted totals use a normal approximation with variance equal to the sum of the squared weights. My files hold the offence type and the neighbourhood of each report, and no address, block, or file number. The interactive map is drawn with Leaflet from the same neighbourhood totals; it holds no report locations, and its roads are unnamed lines from the City's road layer.
+**The City's map.** I downloaded the crime layer, the neighbourhood boundaries, and the 2021 census areas with their populations from the City's public map service [9, 10]. Each report is assigned to the neighbourhood that contains its displayed location. Each census area is assigned to the neighbourhood that contains a point inside it. The section on counting residents repeats the rates with each census area's residents spread evenly over its land, and with reports assigned through their census areas. Intervals for counts are exact Poisson intervals. Intervals for weighted totals use a normal approximation with variance equal to the sum of the squared weights. My files hold the offence type and the neighbourhood of each report, and no address, block, or file number. The interactive map is drawn with Leaflet from the same neighbourhood totals; it holds no report locations, and its roads are unnamed lines from the City's road layer. Its downtown outline is the City's boundary, and its downtown totals are the ones in the text.
 
-**Land use.** From the same map service, I downloaded the 2050 land-use plan, the bus stops, and the business improvement areas [12]. Distances are in metres in UTM zone 10. For each buffer, residents inside it are estimated by assuming that each census area's residents are spread evenly over its land. The census-area comparison is a negative binomial regression of each area's count of reports on the logarithm of its residents plus one, its hectares of commercial and mixed-use land, the hectares of such land within 250 metres of it, its bus stops, whether it contains part of the downtown core, and whether it lies in Chilliwack Proper or Sardis. Residential break-ins (57 in census areas) are too few for this model, so for them I report only the distance comparison. I report no count for any single census area.
+**Land use.** From the same map service, I downloaded the 2050 land-use plan, the bus stops, and the business improvement areas [12]. Distances are in metres in UTM zone 10. For each buffer, residents inside it are estimated by assuming that each census area's residents are spread evenly over its land. The census-area comparison is a negative binomial regression of each area's count of reports on the logarithm of its residents plus one, its hectares of commercial and mixed-use land, the hectares of such land within 250 metres of it, its bus stops, whether it contains part of the downtown core, and whether it lies in Chilliwack Proper or Sardis. Residential break-ins (57 in census areas) are too few for this model, so for them I report only the distance comparison. I report no count for any single census area. The check by share of land replaces the two neighbourhood indicators with the share of each census area's land that lies in Chilliwack Proper and in Sardis.
+
+**Downtown and business land.** A report is counted in the downtown business improvement area if its displayed location lies inside the City's boundary for it [12], the same test used for neighbourhoods. Business land is land designated commercial, mixed use, mixed-use core, mixed employment, or industrial. The intervals in @tbl-business-land are exact Poisson intervals for the count of break-ins, divided by the hectares.
+
+**Rounding.** Differences, shares, and averages are calculated from unrounded figures and then rounded, so they can differ in the last digit from what the rounded figures in the text would give. Theft, for example, adds 18.8 points in Chilliwack and 12.4 in Canada, and 6.5 to the gap.
+
+**The revision of December 11.** The added calculations were run with a second set of scripts that redo the area, distance, and regression arithmetic independently of the software used on December 10. Before relying on them, I confirmed that they reproduce the earlier results: residents and reports for all 15 areas exactly, and every rate ratio and interval in the two regressions to within 0.004.
 
 The data are from Statistics Canada and the City of Chilliwack. The inferences are mine. The scripts behind every number in this post are available on request. If you find an error, please [tell me](mailto:consulting@rckaruna.ca).
+
+## Revisions
+
+**December 11, 2026.** I rechecked this post against its sources and extended it. I found no wrong number in the first version. These are the changes.
+
+- **Corrected.** The post's summary said that Kamloops "could as easily have ranked first." The draws put Chilliwack first about two times in three and Kamloops about one time in four. The summary now says that another metro area comes out first about one time in three.
+- **Corrected.** The paragraph on Sardis gave its two rate ratios in the wrong order, and did not explain why Sardis's rate per resident is high while its census areas are unremarkable. It now does both.
+- **Clarified.** The 3% of reports inside designated land refers to land designated for any use.
+- **Added.** The first-published figures for 2023 and 2024, when Chilliwack entered the ranking, the index for police jurisdictions in British Columbia, child sexual abuse material and luring in the other high-scoring metro areas with the draws repeated without them, neighbourhood rates on three ways of counting residents, the downtown business improvement area, and commercial break-ins per hectare of business land.
+- **Changed.** The first version said that I would report nothing smaller than a neighbourhood. I now also report totals for the downtown business improvement area, whose boundary the City publishes, and I say plainly that some figures are for groups of census areas. I report nothing for any single census area, block, or address.
+- **The interactive map** now has a ranked chart with intervals, a list of neighbourhoods, apartments as a measure, a second estimate of each neighbourhood's residents, and the downtown outline and totals.
 
 ## References
 
@@ -220,4 +301,7 @@ The data are from Statistics Canada and the City of Chilliwack. The inferences a
 11. Statistics Canada. [*Measuring Crime in Canada: Introducing the Crime Severity Index and Improvements to the Uniform Crime Reporting Survey*](https://www150.statcan.gc.ca/n1/pub/85-004-x/85-004-x2009001-eng.htm). Catalogue no. 85-004-X, 2009.
 12. City of Chilliwack. Public map service, [2050 Official Community Plan land use](https://mapping.chilliwack.com/ArcGIS/rest/services/External/Dynamic_OCP2050/MapServer/3), [bus stops](https://mapping.chilliwack.com/ArcGIS/rest/services/External/Dynamic_Bus/MapServer/0), and [business improvement areas](https://mapping.chilliwack.com/ArcGIS/rest/services/External/Dynamic_Property/MapServer/23). Downloaded December 10, 2026.
 13. Brantingham, P., and Brantingham, P. (1995). [Criminality of place: Crime generators and crime attractors](https://doi.org/10.1007/BF02242925). *European Journal on Criminal Policy and Research*, 3(3), 5 to 26.
-14. Karunanayaka, R. C. ["Home values, renting, and homelessness: follow-up questions on Chilliwack's property crime"](https://rckaruna.ca/posts/chilliwack-crime-housing/). December 10, 2026.
+14. Karunanayaka, R. C. ["Home values, renting, and homelessness: follow-up questions on Chilliwack's property crime"](https://rckaruna.ca/posts/chilliwack-crime-housing/). December 10, 2026; revised December 11, 2026.
+15. Statistics Canada. ["Police-reported Crime Severity Index and crime rate, by census metropolitan area, 2023"](https://www150.statcan.gc.ca/n1/daily-quotidien/240725/t004b-eng.htm). Table 4 of *The Daily*, July 25, 2024. Read December 11, 2026.
+16. Statistics Canada. ["Police-reported Crime Severity Index and crime rate, by census metropolitan area, 2024"](https://www150.statcan.gc.ca/n1/daily-quotidien/250722/t004a-eng.htm). Table 4 of *The Daily*, July 22, 2025. Read December 11, 2026.
+17. Statistics Canada. [Census Profile, 2021 Census of Population](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E), Chilliwack, City (census subdivision), British Columbia. Catalogue no. 98-316-X2021001.

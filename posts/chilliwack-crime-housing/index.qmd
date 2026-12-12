@@ -1,13 +1,16 @@
 ---
 title: "Home values, renting, and homelessness: follow-up questions on Chilliwack's property crime"
-description: "A follow-up to my post on Chilliwack's Crime Severity Index ranking. Census areas with lower home values had more property crime reports on the City's map, but home value adds nothing once commercial land and the share of households that rent are counted. Homelessness in Chilliwack has grown, most of the people counted are long-time residents, and there is no evidence for the claim that Vancouver sent homeless people here before the World Cup."
+description: "A follow-up to my post on Chilliwack's Crime Severity Index ranking. Census areas with lower home values had more property crime reports on the City's map, but home value adds nothing once commercial land and the kind of housing are counted, and of the housing measures it is apartments, not renting, that carry the pattern. Homelessness in Chilliwack has grown, most of the people who answered the 2024 survey are long-time residents, and there is no evidence for the claim that Vancouver sent homeless people here before the World Cup."
 author: "Ruwan C. Karunanayaka"
 date: "2026-12-10"
+date-modified: "2026-12-11"
 categories: [public data, public safety, housing, methodology]
 image: fig-home-values.png
 image-alt: "Two panels for neighbourhoods of Chilliwack with 1,000 or more residents, ordered by typical 2021 home value. Left, typical home value: Chilliwack Proper $521,000, Sardis $641,000, Vedder $701,000, Promontory $781,000, Chilliwack Mountain and Fairfield $850,000, the area outside the named neighbourhoods $858,000, Little Mountain $920,000, Eastern Hillsides $985,000, Yarrow $1,047,000, and Ryder Lake $1,239,000. Right, property crime severity per 1,000 residents with approximate 95% intervals: Chilliwack Proper 1,036 and Sardis 830 are highest; the others are between 156 and 382, except Ryder Lake at 597 from four reports, with a very wide interval. Little Mountain had no reports, so no rate is drawn for it."
 draft: false
 ---
+
+*Revised December 11, 2026. The changes are listed [at the end](#revisions).*
 
 My last post looked at Chilliwack's first place on Statistics Canada's Crime Severity Index, and at where in the city property crime was reported from June to November 2026 [1]. The City of Chilliwack's crime map showed break-ins and vehicle crime concentrated in Chilliwack Proper and Sardis, and clustered within a few hundred metres of land designated for commercial and mixed use.
 
@@ -15,10 +18,10 @@ Two questions follow from that. Do the areas with more reports also have lower h
 
 Four things came out of the check.
 
-- Chilliwack Proper has the lowest typical home value in the city, $521,000 in 2021, and the most renting. Sardis, the other high-rate neighbourhood, has the second-lowest value but little renting; what sets it apart is its commercial land.
+- Chilliwack Proper has the lowest typical home value in the city, $521,000 in 2021, the most renting, and the most apartments. Sardis, the other high-rate neighbourhood, has the second-lowest value but little renting; what sets it apart is its commercial corridor.
 - Census areas with a median home value of $500,000 or less had 14.1 reports per 1,000 residents, against 3.2 to 5.3 in the areas with higher values. Above that level, higher values did not go with fewer reports.
-- Once commercial land and the share of households that rent are counted, home value adds nothing.
-- Homelessness in Chilliwack has grown, and most of the people counted in 2024 had lived here for years. There is no evidence for the World Cup claim. The crime data say nothing about who committed any offence, and I have not linked the two.
+- Once commercial land and the kind of housing are counted, home value adds nothing. Renting, apartments, and lower incomes go together across census areas. When all three are counted, apartments are the measure that still goes with more reports.
+- Homelessness in Chilliwack has grown, and most of the people who answered the 2024 survey had lived here for years. There is no evidence for the World Cup claim. The crime data say nothing about who committed any offence, and I have not linked the two.
 
 This post takes no position on policing, housing policy, or any party. It is about what these data can support.
 
@@ -48,9 +51,18 @@ I have no good source of current home prices by neighbourhood. Listings cover on
 
 : Home values and renting from the 2021 census, with property crime severity from the City's map, for neighbourhoods with 1,000 or more residents [3, 4, 6]. The typical home value is the average of the census areas' median values, weighted by owner households. {#tbl-homes}
 
-Chilliwack Proper has the lowest typical home value, $521,000, and the most renting: 43% of its households rent, and 44% of its dwellings are apartments. Sardis is different. Its typical home value, $641,000, is the second lowest, but only 12% of its households rent, fewer than in most neighbourhoods. What sets it apart is its commercial land [1].
+Chilliwack Proper has the lowest typical home value, $521,000, and the most renting: 43% of its households rent, and 44% of its dwellings are apartments. Sardis is different. Its typical home value, $641,000, is the second lowest, but only 12% of its households rent, fewer than in most neighbourhoods. What sets it apart is its commercial corridor: most of the reports inside its boundary are in census areas whose residents are counted outside it [1].
 
-The interactive map in the first post shows these home values and renting shares beside the crime rates, neighbourhood by neighbourhood [1].
+The interactive map in the first post shows these home values, apartment shares, and renting shares beside the crime rates, neighbourhood by neighbourhood [1]. It is repeated here, opened on home values.
+
+```{=html}
+<iframe id="chwk-map" src="../chilliwack-crime-severity/interactive-map.html?v=3&m=value" title="Interactive map of Chilliwack neighbourhoods shaded by typical 2021 home value" width="100%" height="900" style="border:0;display:block;" scrolling="no" loading="lazy"></iframe>
+<script>
+window.addEventListener("message", function (e) {
+  if (e.data && e.data.chwkMapHeight) { document.getElementById("chwk-map").style.height = (e.data.chwkMapHeight + 4) + "px"; }
+});
+</script>
+```
 
 Outside those two neighbourhoods, home value and severity do not line up. Vedder has the third-lowest typical value and one of the lower rates, and Ryder Lake, with the highest value, has a rate that rests on four reports.
 
@@ -71,13 +83,17 @@ The census areas valued at $500,000 or less, 24 of the 32 in Chilliwack Proper, 
 
 ## Does home value matter once land use and housing are counted?
 
-The first post compared census areas with a negative binomial regression of each area's count of reports on its residents and on the commercial and mixed-use land in it and within 250 metres of it [1, 5]. Here I added the census area's median home value and the share of its households that rent.
+The first post compared census areas with a negative binomial regression of each area's count of reports on its residents and on the commercial and mixed-use land in it and within 250 metres of it [1, 5]. Here I added the census area's median home value and three measures of its housing and households: the share of households that rent, the share of dwellings that are apartments, and the median household income.
 
-On its own, each $100,000 lower in median home value goes with about 19% more reports (rate ratio 1.19, 95% interval 1.13 to 1.25). Allowing for commercial land cuts that to 9% (1.09, 1.03 to 1.15). Allowing also for the share of households that rent removes it (1.03, 0.98 to 1.09). The share renting is the measure that remains: each 10 more percentage points of renting households goes with about 15% more reports (1.15, 1.07 to 1.24).
+On its own, each $100,000 lower in median home value goes with about 19% more reports (rate ratio 1.19, 95% interval 1.13 to 1.25). Allowing for commercial land cuts that to 9% (1.09, 1.03 to 1.15). Allowing also for the share of households that rent removes it (1.03, 0.98 to 1.09).
 
-Renting is a feature of the housing, not of the people. In Chilliwack, renting is most common in Chilliwack Proper. These data say where reports were made, not who made them or whose property was taken.
+In that model, each 10 more percentage points of renting households goes with about 15% more reports (1.15, 1.07 to 1.24). The first version of this post stopped there and called renting the measure that remains. That was too quick. Renting, apartments, and lower household income go together across census areas, with correlations of 0.74 to 0.80. With all three in the model, apartments carry the pattern: each 10 more percentage points of dwellings that are apartments goes with about 16% more reports (1.16, 1.07 to 1.26). Renting (1.02, 0.92 to 1.13), household income (1.03 for each $10,000 lower, 0.93 to 1.15), and home value (0.96, 0.89 to 1.04) add nothing beyond that. A model with land use and apartments also fits the counts better than one with land use and renting.
 
-Land use and housing together explain part of Chilliwack Proper's gap. On the 128 census areas with a home value, Chilliwack Proper's census areas had about 1.9 times as many reports as comparable areas elsewhere with land use counted (1.4 to 2.5), and about 1.5 times with land use, home value, and renting counted (1.1 to 2.2). What makes up the rest, these data cannot say. Neither the City's layers nor the census show, for example, where social services are located, how many people pass through the area each day, or how reports are made and recorded there.
+Three measures this closely related cannot be cleanly separated with 126 census areas, so I would not lean hard on apartments either. What the data do not support is singling out renting.
+
+Apartments and renting describe the housing, not the people. Apartment buildings put many dwellings, vehicles, and bicycles on a small area, often near commercial streets, and that may be all this measure is picking up. In Chilliwack, renting is most common in Chilliwack Proper, and so are apartments: 44% of its dwellings, against 20% in the city as a whole. These data say where reports were made, not who made them or whose property was taken.
+
+Land use and housing together explain part of Chilliwack Proper's gap. On the 128 census areas with a home value, Chilliwack Proper's census areas had about 1.9 times as many reports as comparable areas elsewhere with land use counted (1.4 to 2.5), and about 1.5 times with land use, home value, and renting counted (1.1 to 2.2). Adding apartments does not narrow it further: about 1.6 times (1.1 to 2.1). What makes up the rest, these data cannot say. Neither the City's layers nor the census show, for example, where social services are located, how many people pass through the area each day, or how reports are made and recorded there.
 
 ## Homelessness, and the World Cup rumour
 
@@ -85,7 +101,9 @@ I have heard two claims about homelessness here: that it has grown, and that hom
 
 **Homelessness in Chilliwack has grown.** The regional counts found 221 people experiencing homelessness in Chilliwack in 2017, 306 in 2020, and 413 in 2023 [8]. The City's 2024 count used a different, broader method and enumerated 715 people. That figure includes people in encampments just outside city limits, students reported by the school district, and people in hospital or treatment [9]. It cannot be compared with the earlier counts. The next count is planned for 2027 [9].
 
-**Most of the people counted are not newcomers.** In the 2024 survey, 59% of the 348 people who answered had lived in Chilliwack for more than five years or all their lives, and 17% for less than a year [9]. Of those who had lived somewhere else, 29% had come from Metro Vancouver, the most common previous location. That share was 29% in 2023 as well, and 16% in 2020.
+A second source points the same way for the wider region. The Province's Integrated Data Project estimates how many people experienced homelessness at some time in each year, from records of shelter stays and of income or disability assistance paid to people with no fixed address [12]. For the Fraser Valley census division, which takes in Abbotsford, Mission, Chilliwack, and Hope, its estimate rose from 2,018 people in 2019 to 2,897 in 2024, an increase of 44%. The Project publishes no figure for Chilliwack alone, and a yearly estimate from service records is a different measure from a count on one or two days.
+
+**Most of those who answered the survey are not newcomers.** In the 2024 survey, 59% of the 348 people who answered had lived in Chilliwack for more than five years or all their lives, and 17% for less than a year [9]. The count enumerated 715 people, so those answers cover about half of them. How long the others had lived here, the report cannot say. Of those who had lived somewhere else, 29% had come from Metro Vancouver, the most common previous location. That share was 29% in 2023 as well, and 16% in 2020.
 
 **There is no evidence for the World Cup claim.** In March, Chilliwack's mayor asked Vancouver not to send people displaced by its World Cup preparations to Chilliwack [10]. In May, a Canadian Press fact check found no evidence that Vancouver was sending homeless residents to other B.C. communities. The City of Vancouver called the rumours false, and the concern raised in Chilliwack rested on an anecdotal report [11]. No count has been taken in Chilliwack since the matches, so no data can yet show whether anything changed.
 
@@ -95,7 +113,7 @@ Nothing in the City's map or in Statistics Canada's tables says who committed an
 
 - **Cause and effect.** Home values and crime can each affect the other, and both follow other things, such as where shops and apartments are. None of the comparisons here says what causes what.
 - **Today's prices.** The home values are owners' estimates from May 2021. I use them only to rank parts of the city against one another, on the assumption that the ranking has changed less than the prices.
-- **Every census area.** Nineteen census areas, with 5,079 residents and 36 reports, have no published home value because too few owners live there. They are left out of the home-value comparisons.
+- **Every census area.** Nineteen census areas, with 5,079 residents and 36 reports, have no published home value. Twelve of them, with 4,920 of those residents, are areas where the City's land-use plan designates little or no land. They appear to be on First Nations reserve land, where the census does not publish dwelling values. The other seven hold 159 residents among them. All nineteen are left out of the home-value comparisons, so those comparisons do not describe reserve land.
 - **Who was involved.** The City's map records offence types and approximate places. It says nothing about the people who committed the offences or the people whose property was taken.
 - **A full picture of homelessness.** The counts cover one or two days, are taken years apart, and changed method in 2024.
 
@@ -103,15 +121,24 @@ Nothing in the City's map or in Statistics Canada's tables says who committed an
 
 **Home values.** I downloaded the 2021 Census Profile for the city's 147 census areas from Statistics Canada's web data service [6]: median value of dwellings, households by tenure, dwellings by structural type and by period of construction, and median household income. The census populations match the City's layer exactly. Neighbourhood values are averages of census-area medians weighted by owner households, which approximates but is not a true neighbourhood median.
 
-**Models.** Each is a negative binomial regression of a census area's count of reports on the logarithm of its residents plus one, its hectares of commercial and mixed-use land, and the hectares of such land within 250 metres of it [5], with the median home value (per $100,000 lower), the share of households that rent (per 10 percentage points), and whether the area lies in Chilliwack Proper or Sardis added in turn. The models use the 128 census areas with a published home value. I report no count for any single census area.
+**Models.** Each is a negative binomial regression of a census area's count of reports on the logarithm of its residents plus one, its hectares of commercial and mixed-use land, and the hectares of such land within 250 metres of it [5], with the median home value (per $100,000 lower), the share of households that rent (per 10 percentage points), and whether the area lies in Chilliwack Proper or Sardis added in turn. The revision of December 11 adds the share of dwellings that are apartments (per 10 percentage points) and the median household income (per $10,000 lower). The models use the 128 census areas with a published home value. Those with income use the 126 that also have a published median household income. With land use, the log-likelihood is −285.9 for the model with apartments and −292.4 for the one with renting, each with the same number of terms. I report no count for any single census area.
 
-**Homelessness.** The counts and survey results are from the regional report for 2023 and the City's report for 2024 [8, 9]. The City's report notes that its 2024 method differed from the earlier counts [9].
+**Homelessness.** The counts and survey results are from the regional report for 2023 and the City's report for 2024 [8, 9]. The City's report notes that its 2024 method differed from the earlier counts [9]. The Fraser Valley estimates are from the Province's Integrated Data Project, read on December 11, 2026 [12].
 
-The data are from Statistics Canada, the City of Chilliwack, and the Fraser Valley Regional District. The inferences are mine. The scripts behind every number in this post are available on request. If you find an error, please [tell me](mailto:consulting@rckaruna.ca).
+The data are from Statistics Canada, the City of Chilliwack, the Fraser Valley Regional District, and the Province of British Columbia. The inferences are mine. The scripts behind every number in this post are available on request. If you find an error, please [tell me](mailto:consulting@rckaruna.ca).
+
+## Revisions
+
+**December 11, 2026.** I rechecked this post against its sources and extended it. These are the changes.
+
+- **Corrected.** The first version said that renting was the measure that remained once commercial land and home value were counted. With apartments and household income added, apartments carry the pattern and renting adds nothing beyond them.
+- **Corrected.** The first version said that 19 census areas have no published home value "because too few owners live there." Twelve of them have many owner households and appear to be on reserve land, where the census does not publish dwelling values.
+- **Clarified.** "Most of the people counted" is now "most of those who answered the survey." The question on length of residence was answered by 348 of the 715 people enumerated.
+- **Added.** The Province's yearly estimates of homelessness for the Fraser Valley, and the interactive map, opened on home values.
 
 ## References
 
-1. Karunanayaka, R. C. ["Highest crime severity in Canada? What Chilliwack's ranking can support, and where in the city the crime is"](https://rckaruna.ca/posts/chilliwack-crime-severity/). December 10, 2026.
+1. Karunanayaka, R. C. ["Highest crime severity in Canada? What Chilliwack's ranking can support, and where in the city the crime is"](https://rckaruna.ca/posts/chilliwack-crime-severity/). December 10, 2026; revised December 11, 2026.
 2. City of Chilliwack. ["Crime Prevention Toolkit (Crime Mapping)"](https://www.chilliwack.com/main/page.cfm?id=2645), with the crime map's terms and conditions. Accessed December 10, 2026.
 3. City of Chilliwack. [Public map service, public safety layer 7 (crime)](https://mapping.chilliwack.com/ArcGIS/rest/services/External/Dynamic_PublicSafety/MapServer/7). Reports for June 1 to November 30, 2026, downloaded December 10, 2026.
 4. City of Chilliwack. Public map service, [neighbourhood boundaries](https://mapping.chilliwack.com/ArcGIS/rest/services/External/Dynamic_Neighbourhoods2050/MapServer/1) and [2021 census population by dissemination area](https://mapping.chilliwack.com/ArcGIS/rest/services/External/Dynamic_Population_Density/MapServer/0). Downloaded December 10, 2026.
@@ -122,3 +149,4 @@ The data are from Statistics Canada, the City of Chilliwack, and the Fraser Vall
 9. City of Chilliwack. [*Point-in-Time Homeless Count and Survey Report 2024*](https://www.chilliwack.com/main/attachments/attachView.cfm?attachID=8041). Count of October 9 and 10, 2024.
 10. Vanden Bosch, M. ["With FIFA World Cup approaching, Mayor Popove urges Vancouver mayor not to ship unhoused tenants to Chilliwack"](https://fraservalleytoday.ca/2026/03/05/with-fifa-world-cup-approaching-mayor-popove-urges-vancouver-mayor-not-to-ship-unhoused-tenants-to-chilliwack/). *Fraser Valley Today*, March 5, 2026.
 11. Birnie, M. ["Fact File: No evidence Vancouver sending homeless residents to other B.C. cities ahead of World Cup"](https://fraservalleytoday.ca/2026/05/27/fact-file-no-evidence-vancouver-sending-homeless-residents-to-other-b-c-cities-ahead-of-world-cup/). The Canadian Press, May 27, 2026.
+12. Province of British Columbia. ["Preventing and reducing homelessness: An integrated data project"](https://www2.gov.bc.ca/gov/content/housing-tenancy/affordable-and-social-housing/homelessness/homelessness-cohort), with the annual estimates by census division in the [BC Data Catalogue](https://catalogue.data.gov.bc.ca/dataset/annual-estimates-of-the-homeless-population-in-b-c-). Page updated August 5, 2026; read December 11, 2026.
