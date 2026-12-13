@@ -146,7 +146,7 @@ Advised the design of *Statistics for Electronics* for UFV's Automation & Roboti
 :::
 
 ::: {.cred-strip}
-PhD in Statistics, Simon Fraser University (2018) · Associate Professor, University of the Fraser Valley · P.Stat., Statistical Society of Canada · [About →](about.qmd)
+PhD in Statistics, Simon Fraser University (2018) · Associate Professor, University of the Fraser Valley · [P.Stat., Statistical Society of Canada](https://ssc.ca/en/publications/ssc-liaison/vol-40-6-2026-12/new-ssc-board-approved-accreditations) · [About →](about.qmd)
 :::
 
 ::: {.band .dark .cta-band}
