@@ -14,6 +14,8 @@ draft: false
 
 *Revised December 11, 2026. The changes are listed [at the end](#revisions).*
 
+**Update, December 13, 2026.** Fraser Valley Today has covered this analysis, in which I am quoted: [A breakdown of crime in Chilliwack](https://fraservalleytoday.ca/2026/12/13/a-breakdown-of-crime-in-chilliwack/) [18].
+
 On July 22, Statistics Canada released police-reported crime statistics for 2025 [1]. The Chilliwack census metropolitan area had a Crime Severity Index of 134.3, the highest of any metro area in Canada for the second year in a row [2]. The national index was 75.0. Coverage the next day called Chilliwack's score "by far the highest" in Canada [3].
 
 I live in Chilliwack, and the ranking surprised me. Where I live, I feel safe. When I was interviewed about the ranking, that is what I said. One number for a metro area of 131,000 people cannot show where in that area the crime happens. So this post asks two questions. How firm is the ranking? And where in Chilliwack is the crime?
@@ -305,3 +307,4 @@ The data are from Statistics Canada and the City of Chilliwack. The inferences a
 15. Statistics Canada. ["Police-reported Crime Severity Index and crime rate, by census metropolitan area, 2023"](https://www150.statcan.gc.ca/n1/daily-quotidien/240725/t004b-eng.htm). Table 4 of *The Daily*, July 25, 2024. Read December 11, 2026.
 16. Statistics Canada. ["Police-reported Crime Severity Index and crime rate, by census metropolitan area, 2024"](https://www150.statcan.gc.ca/n1/daily-quotidien/250722/t004a-eng.htm). Table 4 of *The Daily*, July 22, 2025. Read December 11, 2026.
 17. Statistics Canada. [Census Profile, 2021 Census of Population](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E), Chilliwack, City (census subdivision), British Columbia. Catalogue no. 98-316-X2021001.
+18. Grant L. [A breakdown of crime in Chilliwack](https://fraservalleytoday.ca/2026/12/13/a-breakdown-of-crime-in-chilliwack/). Fraser Valley Today, December 13, 2026.
