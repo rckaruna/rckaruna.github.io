@@ -795,7 +795,7 @@ Table&nbsp;2: Census areas grouped by their median home value in 2021, with prop
 
 
 
-<p><em>Revised December 11, 2026. The changes are listed at the end.</em></p>
+<p><em>Revised December 11 and December 15, 2026. The changes are listed at the end.</em></p>
 <p><strong>Update, December 13, 2026.</strong> Fraser Valley Today has covered this analysis, in which I am quoted: <a href="https://fraservalleytoday.ca/2026/12/13/a-breakdown-of-crime-in-chilliwack/">A breakdown of crime in Chilliwack</a> [18].</p>
 <p>On July 22, Statistics Canada released police-reported crime statistics for 2025 [1]. The Chilliwack census metropolitan area had a Crime Severity Index of 134.3, the highest of any metro area in Canada for the second year in a row [2]. The national index was 75.0. Coverage the next day called Chilliwack’s score “by far the highest” in Canada [3].</p>
 <p>I live in Chilliwack, and the ranking surprised me. Where I live, I feel safe. When I was interviewed about the ranking, that is what I said. One number for a metro area of 131,000 people cannot show where in that area the crime happens. So this post asks two questions. How firm is the ranking? And where in Chilliwack is the crime?</p>
@@ -1252,13 +1252,73 @@ Table&nbsp;4: Commercial break-ins from June to November 2026 per hectare of lan
 <li><strong>The reports are preliminary.</strong> They are not charges or convictions, and some may later be reclassified or found unfounded.</li>
 <li><strong>The populations are from 2021.</strong> Chilliwack has grown since, and growth has not been even across neighbourhoods. Rates in fast-growing areas are likely overstated a little.</li>
 </ul>
+<section id="what-the-polices-own-counts-add" class="level3">
+<h3 class="anchored" data-anchor-id="what-the-polices-own-counts-add">What the police’s own counts add</h3>
+<p>After this post appeared, the Chilliwack RCMP’s media relations office pointed out that the detachment reports to City council every quarter. The officer in charge presents a Community Policing Services Quarterly Report at a regular meeting of council, and the slides are attached to the agenda [19]. I found 15 such meetings from January 2023 to November 2026. The earlier versions of this post did not mention them.</p>
+<p>I have not yet read the slide decks in full. What follows uses three other public sources: the two slides from the report for the end of 2025 that 89.5 The Drive reproduced [20], the detachment’s weekly news releases [21], and Statistics Canada’s table for the Chilliwack RCMP’s municipal unit [22].</p>
+<p><strong>Violent crime is counted every quarter.</strong> The map has none of it. The year-end report gave 2,921 crimes against persons in 2025, against 2,788 in 2024 [20]. Statistics Canada counts 3,061 violent incidents for the municipal unit in 2025 [22]. The weekly releases from June to November 2026 average 59 crimes against persons a week, the same rate as Statistics Canada’s count for 2025 [21]. The three sources roughly agree. None of the counts I have seen is broken down within the city.</p>
+<p><strong>“Property crime” has no single meaning.</strong> Table&nbsp;5 puts five public counts on one scale. The largest is nearly five times the smallest.</p>
+<div id="tbl-property-counts" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-property-counts-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;5: Five public counts of property crime in Chilliwack, per week [9, 20, 21, 22]. The weekly releases cover 155 of the map’s 183 days.
+</figcaption>
+<div aria-describedby="tbl-property-counts-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Count</th>
+<th>Period</th>
+<th>Per week</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>The City’s crime map, seven types</td>
+<td>June to November 2026</td>
+<td>25</td>
+</tr>
+<tr class="even">
+<td>Statistics Canada, municipal unit: break-ins and thefts of and from motor vehicles</td>
+<td>2025</td>
+<td>26</td>
+</tr>
+<tr class="odd">
+<td>RCMP quarterly report, “Property Crimes”</td>
+<td>2025</td>
+<td>56</td>
+</tr>
+<tr class="even">
+<td>Statistics Canada, municipal unit: all property crime</td>
+<td>2025</td>
+<td>110</td>
+</tr>
+<tr class="odd">
+<td>RCMP weekly releases, “property crimes”</td>
+<td>June to November 2026</td>
+<td>122</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>The map’s seven types come to a little under one-quarter of what Statistics Canada counts as property crime. The quarterly report’s total is about half of Statistics Canada’s, and the slide does not say which offences it counts. The weekly releases run about one-tenth above Statistics Canada’s count. They are preliminary, they are for a later year, and they may take in the rural area that the detachment also polices. A figure for property crime in Chilliwack has to be read with its source.</p>
+<p><strong>The map appears to hold most of what it covers.</strong> Statistics Canada counts break-ins and thefts of and from motor vehicles separately from other theft, so the map can be checked against it for those offences. Leaving out bicycle thefts, the map shows 23 reports a week. Statistics Canada’s count for the municipal unit in 2025 is 26 a week. The map is at 89% of that: 80% for break-ins, 93% for thefts of vehicles, and 94% for thefts from vehicles. The years differ, the map’s six months may not be typical, and its reports are preliminary. On this rough check, the map is not missing a large share of the offences it shows.</p>
+<p><strong>Shoplifting has risen while theft from vehicles has fallen.</strong> In the municipal unit, shoplifting of $5,000 or under went from 457 incidents in 2021 to 1,228 in 2025. Thefts of $5,000 or under from motor vehicles went from 1,014 to 604 [22]. The map shows the offence that fell and leaves out the one that rose. Counts of shoplifting depend on how often stores report it, so the rise is a rise in reports.</p>
+</section>
 </section>
 <section id="what-would-help" class="level2">
 <h2 class="anchored" data-anchor-id="what-would-help">What would help</h2>
 <ol type="1">
 <li><strong>Statistics Canada</strong> could publish the current weights with each release, so that anyone can see what drives an index without recovering the weights. It could also publish, with the ranking of metro areas, a note on how much each area’s index moves from year to year, so that close ranks are not read as firm.</li>
 <li><strong>Reports of the ranking</strong> could give the violent and non-violent indexes and the five-year picture alongside the one-year rank, and could say that the ranking covers metro areas only.</li>
-<li><strong>The City and the Chilliwack RCMP</strong> could publish neighbourhood totals for all offence types, including violent offences, every quarter, with an archive. Totals at that level protect privacy better than a map of points, and an archive would allow a series over time.</li>
+<li><strong>The City and the Chilliwack RCMP</strong> could build on the quarterly reports that the detachment already gives council [19]. One page that lists them would help, since they now have to be found agenda by agenda. So would totals by neighbourhood for all offence types, including violent offences, with a note of which offences each total counts. Totals at that level protect privacy better than a map of points.</li>
 <li><strong>The City</strong> could publish census population by neighbourhood with its map, so that rates per resident do not have to be assembled from census areas. The Sardis figures above show how much that assembly can matter.</li>
 <li><strong>A count of business premises by area</strong>, from the City’s business licences or the business improvement association, would let commercial break-ins be reported per business.</li>
 </ol>
@@ -1270,7 +1330,7 @@ Table&nbsp;4: Commercial break-ins from June to November 2026 per hectare of lan
 <div id="tbl-weights" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-weights-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;5: Recovered weights for common offences against the examples in Statistics Canada’s 2009 methodology [11]. Breaking and entering is fixed at 187 in both.
+Table&nbsp;6: Recovered weights for common offences against the examples in Statistics Canada’s 2009 methodology [11]. Breaking and entering is fixed at 187 in both.
 </figcaption>
 <div aria-describedby="tbl-weights-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -1355,10 +1415,16 @@ Table&nbsp;5: Recovered weights for common offences against the examples in Stat
 <p><strong>Downtown and business land.</strong> A report is counted in the downtown business improvement area if its displayed location lies inside the City’s boundary for it [12], the same test used for neighbourhoods. Business land is land designated commercial, mixed use, mixed-use core, mixed employment, or industrial. The intervals in Table&nbsp;4 are exact Poisson intervals for the count of break-ins, divided by the hectares.</p>
 <p><strong>Rounding.</strong> Differences, shares, and averages are calculated from unrounded figures and then rounded, so they can differ in the last digit from what the rounded figures in the text would give. Theft, for example, adds 18.8 points in Chilliwack and 12.4 in Canada, and 6.5 to the gap.</p>
 <p><strong>The revision of December 11.</strong> The added calculations were run with a second set of scripts that redo the area, distance, and regression arithmetic independently of the software used on December 10. Before relying on them, I confirmed that they reproduce the earlier results: residents and reports for all 15 areas exactly, and every rate ratio and interval in the two regressions to within 0.004.</p>
-<p>The data are from Statistics Canada and the City of Chilliwack. The inferences are mine. The scripts behind every number in this post are available on request. If you find an error, please <a href="mailto:consulting@rckaruna.ca">tell me</a>.</p>
+<p><strong>The check of December 15.</strong> I read the agendas of the 106 regular meetings of council from June 21, 2022 to December 1, 2026 on the City’s agenda site, and listed every RCMP delegation and its attachments [19]. I downloaded Statistics Canada’s table 35-10-0184-01 and kept the rows for the Chilliwack RCMP’s municipal unit [22]. I read the 38 weekly snapshots that the Chilliwack RCMP published from February 9 to December 2, 2026 [21]. Twenty-one of them fall inside the map’s six months and cover 155 of its 183 days. A rate per week is a count divided by the days it covers, times seven. The figures from the quarterly report are read from two slides as reproduced in [20], not from the slide deck.</p>
+<p>The data are from Statistics Canada, the City of Chilliwack, and the Chilliwack RCMP’s public reports. The inferences are mine. The scripts behind every number in this post are available on request. If you find an error, please <a href="mailto:consulting@rckaruna.ca">tell me</a>.</p>
 </section>
 <section id="revisions" class="level2">
 <h2 class="anchored" data-anchor-id="revisions">Revisions</h2>
+<p><strong>December 15, 2026.</strong> The Chilliwack RCMP’s media relations office wrote to point out that the detachment reports to City council every quarter. The earlier versions of this post did not mention those reports, and the third suggestion under “What would help” read as if there were none. No number in the earlier versions has changed.</p>
+<ul>
+<li><strong>Corrected.</strong> The third suggestion under “What would help” now starts from the quarterly reports.</li>
+<li><strong>Added.</strong> The section “What the police’s own counts add”: the quarterly reports, counts of violent crime, five public counts of property crime side by side, a check of the City’s map against Statistics Canada’s counts for the same offences, and the rise in reported shoplifting.</li>
+</ul>
 <p><strong>December 11, 2026.</strong> I rechecked this post against its sources and extended it. I found no wrong number in the first version. These are the changes.</p>
 <ul>
 <li><strong>Corrected.</strong> The post’s summary said that Kamloops “could as easily have ranked first.” The draws put Chilliwack first about two times in three and Kamloops about one time in four. The summary now says that another metro area comes out first about one time in three.</li>
@@ -1390,6 +1456,10 @@ Table&nbsp;5: Recovered weights for common offences against the examples in Stat
 <li>Statistics Canada. <a href="https://www150.statcan.gc.ca/n1/daily-quotidien/250722/t004a-eng.htm">“Police-reported Crime Severity Index and crime rate, by census metropolitan area, 2024”</a>. Table 4 of <em>The Daily</em>, July 22, 2025. Read December 11, 2026.</li>
 <li>Statistics Canada. <a href="https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E">Census Profile, 2021 Census of Population</a>, Chilliwack, City (census subdivision), British Columbia. Catalogue no. 98-316-X2021001.</li>
 <li>Grant L. <a href="https://fraservalleytoday.ca/2026/12/13/a-breakdown-of-crime-in-chilliwack/">A breakdown of crime in Chilliwack</a>. Fraser Valley Today, December 13, 2026.</li>
+<li>City of Chilliwack. <a href="https://pub-chilliwack.escribemeetings.com/">Council meeting agendas</a>. “Chilliwack Community Policing Services Quarterly Report,” a delegation at regular meetings of council from January 24, 2023 to November 17, 2026. Read December 15, 2026.</li>
+<li>89.5 The Drive (Pattison Media). <a href="https://d2428.cms.socastsrm.com/2026/02/03/chilliwack-rcmp-supt-to-discuss-latest-stats-showing-uptick-in-crimes-against-persons/">Chilliwack RCMP Supt. to discuss latest stats showing uptick in crimes against persons</a>. February 3, 2026. Reproduces two slides from the quarterly report for October to December 2025.</li>
+<li>Chilliwack RCMP. <a href="https://rcmp.ca/en/bc/chilliwack/news">Weekly snapshot news releases</a>, February 9 to December 2, 2026. Read December 15, 2026.</li>
+<li>Statistics Canada. <a href="https://doi.org/10.25318/3510018401-eng">Table 35-10-0184-01, Incident-based crime statistics, by detailed violations, police services in British Columbia</a>. Downloaded December 15, 2026.</li>
 </ol>
 
 
