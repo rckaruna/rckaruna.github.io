@@ -1821,7 +1821,7 @@ Table&nbsp;1: Credits in required courses that are only about mathematics or tea
 
 
 
-<p><em>Revised December 10, 2026, after SecondStreet.org corrected its figures, and shortened.</em></p>
+<p><em>Revised December 10, 2026, after SecondStreet.org corrected its figures, and shortened. A section on Quebec was added on December 15, 2026.</em></p>
 <p>On December 7, SecondStreet.org released a policy brief on surgery wait times [1, 2]. Its headline was that one patient in three received surgery after the province’s own benchmark had passed. On December 9, SecondStreet corrected a transcription error in Ontario’s row. The corrected figures are 480,677 surgeries past benchmark in 2025-26, 26% of the 1,848,587 that had a benchmark: one in four.</p>
 <p>SecondStreet posted the provincial responses beside the brief [4]. That is what makes a check possible, and it is how a count like this should be published. I compared each row of the brief’s table with its source document. With the correction, eight of the ten rows match. The other two, Alberta and Quebec, cannot be checked from what is published.</p>
 <p>The documents also hold two things the headline does not use. In the two provinces that report results by target length, cases with short targets were late more often than cases with long ones. And a single year cannot show whether things are getting better or worse.</p>
@@ -1996,7 +1996,7 @@ Table&nbsp;1: Credits in required courses that are only about mathematics or tea
 <section id="alberta-and-quebec-cannot-be-checked" class="level2">
 <h2 class="anchored" data-anchor-id="alberta-and-quebec-cannot-be-checked">Alberta and Quebec cannot be checked</h2>
 <p><strong>Alberta.</strong> There is no response document. Alberta Health Services pointed SecondStreet to a public dashboard [5]. The brief applies 38% to 321,409 completed surgeries to get 122,135, and its footnote says it is not clear whether that total covers all surgeries or only those with a recommended time. The dashboard’s totals include emergent surgery, and its notes describe the targets as a system for scheduled surgery. If the 38% describes scheduled cases only, applying it to the total overstates the count. I could not settle which from the dashboard, and I have asked SecondStreet.</p>
-<p><strong>Quebec.</strong> The brief builds Quebec’s figures from 19 of 28 responses and does not list the figure taken from each, so the row cannot be reproduced. The brief itself advises caution, because many Quebec health bodies use a one-year benchmark. The responses vary widely: one hospital network reports 47% of its 2025 surgeries past its delay, and another reports none.</p>
+<p><strong>Quebec.</strong> The brief builds Quebec’s figures from 19 of 28 responses and does not list the 19 or the figure taken from each, so the row cannot be reproduced. The brief itself advises caution, because many Quebec health bodies use a one-year benchmark. I have since read the posted responses one by one, and what they show is in a section below.</p>
 </section>
 <section id="short-targets-are-missed-more-often-than-long-ones" class="level2">
 <h2 class="anchored" data-anchor-id="short-targets-are-missed-more-often-than-long-ones">Short targets are missed more often than long ones</h2>
@@ -2032,6 +2032,164 @@ Table&nbsp;1: Credits in required courses that are only about mathematics or tea
 <p>Three cautions apply. The tables do not say how late a case was, and a short target is easier to miss by a small margin. Both provinces warn about their own priority data. And emergency surgery is excluded from both, so they say nothing about emergency care.</p>
 <p>With those cautions, the direction is the same in both provinces, and clear in Nova Scotia: lateness is not concentrated in long-target cases such as joint replacement.</p>
 </section>
+<section id="quebec-one-row-many-benchmarks" class="level2">
+<h2 class="anchored" data-anchor-id="quebec-one-row-many-benchmarks">Quebec: one row, many benchmarks</h2>
+<p>Quebec’s row is assembled from many responses. Santé Québec’s head office gave a provincial total of 454,447 surgeries for 2025-26 and passed the other questions to its establishments. The brief says it kept 19 of their responses, which give 363,869 surgeries with a benchmark and 67,964 past it. It does not list the 19.</p>
+<p>I read the combined file of Quebec responses posted with the release [4]. It holds responses from 26 establishments. I could not find the response from Mauricie-et-Centre-du-Québec, which the brief cites, and two responses (Montérégie-Centre and Ouest-de-l’Île-de-Montréal) have a cover letter without the table it refers to. Four establishments gave no count past benchmark. Three gave waits in bands or by priority class, from which a count past benchmark would have to be constructed.</p>
+<p>That leaves 17 responses that state both numbers. Where a response gives calendar 2025 and another period, I used calendar 2025, as the brief says it did.</p>
+<p><em>Quebec responses that state both counts, ordered by share past benchmark [4].</em></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Establishment</th>
+<th>With a benchmark</th>
+<th>Past benchmark</th>
+<th>Share past</th>
+<th>Benchmark, as stated in the response</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Capitale-Nationale</td>
+<td>1,666</td>
+<td>0</td>
+<td>0%</td>
+<td>Not stated</td>
+</tr>
+<tr class="even">
+<td>Baie-James</td>
+<td>419</td>
+<td>0</td>
+<td>0%</td>
+<td>12 months, elective surgery</td>
+</tr>
+<tr class="odd">
+<td>Îles</td>
+<td>1,229</td>
+<td>4</td>
+<td>0.3%</td>
+<td>Not stated</td>
+</tr>
+<tr class="even">
+<td>Gaspésie</td>
+<td>5,516</td>
+<td>21</td>
+<td>0.4%</td>
+<td>Not stated</td>
+</tr>
+<tr class="odd">
+<td>Bas-Saint-Laurent</td>
+<td>15,300</td>
+<td>418</td>
+<td>3%</td>
+<td>Not stated</td>
+</tr>
+<tr class="even">
+<td>Montérégie-Est</td>
+<td>42,845</td>
+<td>1,228</td>
+<td>3%</td>
+<td>Not stated</td>
+</tr>
+<tr class="odd">
+<td>Montérégie-Ouest</td>
+<td>18,481</td>
+<td>1,052</td>
+<td>6%</td>
+<td>12 months; the count covers non-cancer cases only</td>
+</tr>
+<tr class="even">
+<td>Laval</td>
+<td>25,952</td>
+<td>1,514</td>
+<td>6%</td>
+<td>Not stated</td>
+</tr>
+<tr class="odd">
+<td>Abitibi-Témiscamingue</td>
+<td>12,512</td>
+<td>752</td>
+<td>6%</td>
+<td>365 days; 56 days for cancer</td>
+</tr>
+<tr class="even">
+<td>Lanaudière</td>
+<td>24,192</td>
+<td>1,897</td>
+<td>8%</td>
+<td>Not stated</td>
+</tr>
+<tr class="odd">
+<td>Outaouais</td>
+<td>15,233</td>
+<td>1,436</td>
+<td>9%</td>
+<td>Not stated</td>
+</tr>
+<tr class="even">
+<td>Institut universitaire de cardiologie et de pneumologie de Québec</td>
+<td>4,428</td>
+<td>695</td>
+<td>16%</td>
+<td>Not stated</td>
+</tr>
+<tr class="odd">
+<td>Chaudière-Appalaches</td>
+<td>24,581</td>
+<td>9,338</td>
+<td>38%</td>
+<td>Not stated; the count covers cases with a priority level longer than 28 days</td>
+</tr>
+<tr class="even">
+<td>Nord-de-l’Île-de-Montréal</td>
+<td>15,464</td>
+<td>6,553</td>
+<td>42%</td>
+<td>Not stated</td>
+</tr>
+<tr class="odd">
+<td>CHU de Québec-Université Laval</td>
+<td>44,857</td>
+<td>20,968</td>
+<td>47%</td>
+<td>14, 30, or 90 days by priority; 6 months for elective cases; 28 days for cancer</td>
+</tr>
+<tr class="even">
+<td>Institut de cardiologie de Montréal</td>
+<td>1,538</td>
+<td>743</td>
+<td>48%</td>
+<td>Not stated</td>
+</tr>
+<tr class="odd">
+<td>Estrie</td>
+<td>27,640</td>
+<td>15,909</td>
+<td>58%</td>
+<td>Not stated</td>
+</tr>
+<tr class="even">
+<td>Total of the 17</td>
+<td>281,853</td>
+<td>62,528</td>
+<td>22%</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Abitibi-Témiscamingue’s first figure is all surgeries in 2025, urgent cases included.</p>
+<p>The 17 responses fall short of the brief’s totals by 82,016 surgeries with a benchmark and 5,436 past it. Those must come from responses I cannot identify. No combination I could construct from the responses in the file gives the brief’s totals, so the row is still unverified.</p>
+<p>The table shows something the single row does not. The shares run from 0% to 58%. Eleven establishments are below 10%, and five are at 38% or above. Where the benchmark is stated, it accounts for much of the difference. Three establishments state a target of one year for non-cancer surgery, and together they report 1,804 of 31,412 past it, or 6%. CHU de Québec states targets of 14 days to six months and reports 47%. Most of the others do not state their benchmark, so I cannot say that the definition explains the whole range.</p>
+<p>The periods differ as well. Montérégie-Ouest and Montérégie-Est report from January 2025 to August or September 2026, about 20 months. Outaouais and the Quebec heart and lung institute report the 2025-26 fiscal year. Most of the others report 2025. The brief notes this. It also describes the 363,869 as about 80% of the provincial total. That total is for one fiscal year, and some of the responses run longer, so the two are not measured over the same period.</p>
+<p>Quebec’s 19% is an average over benchmarks of different lengths, in proportions the brief does not give. It is the pattern of the previous section inside one province: the share past benchmark depends on how long the benchmark is. The list of the 19 responses, with the figure taken from each, would settle the row.</p>
+</section>
 <section id="one-year-and-only-completed-surgeries" class="level2">
 <h2 class="anchored" data-anchor-id="one-year-and-only-completed-surgeries">One year, and only completed surgeries</h2>
 <p>The count covers surgeries that were completed. The same responses report people still waiting, and there the share past target is higher: 48% in Saskatchewan, 46% in Manitoba, and 49% in Newfoundland and Labrador for its three procedures.</p>
@@ -2052,7 +2210,7 @@ Table&nbsp;1: Credits in required courses that are only about mathematics or tea
 </section>
 <section id="how-i-checked-this" class="level2">
 <h2 class="anchored" data-anchor-id="how-i-checked-this">How I checked this</h2>
-<p>On December 9, 2026, I downloaded the brief and the nine provincial responses linked from SecondStreet’s release [2, 4]. For each province I compared the brief’s figures with the response, reading image tables from the page where needed, and recomputed every share and total. The Nova Scotia and Saskatchewan breakdowns add up to their provincial totals. I viewed Alberta’s dashboard the same day. SecondStreet confirmed the Ontario correction by email on December 9, and I read the corrected release that night.</p>
+<p>On December 9, 2026, I downloaded the brief and the nine provincial responses linked from SecondStreet’s release [2, 4]. For each province I compared the brief’s figures with the response, reading image tables from the page where needed, and recomputed every share and total. The Nova Scotia and Saskatchewan breakdowns add up to their provincial totals. I viewed Alberta’s dashboard the same day. SecondStreet confirmed the Ontario correction by email on December 9, and I read the corrected release that night. On December 15, I read the combined Quebec file: the text of each response, and the page images where a table was supplied as an image.</p>
 <p>The transcribed tables and the script for the figures are available on request.</p>
 </section>
 <section id="references" class="level2">
