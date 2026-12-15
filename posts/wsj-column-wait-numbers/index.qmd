@@ -1,0 +1,131 @@
+---
+title: "Thirty figures in a Wall Street Journal column on Canadian health care, checked against their sources"
+description: "All 30 figures match the two Fraser Institute reports they come from. The wait figures are medians from a survey that 909 specialists answered. Administrative records put the same waits lower, and they still show waits that are long and growing."
+author: "Ruwan C. Karunanayaka"
+date: "2026-12-14"
+categories: [public data, health, measurement]
+image: fig-survey-vs-records.png
+image-alt: "Bar chart of median waits in weeks for six items, from the Fraser Institute survey and from CIHI administrative records. Hip replacement 30.8 and 17.2. Knee replacement 30.8 and 20.9. Cataract surgery 18.5 and 9.5. Radiation therapy 2.3 and 1.8. CT scan 9.7 and 2.1. MRI scan 18.1 and 8.5."
+---
+
+On December 13, the Wall Street Journal published an opinion column by Mary Anastasia O'Grady, "Medicare for All Fails in Canada" [1]. It uses Canadian wait times and health costs to argue against a single-payer system for the United States. I counted 30 figures about Canada in it.
+
+I checked each figure against the document it came from, and then looked at what other public data say about the same waits. Three things came out.
+
+- All 30 figures are quoted correctly. Twenty-six come from the Fraser Institute's *Waiting Your Turn* report for 2026 [2], and four from its report on the cost of public health insurance [3].
+- The wait figures are medians from a survey that 909 specialists answered, out of 12,301 who were asked. In every comparison I could make with administrative records, the records put the wait lower.
+- The records, and surveys of patients, do support the column's two broad statements about waits. Waits in Canada are long and have grown, and Canada compares poorly with other high-income countries. The same sources hold context that the column leaves out.
+
+The column's conclusion about American policy is an opinion, and I take no position on it. I did not check the quotations in the column or its currency conversions.
+
+## The figures match their sources
+
+*Figures about Canada in the column, and where they appear in the two reports [2, 3]. Waits are medians in weeks.*
+
+| Figures in the column | Where they appear |
+|---|---|
+| Wait from GP referral to treatment: 30.7 in 2026, 28.6 in 2025, 9.3 in 1993, a rise of 230% | *Waiting Your Turn*, executive summary |
+| Referral to specialist: 17.0 in 2026, 3.7 in 1993 | Findings |
+| Specialist to treatment: 13.7, against 9.9 judged clinically reasonable, a gap of 3.8 weeks or 38% | Executive summary, Table 8 |
+| Provinces in 2026: Ontario 22.1, Quebec 25.3, Alberta 50.0, Nova Scotia 51.8, New Brunswick 64.4 | Table 2 |
+| Provinces in 1993: Ontario 9.1, Alberta 10.5, Prince Edward Island 17.1 | Figure S5 |
+| Specialties: radiation oncology 4.0, medical oncology 4.7, otolaryngology 37.5, gynaecology 40.4, orthopaedic surgery 53.6 | Table 2 |
+| Scans: CT 9.7, MRI 18.1, ultrasound 6.6 | Table F1 |
+| Government health spending of \$261.1 billion; health care at 24.7% of tax revenue; a family of two parents and two children with income of \$202,885 paying \$21,115 | *The Price of Public Health Care Insurance* |
+
+The column makes two comparisons from these figures, and both hold. The eight provinces other than Ontario and Quebec all have longer waits than the country as a whole, from 35.0 to 64.4 weeks against 30.7. Prince Edward Island had the longest wait in 1993, at 17.1 weeks, and that is shorter than the shortest provincial wait in 2026, Ontario's 22.1.
+
+## The wait figures come from a survey of specialists
+
+*Waiting Your Turn* is a survey. The Fraser Institute sends a questionnaire to specialists in 12 specialties and asks how long their patients wait for elective treatment. The published figures are built from the medians of the answers. None of them comes from patient records.
+
+Read from the 2026 report [2]:
+
+- 12,301 questionnaires went out and 909 came back, a response rate of 7.4%. The rate in 2025 was 13.1%.
+- Ontario returned 237 of 4,647, and Quebec 84 of 3,046. New Brunswick's 64.4 weeks rests on 40 responses and Nova Scotia's 51.8 weeks on 49. Prince Edward Island returned 4.
+- By specialty, orthopaedic surgeons returned 126 of 1,320, radiation oncologists 24 of 484, and medical oncologists 9 of 451. The 4.7 weeks for medical oncology rests on nine physicians. In its tables of procedures waiting, the report says its oncology data cover hospitals only and are incomplete, because most cancer patients are treated in cancer agencies.
+- The answers were collected between January 15 and July 7, 2026.
+- The report gives no margin of error for any figure. It advises caution for the Atlantic provinces and Quebec, and particular caution for Prince Edward Island.
+
+A reader of the column would not learn the response rate or the size of the provincial samples.
+
+In an earlier post I estimated how far these figures can move from sampling alone [10]. The 95% ranges were 27.9 to 33.9 weeks for Canada, 45.9 to 93.5 for New Brunswick, 35.1 to 83.4 for Nova Scotia, and 22.2 to 109.6 for Prince Edward Island. These ranges cover sampling only. They do not cover the possibility that specialists who answer differ from those who do not, which could push the figures either way.
+
+Two things follow. The rise from 9.3 weeks in 1993 is far outside the sampling range, so sampling does not explain it. A single province's figure, such as New Brunswick's 64.4 weeks, is much less certain than its one decimal place suggests.
+
+## The same waits in administrative records
+
+The Canadian Institute for Health Information (CIHI) publishes waits for a set of priority procedures and scans from provincial records [4, 5]. *Waiting Your Turn* reports its own medians for four of the same procedures in its Table 17, beside the national benchmarks, and for scans in its Table F1.
+
+*Waits in weeks, Canada. Survey: Waiting Your Turn 2026 [2]. Records: CIHI, procedures done from April to September 2025 [4].*
+
+| | Survey median | Records median | Records, 90th percentile | Within benchmark (records) |
+|---|---|---|---|---|
+| Hip replacement | 30.8 | 17.2 | 45.9 | 69% within 26 weeks |
+| Knee replacement | 30.8 | 20.9 | 51.5 | 63% within 26 weeks |
+| Cataract surgery | 18.5 | 9.5 | 31.8 | 70% within 16 weeks |
+| Radiation therapy | 2.3 | 1.8 | 3.2 | 95% within 4 weeks |
+| CT scan | 9.7 | 2.1 | 20.6 | no benchmark |
+| MRI scan | 18.1 | 8.5 | 29.5 | no benchmark |
+
+![](fig-survey-vs-records.png){fig-alt="Bar chart of median waits in weeks for six items, from the Fraser Institute survey and from CIHI administrative records. Hip replacement 30.8 and 17.2. Knee replacement 30.8 and 20.9. Cataract surgery 18.5 and 9.5. Radiation therapy 2.3 and 1.8. CT scan 9.7 and 2.1. MRI scan 18.1 and 8.5."}
+
+The survey median is above the records median in all six rows, by a factor of 1.3 for radiation therapy and 4.6 for CT scans. In all six it is below the 90th percentile in the records.
+
+CIHI has 2025 scan waits from seven provinces: British Columbia, Alberta, Saskatchewan, Manitoba, Ontario, Nova Scotia, and Prince Edward Island. In each of them, for CT and for MRI, the survey median is above the records median, by 1.8 to 10 times. Ontario's CT wait is 6.0 weeks in the survey and 6 days in the records. The widest gap is Prince Edward Island's MRI wait, 61.0 weeks in the survey and 6 weeks in the records, and the survey had four responses from that province. With the six national rows, that makes 20 comparisons, and the survey figure is the higher one in all 20.
+
+The survey's median for hip and knee replacement, 30.8 weeks, is above the 26-week benchmark. The records show 69% of hip replacements and 63% of knee replacements done within it.
+
+The gap is not proof that the survey is wrong. The two sources measure different things.
+
+- CIHI starts the clock when the patient and surgeon agree to surgery and the patient is ready, or when the request for a scan is received. It counts completed procedures at all priority levels and leaves out emergencies. Urgent cases are done sooner, and they pull its median down.
+- The survey asks specialists to estimate the wait for elective patients after the appointment at which treatment is decided.
+- The periods differ. The records cover April to September 2025, and the survey was answered from January to July 2026.
+
+What can be said is narrower. For each of these waits there are two published measures, and the column uses the higher one without saying that the other exists.
+
+Statistics Canada asked patients directly [6]. Among adults who had a first consultation with a specialist in the 12 months before its 2024 survey, 34.5% had waited less than one month and 29.7% from one month to less than three. So 64% were seen within three months, and 36% waited three months or longer. On those figures the median wait was under three months. The Fraser survey's median for the same step is 17.0 weeks. Statistics Canada covers every kind of specialist and counts only people who were seen, so the two are not measuring the same group.
+
+## What other data support
+
+The column's broad statements about waits do not depend on the survey.
+
+- **Waits are long.** In CIHI's records for 2025, 31% of hip replacements and 37% of knee replacements were done after the 26-week benchmark. One patient in ten waited more than 45 weeks for a hip and more than 51 weeks for a knee.
+- **Waits have grown.** The share done within benchmark fell from 84% in 2010 to 69% in 2025 for hip replacements, from 80% to 63% for knee replacements, and from 83% to 70% for cataract surgery. The median wait for an MRI scan rose from 42 days in 2018 to 59 days in 2025. The 90th percentile for a CT scan rose from 60 days to 144. Radiation therapy stayed between 93% and 98% within benchmark throughout.
+- **Canada compares poorly.** The Commonwealth Fund surveyed adults in 10 countries in 2023, and CIHI published the tables [7]. Of Canadians who needed a specialist, 46.1% waited two months or more for the appointment, the highest of the ten. France was next at 45.5%, and the United States was at 16.0%. For elective surgery, 58.3% of Canadians waited two months or more, also the highest, against 25.8% in the United States. A wait of a year or more for surgery was reported by 19.9% in Canada, 19.0% in the United Kingdom, and 4.8% in the United States.
+
+## What the column leaves out
+
+- **Other countries with universal coverage.** In the same survey, the share waiting two months or more for a specialist was 15.1% in the Netherlands, 13.2% in Switzerland, and 23.4% in Germany. The United States was at 16.0%. Ten countries cannot show why Canada's waits are long. They show where Canada stands.
+- **Cost as a barrier.** In the same survey, 27.1% of American adults said that in the past year they had a medical problem and did not visit a doctor because of the cost. In Canada the share was 8.3%. Some of the samples are small. The Dutch figure for elective surgery rests on 77 people.
+- **What the \$261.1 billion covers.** It is health spending by provincial and territorial governments in 2025, including federal transfers. A footnote in the Fraser report says it leaves out federal direct, municipal, and social security spending, about 8% of public health spending [3]. The Canada Health Transfer was \$54.7 billion in 2025-26, about 21% of the total [8]. CIHI puts all health spending in Canada, public and private, at \$433 billion for 2026 [9].
+- **What the \$21,115 covers.** It is the estimate for one of six family types in the Fraser table, and the highest of the six. They run from \$6,464 for an unattached individual to \$21,115 for two parents with two children. Families in the fifth income decile pay an estimated \$8,644 on average income of \$88,572. Each figure is the family's estimated tax bill (\$85,315 for the family of four) multiplied by health care's share of tax revenue.
+
+## What this check does not settle
+
+The column attributes Canada's waits to the way its health care is paid for. The figures it cites cannot show that, and the public data I used cannot show it either. Every province works under the same federal rules, so comparing provinces does not test the claim, and ten countries are too few to isolate one cause.
+
+In a [companion post](/posts/what-tracks-surgical-waits/) I look at explanations the data can test: the supply of doctors, hospital capacity, and the pandemic.
+
+## How I checked this
+
+I read the column on December 14, 2026, and listed every figure about Canada. I read the two Fraser Institute reports twice each, with separate sets of questions, and the readings agree. The three provincial figures for 1993 appear only as data labels on the report's Figure S5. I matched them to provinces by their order on the axis, and the 2026 labels on the same figure match Table 2 in that order.
+
+CIHI's wait-time tables and its Commonwealth Fund tables are spreadsheets. I computed every figure taken from them twice, with two scripts written separately, and the results agree. I re-read the Statistics Canada table, the Finance Canada page, and CIHI's spending page on the day of writing.
+
+The comparison with records covers the six procedures and scans for which I found a national figure in both sources. I did not have the survey's individual responses.
+
+The scripts and tables are available on request.
+
+## References
+
+1. O'Grady, M. A. "Medicare for All Fails in Canada." *Wall Street Journal*, Opinion, December 13, 2026.
+2. Moir, M., and Esmail, N. [*Waiting Your Turn: Wait Times for Health Care in Canada, 2026 Report*](https://www.fraserinstitute.org/sites/default/files/2026-11/waiting-your-turn-2026.pdf). Fraser Institute, November 2026.
+3. Esmail, N., Li, N., and Palacios, M. [*The Price of Public Health Care Insurance, 2026*](https://www.fraserinstitute.org/sites/default/files/2026-07/price-of-public-health-care-insurance-2026.pdf). Fraser Institute, 2026.
+4. Canadian Institute for Health Information. [*Wait Times for Priority Procedures in Canada, 2008 to 2025*, data tables](https://www.cihi.ca/sites/default/files/document/wait-times-priority-province-canada-2008-2025-data-tables-en.xlsx).
+5. Canadian Institute for Health Information. [*Wait Times for Priority Procedures in Canada, 2025*, methodology notes](https://www.cihi.ca/sites/default/files/document/wait-times-for-priority-procedures-in-canada-2025-meth-notes-en.pdf).
+6. Statistics Canada. [Wait times for a first consultation with a medical specialist, 2024, Table 1](https://www150.statcan.gc.ca/n1/daily-quotidien/250729/t001a-eng.htm). *The Daily*, July 29, 2025.
+7. Canadian Institute for Health Information. [Commonwealth Fund survey, 2023, data tables](https://www.cihi.ca/sites/default/files/document/cmwf-2023-data-tables-en.xlsx).
+8. Department of Finance Canada. [Major federal transfers](https://www.canada.ca/en/department-finance/programs/federal-transfers/major-federal-transfers.html).
+9. Canadian Institute for Health Information. [National health expenditure trends, 2026](https://www.cihi.ca/en/national-health-expenditure-trends). November 10, 2026.
+10. Karunanayaka, R. C. ["A record wait, or sampling noise? What 909 survey responses can support"](/posts/record-wait-or-noise/). December 6, 2026.

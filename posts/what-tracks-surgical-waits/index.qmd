@@ -1,0 +1,166 @@
+---
+title: "Doctors per person rose while surgical waits grew. What does track the waits?"
+description: "From 2015 to 2024 the number of Canadians aged 65 and over grew 37% and acute hospital beds grew 10%. Within provinces, beds and hospital budgets per senior track the share of surgeries done within benchmark. Surgeon counts do not."
+author: "Ruwan C. Karunanayaka"
+date: "2026-12-14"
+categories: [public data, health, measurement]
+image: fig-capacity-per-senior.png
+image-alt: "Bar chart of the 2024 level of thirteen items per person aged 65 and over, with 2015 set to 100. Hip replacements completed 111, knee replacements 105, hospital administration staff 101, hospital spending after inflation 96, all hospital staff 96, operating-room staff 92, cataract surgeries 90, anesthesiologists 88, surgical specialists 85, population 84, orthopaedic surgeons 83, ophthalmologists 81, acute hospital beds 81."
+---
+
+In [checking a newspaper column on Canadian wait times](/posts/wsj-column-wait-numbers/), I was left with a question the column does not answer: why did the waits grow? One explanation I hear often is that the population grew faster than the supply of doctors, and that a specialist takes so long to train that supply cannot catch up. I tested that explanation with public data, and then tested others.
+
+In brief:
+
+- Doctors per person did not fall. Specialists per 100,000 people rose from 110 in 2014 to 122 in 2024. Family physicians per person rose until 2022 and then fell.
+- Measured against the population aged 65 and over, every group of doctors lost ground, and acute hospital beds lost the most.
+- Within provinces, the years with more beds and more hospital spending per senior are the years with more surgeries done within benchmark. Surgeon numbers show no such pattern.
+- Hip, knee, and cataract operations per senior fell to between 51% and 61% of the 2019 rate in 2020. Hip and knee replacements did not return to that rate until 2023.
+- Training is slow. Medical school places added since 2022 will not raise the number of specialists before 2031.
+
+These are associations in public data. They sort the explanations by how well the data support them. They do not establish a cause.
+
+## Doctors per person did not fall after 2014
+
+*Physicians per 100,000 population, Canada. Counts at December 31 from CIHI [1]. Population at July 1 from Statistics Canada [2].*
+
+| | 2004 | 2014 | 2019 | 2022 | 2024 |
+|---|---|---|---|---|---|
+| All physicians | 189.8 | 225.5 | 242.9 | 246.5 | 241.9 |
+| Family physicians | 97.4 | 115.1 | 122.6 | 124.0 | 119.5 |
+| Specialists | 92.4 | 110.4 | 120.3 | 122.6 | 122.4 |
+
+The population grew 1.0% a year from 2004 to 2014 and 1.2% a year from 2014 to 2022. The sharp break came after that: 2.8% a year from 2022 to 2024. In those two years net non-permanent residents added about 677,000 people a year and immigrants about 467,000 [3]. Growth then fell to 1.1% in the year to July 2025 and 0.5% in the year to July 2026.
+
+From 2022 to 2024 the population grew 5.7% and the number of family physicians grew 1.9%. To hold the 2022 ratio, Canada would have needed about 1,850 more family physicians than it had in 2024. Specialists grew 5.5%, nearly in step with the population.
+
+So the simple account does not hold for the decade. A narrower one does: family medicine fell behind in the surge of 2022 to 2024. National counts stop at 2024 because CIHI has delayed Ontario's 2025 data [1].
+
+## Against the population aged 65 and over, most resources lost ground
+
+Older people use more hospital and physician care, and their number grew faster than the population. From 2015 to 2024 the population aged 65 and over grew 37%, and the population as a whole grew 15%. When each age group is weighted by its use of physician services [4], the weighted population grew 21% from 2014 to 2024, against 16% for the head count.
+
+![](fig-capacity-per-senior.png){fig-alt="Bar chart of the 2024 level of thirteen items per person aged 65 and over, with 2015 set to 100. Hip replacements completed 111, knee replacements 105, hospital administration staff 101, hospital spending after inflation 96, all hospital staff 96, operating-room staff 92, cataract surgeries 90, anesthesiologists 88, surgical specialists 85, population 84, orthopaedic surgeons 83, ophthalmologists 81, acute hospital beds 81."}
+
+- Acute hospital beds in the ten provinces went from 59,718 in 2015 to 65,884 in 2024, a rise of 10% [5]. For every 1,000 people aged 65 and over, that is a fall from 10.4 beds to 8.4.
+- Per senior, orthopaedic surgeons fell 17%, ophthalmologists 19%, and anesthesiologists 12%.
+- Hospital spending after inflation rose 33% in total and fell 3.5% per senior [4, 5].
+- Hospitals completed more hip and knee replacements per senior in 2024 than in 2015, 11% and 5% more, and the share done within benchmark still fell. Either more people per senior are being booked for these operations than before, or the backlog from 2020 to 2022 has not been cleared, or both. No national count of referrals or of people waiting exists to tell these apart.
+
+The staff and spending figures cover eight provinces, without Quebec and Saskatchewan.
+
+## Within provinces, beds and budgets track waits
+
+CIHI publishes, for each province and year, the share of hip replacements, knee replacements, and cataract surgeries done within benchmark [6]. For 2015 to 2024 that gives 300 province-year-procedure rows. I related that share to each resource, measured per person aged 65 and over. The model compares each province with itself in other years, and removes whatever all provinces share in a given year.
+
+*Change in the share done within benchmark, in percentage points, when an input per senior is 10% higher. One input at a time.*
+
+| Input | Percentage points | t ratio |
+|---|---|---|
+| Hospital spending after inflation | +8.2 | 2.4 |
+| Acute hospital beds | +7.6 | 2.2 |
+| Operating-room spending after inflation | +6.7 | 2.0 |
+| Operating-room staff | +2.0 | 0.5 |
+| Procedures completed | +1.9 | 2.3 |
+| Surgeons in the matching specialty | +1.5 | 1.7 |
+| Anesthesiologists | +1.2 | 0.4 |
+| Nurse vacancies, per 100,000 population | -0.5 | -1.0 |
+
+The result for beds holds when 2020 to 2022 are left out (+9.6), for hip and knee replacements alone (+8.3), and when each province is dropped in turn (+5.0 to +9.8). For hip and knee replacements alone, the figure for surgeons is 0.0.
+
+Three limits apply. Ten provinces give ten clusters, so the t ratios are rough guides. Beds and budgets move together, and a province that funds a surgical push adds both, so the test cannot separate them. And this is an association within provinces over ten years, which is not the same as showing that more beds would shorten waits.
+
+Two published findings point the same way. In May 2019 the Royal College of Physicians and Surgeons of Canada reported that 19% of specialists newly certified in 2017 could not find work in their specialty right away, and it listed a lack of operating-room time and hospital beds among the reasons [7]. That was before the pandemic. And in 2022-23, patients who no longer needed acute care took 17% of acute-care bed days in Canada outside Quebec [8].
+
+## The pandemic shortfall is still visible
+
+CIHI's tables count procedures completed from April to September of each year. I compared each year's count with what the 2019 rate per senior would have produced.
+
+*Procedures completed per person aged 65 and over, as a percentage of the 2019 rate, Canada [2, 6].*
+
+| | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
+|---|---|---|---|---|---|---|
+| Hip replacement | 61% | 82% | 95% | 103% | 106% | 105% |
+| Knee replacement | 52% | 71% | 87% | 100% | 101% | 105% |
+| Cataract surgery | 51% | 84% | 89% | 90% | 94% | 92% |
+
+![](fig-pandemic-shortfall.png){fig-alt="Line chart of procedures completed per person aged 65 and over from 2015 to 2025, with 2019 set to 100. Hip replacements fall to 61 in 2020 and reach 105 in 2025. Knee replacements fall to 52 and reach 105. Cataract surgeries fall to 51 and reach 92."}
+
+- Over 2020 to 2022, Canada fell short by about 0.6 of a 2019 season of hip replacements, 0.9 of a season of knee replacements, and 0.75 of a season of cataract surgeries.
+- From 2023 to 2025, hip replacements ran about 5% above the 2019 rate and knee replacements about 2% above it. At that pace the lost volume takes more than ten years to make up. Cataract surgery is still below the 2019 rate.
+- Across the ten provinces and three procedures, the larger the shortfall, the larger the drop in the share within benchmark from 2019 to 2022. The rank correlation is -0.53 over 30 pairs.
+- The share within benchmark for hip replacements was 75% in 2019, 57% in 2022, and 69% in 2025. For knee replacements it was 70%, 50%, and 63%. For cataract surgery it was 70%, 65%, and 70%.
+
+CIHI's own count, across all surgery, is about 937,000 fewer operations in the first 31 months of the pandemic than before it, a drop of 14% [9].
+
+## New medical school places reach specialist numbers after 2031
+
+First-year places in Canadian medical schools were flat for a decade: 2,902 in 2011, 2,921 in 2014, and 2,916 in 2017 [10]. From 2018 the published count includes a preparatory year at one Quebec school. On the earlier basis there were 2,996 places in 2021 and 3,721 in 2025, a rise of 24% in four years. Per person, places fell 7% from 2011 to 2021.
+
+The path to practice is long.
+
+- Of students admitted in 2025/26 at the schools that reported ages, 42% were aged 23 to 26 at admission and 18% were older than 26 [10].
+- About half of Canadian MD graduates (51%) are specialists in practice in Canada. They arrive on average 6.6 years after the MD, which is about 10.6 years after entering medical school.
+- For an entrant aged 23 to 26, that puts the start of specialist practice about 16 to 19 years after high school. The shortest common route takes about 13 years.
+- In 2024, 127 of Canada's 50,367 specialists were younger than 30 [1].
+
+To see what this means for supply, I built a small model of the number of specialists. Each year's count is last year's count, plus Canadian graduates arriving 5 to 12 years after the MD, plus a fixed inflow that stands for foreign-trained specialists and anything else, minus exits at the rate seen in CIHI's age bands (1.75% a year from 2019 to 2024). The inflow is the one fitted number: 602 a year on 2008 to 2024. As a check, I fitted it on 2008 to 2019 only and ran the model forward. It gives yearly changes of 1,275, 1,261, 1,258, and 1,243 for 2021 to 2024. The actual changes were 1,294, 1,058, 1,392, and 1,247. It misses 2020, when the count rose by 135.
+
+![](fig-supply-model.png){fig-alt="Line chart of specialists per 100,000 population in Canada. The actual line rises from about 100 in 2009 to 122 in 2024. Projections to 2040 reach 155 if the population grows 0.5% a year, 145 at 1.0%, 126 at 2.0%, and 113 at 2.8%. Dashed lines without the medical school places added since 2022 separate from the solid lines only after 2031."}
+
+- The places added since 2022 produce no extra specialists by 2030 and 17 by 2031. The model puts the gain at about 470 by 2034, 1,030 by 2036, and 2,300 by 2040.
+- Under current flows the number of specialists grows about 2% a year. So specialists per person rise when the population grows more slowly than that, and fall when it grows faster. With 122.4 specialists per 100,000 in 2024, the model gives 144.8 in 2040 if the population grows 1.0% a year, and 113.0 if it grows 2.8% a year, the pace of 2022 to 2024.
+
+This says how fast supply can respond. It does not explain why waits are long.
+
+## Hours and paperwork: large, plausible, and not yet testable
+
+All of the counts above are heads. Two papers from the same research group show why heads overstate the gain.
+
+- Physicians per person were 35% higher in 2019 than in 1987. After adjusting for hours worked and for the aging of the population, the supply of physician time was about 4% lower [11].
+- Average weekly hours fell by 6.9, from 52.8 in 1987-1991 to 45.9 in 2017-2021. The fall was among male physicians. The hours of female physicians stayed near 45 [12].
+
+Paperwork takes a further share of those hours. In a survey of 1,924 physicians by the Canadian Medical Association and the Canadian Federation of Independent Business, doctors reported 9.1 hours a week of administrative work and judged 46% of it unnecessary for a physician to do [13, 14]. The report built on that survey puts unnecessary administrative work at 20 million hours a year, which it equates to 9,093 full-time physicians [13]. For scale, the gap in family physicians left by the 2022 to 2024 population surge was about 1,850.
+
+I could not test paperwork. The survey is one point in time, and its respondents chose to answer. Without the same measure repeated over years, I cannot say that paperwork rose or that it tracks waits. I would expect it to bear most on office practice, and surgical waits to depend more on operating time and beds, but that is a judgment and not a finding.
+
+Three smaller items:
+
+- The share of family physicians working mainly outside primary care rose from 24.5% in 2013 to 28.3% in 2022 [15].
+- Vacancies for registered nurses and registered psychiatric nurses went from 6,760 in 2015 to 12,035 in 2019, 29,335 in 2023, and 18,140 in 2025 [16]. The national timing fits the worst years for waits. Provincial vacancies did not track provincial waits in the test above.
+- Hospital administration was 5.0% of hospital spending in 2015 and in 2024 [5]. That is the hospital's own administration, not physicians' paperwork.
+
+## What public data cannot answer
+
+- **How many people are waiting.** There is no national count of referrals or of patients on waiting lists, so demand cannot be separated from capacity.
+- **Paperwork and hours over time.** There is no series by province and year.
+- **How the system is paid for.** Every province works under the same federal rules, so provincial data cannot test a claim about financing, and ten countries are too few to isolate one cause.
+
+## How I checked this
+
+Physician counts are from CIHI's Scott's Medical Database tables [1]. Population and its components are from Statistics Canada [2, 3]. Beds, staff, and spending are from CIHI's hospital tables, deflated with CIHI's price index for each province [4, 5]. Waits and procedure counts are from CIHI's priority-procedure tables [6]. Medical school figures are from the Association of Faculties of Medicine of Canada [10]. Nurse vacancies are from CIHI's workforce tables [16].
+
+I computed every figure twice, with two scripts written separately from the raw downloads, and the results agree. On the day of writing I re-read each published source cited for a figure I did not compute myself.
+
+The limits are these. Physician counts are heads and not hours. The 2020 count of specialists is out of line with the years around it. Staff and spending figures cover eight provinces. The model is national and does not follow training or migration by province. The test across provinces rests on ten clusters.
+
+The scripts and tables are available on request.
+
+## References
+
+1. Canadian Institute for Health Information. [*Supply, Distribution and Migration of Physicians in Canada, 2025*, data tables and historical tables, 2001 to 2025](https://www.cihi.ca/en/physicians).
+2. Statistics Canada. Table 17-10-0005-01, population estimates on July 1, by age and gender.
+3. Statistics Canada. Table 17-10-0008-01, estimates of the components of demographic growth.
+4. Canadian Institute for Health Information. [National health expenditure trends, 2026](https://www.cihi.ca/en/national-health-expenditure-trends), Series E4 and price indices. November 10, 2026.
+5. Canadian Institute for Health Information. *Spending Trends in Health Service Delivery*, data tables, 2015-16 to 2024-25.
+6. Canadian Institute for Health Information. [*Wait Times for Priority Procedures in Canada, 2008 to 2025*, data tables](https://www.cihi.ca/sites/default/files/document/wait-times-priority-province-canada-2008-2025-data-tables-en.xlsx).
+7. Royal College of Physicians and Surgeons of Canada. ["Canada's Newly Certified Medical Specialists Struggle to Find Work"](https://news.royalcollege.ca/content/dam/documents/about/health-policy/cnw-employment-study-press-release-embargoed-e.pdf). News release, May 1, 2019.
+8. Wyonch, R. ["Addressing Canada's Bed-Blocker Problem"](https://cdhowe.org/?p=108997). C.D. Howe Institute, July 31, 2024.
+9. Canadian Institute for Health Information. ["Surgeries impacted by COVID-19: An update on volumes and wait times"](https://www.cihi.ca/en/surgeries-impacted-by-covid-19-an-update-on-volumes-and-wait-times). March 23, 2023.
+10. Association of Faculties of Medicine of Canada. [*Canadian Medical Education Statistics 2025*](https://www.afmc.ca/wp-content/uploads/2026/07/CMES-2025-Complete-EN.pdf), Tables F-21, G-10, and H-4i.
+11. Islam, R., Kralj, B., and Sweetman, A. ["Physician workforce planning in Canada: the importance of accounting for population aging and changing physician hours of work"](https://www.cmaj.ca/content/195/9/E335). *CMAJ* 2023;195:E335-40.
+12. Kralj, B., Islam, R., and Sweetman, A. ["Long-term trends in the work hours of physicians in Canada"](https://www.cmaj.ca/content/196/11/E369). *CMAJ* 2024;196:E369-76.
+13. Canadian Medical Association and Canadian Federation of Independent Business. [*Losing Doctors to Desk Work: Canadian physicians lose 20 million hours each year to red tape*](https://www.cfib-fcei.ca/en/research-economic-analysis/losing-doctors-to-desk-work). January 2026.
+14. Doctors of BC. [Summary of the CMA and CFIB survey on administrative burdens](https://www.doctorsofbc.ca/advocacy/2026/losing-doctors-desk-work-survey-underscores-massive-impact-administrative-burdens). January 26, 2026.
+15. Canadian Institute for Health Information. ["Changes in practice patterns of family physicians in Canada"](https://www.cihi.ca/en/changes-in-practice-patterns-of-family-physicians-in-canada). March 26, 2024.
+16. Canadian Institute for Health Information. *Health Workforce in Canada, 2025: Quick Stats*, vacancy tables from Statistics Canada's Job Vacancy and Wage Survey.
