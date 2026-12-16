@@ -991,7 +991,7 @@ Table&nbsp;2: Census areas grouped by their median home value in 2021, with prop
 
 
 
-<p><em>Revised December 11 and December 15, 2026. The changes are listed at the end.</em></p>
+<p><em>Revised December 11, December 15, and December 16, 2026. The changes are listed at the end.</em></p>
 <p><strong>Update, December 13, 2026.</strong> Fraser Valley Today has covered this analysis, in which I am quoted: <a href="https://fraservalleytoday.ca/2026/12/13/a-breakdown-of-crime-in-chilliwack/">A breakdown of crime in Chilliwack</a> [18].</p>
 <p>On July 22, Statistics Canada released police-reported crime statistics for 2025 [1]. The Chilliwack census metropolitan area had a Crime Severity Index of 134.3, the highest of any metro area in Canada for the second year in a row [2]. The national index was 75.0. Coverage the next day called Chilliwack’s score “by far the highest” in Canada [3].</p>
 <p>I live in Chilliwack, and the ranking surprised me. Where I live, I feel safe. When I was interviewed about the ranking, that is what I said. One number for a metro area of 131,000 people cannot show where in that area the crime happens. So this post asks two questions. How firm is the ranking? And where in Chilliwack is the crime?</p>
@@ -1080,6 +1080,7 @@ Table&nbsp;1: Chilliwack’s Crime Severity Index and its rank among the 41 area
 <p>The second is everything else that moves an index from year to year: the arrest or release of a few prolific offenders, a change in police priorities or in how incidents are recorded, or a one-year surge in a single kind of offence. To measure these swings, I fitted each metro area’s index from 2016 to 2025 with its own trend and a common effect for each year, and measured how far each year fell from the fit. For metro areas under 300,000 people, a typical year falls about 8% off the fit, more than three times what chance alone would produce. For larger metro areas the figure is about 6%.</p>
 <p>Allowing for swings of that size, Chilliwack comes out first in 65% of draws, Kamloops in 25%, Red Deer in 4%, and Thunder Bay in 3%. Chilliwack is in the top three in 95% of draws, and its 95% range of ranks runs from first to fourth.</p>
 <p>So the index places Chilliwack among the two or three highest-scoring metro areas in Canada, and it has done so in four of the last five years. Whether Chilliwack or Kamloops is first in a given year is not something the index can settle. On the violent crime index, the same method puts Thunder Bay first in 87% of draws, Winnipeg in 7%, and Chilliwack in 5%.</p>
+<p>On December 16, Statistics Canada released its homicide figures for 2025 [23]. The Chilliwack metro area had 3 homicides in 2025 and 6 in 2024, the same counts as in the table this post uses [7]. That is a rate of 2.28 per 100,000, against 1.61 for Canada. With three deaths, the rate cannot be told apart from the national one: an exact 95% interval runs from 0.5 to 6.7 per 100,000. The counts matter more for the index than for the rate. At the weights I recovered, the three fewer homicides account for about 3.1 of the 4.9 points by which Chilliwack’s index fell, from 139.2 in 2024 to 134.3 in 2025. Most of that year’s fall in the index rests on three fewer deaths.</p>
 </section>
 <section id="what-makes-up-the-score" class="level2">
 <h2 class="anchored" data-anchor-id="what-makes-up-the-score">What makes up the score</h2>
@@ -1616,6 +1617,10 @@ Table&nbsp;6: Recovered weights for common offences against the examples in Stat
 </section>
 <section id="revisions" class="level2">
 <h2 class="anchored" data-anchor-id="revisions">Revisions</h2>
+<p><strong>December 16, 2026.</strong> Statistics Canada released its homicide figures for 2025. No number in the earlier versions has changed.</p>
+<ul>
+<li><strong>Added.</strong> A paragraph under “How firm is first place?” on the homicide counts for 2024 and 2025, and on how much of the fall in Chilliwack’s index from 2024 to 2025 they account for.</li>
+</ul>
 <p><strong>December 15, 2026.</strong> The Chilliwack RCMP’s media relations office wrote to point out that the detachment reports to City council every quarter. The earlier versions of this post did not mention those reports, and the third suggestion under “What would help” read as if there were none. No number in the earlier versions has changed.</p>
 <ul>
 <li><strong>Corrected.</strong> The third suggestion under “What would help” now starts from the quarterly reports.</li>
@@ -1656,6 +1661,7 @@ Table&nbsp;6: Recovered weights for common offences against the examples in Stat
 <li>89.5 The Drive (Pattison Media). <a href="https://d2428.cms.socastsrm.com/2026/02/03/chilliwack-rcmp-supt-to-discuss-latest-stats-showing-uptick-in-crimes-against-persons/">Chilliwack RCMP Supt. to discuss latest stats showing uptick in crimes against persons</a>. February 3, 2026. Reproduces two slides from the quarterly report for October to December 2025.</li>
 <li>Chilliwack RCMP. <a href="https://rcmp.ca/en/bc/chilliwack/news">Weekly snapshot news releases</a>, February 9 to December 2, 2026. Read December 15, 2026.</li>
 <li>Statistics Canada. <a href="https://doi.org/10.25318/3510018401-eng">Table 35-10-0184-01, Incident-based crime statistics, by detailed violations, police services in British Columbia</a>. Downloaded December 15, 2026.</li>
+<li>Statistics Canada. <a href="https://www150.statcan.gc.ca/n1/daily-quotidien/261216/dq261216b-eng.htm">“Homicide trends in Canada, 2025”</a>. <em>The Daily</em>, December 16, 2026. Counts by census metropolitan area are in <a href="https://www150.statcan.gc.ca/n1/daily-quotidien/261216/t003b-eng.htm">Table 3</a>.</li>
 </ol>
 
 
