@@ -2,6 +2,7 @@
   {
     "listing": "/blog.html",
     "items": [
+      "/posts/mens-mental-health-numbers/index.html",
       "/posts/what-tracks-surgical-waits/index.html",
       "/posts/wsj-column-wait-numbers/index.html",
       "/posts/chilliwack-crime-housing/index.html",
@@ -42,6 +43,7 @@
   {
     "listing": "/index.html",
     "items": [
+      "/posts/mens-mental-health-numbers/index.html",
       "/posts/what-tracks-surgical-waits/index.html",
       "/posts/wsj-column-wait-numbers/index.html",
       "/posts/chilliwack-crime-housing/index.html",
