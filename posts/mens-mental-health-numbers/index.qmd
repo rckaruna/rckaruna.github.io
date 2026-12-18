@@ -3,15 +3,18 @@ title: "What the men's mental health numbers do and do not show"
 description: "Statistics Canada reports that 59% of men rate their mental health as excellent or very good. The tables behind the release show that help does not follow symptoms, that British Columbia sits below the country for men and for boys, and that the release leaves out women, earlier years, and a change to one of its questions."
 author: "Ruwan C. Karunanayaka"
 date: "2026-12-16"
+date-modified: "2026-12-18"
 categories: [public data, public health, measurement, methodology]
 image: fig-men-women.png
 image-alt: "Line chart of the share of adults aged 18 and older who rate their mental health as excellent or very good, 2015 to 2025, with 95% confidence bands. Men fall from 74.0% in 2015 to 56.6% in 2024 and rise to 58.5% in 2025. Women fall from 70.1% in 2015 to 50.1% in 2025. The gap between the two lines widens after 2020. A dashed line marks the 2022 survey redesign."
 draft: false
 ---
 
+**Update, December 18, 2026.** Statistics Canada has confirmed the two table errors described near the end of this post, given the correct values, and said that its tables will be updated. It also explained why its release and its public table disagree on whether men in British Columbia differ significantly from the national figure. Both answers are now in the text below.
+
 On December 10, Statistics Canada released *Exploring Mental Health Among Men and Boys in Canada, 2025* [1]. The headline figures are that 59% of men aged 18 and older rate their mental health as excellent or very good, 9% report moderate to severe symptoms of depression, and about one in ten received professional help in the past year.
 
-The release is careful work. I found two small apparent errors in its tables, noted near the end, and no problem with its conclusions. This post is about how to read it. The five tables behind the release carry confidence intervals and provincial rows that the summary text does not [2, 3, 4, 5, 6]. Together with Statistics Canada's public annual tables, they support four points that a reader of the headline would miss.
+The release is careful work. I found two small errors in its tables, noted near the end and since confirmed by Statistics Canada, and no problem with its conclusions. This post is about how to read it. The five tables behind the release carry confidence intervals and provincial rows that the summary text does not [2, 3, 4, 5, 6]. Together with Statistics Canada's public annual tables, they support four points that a reader of the headline would miss.
 
 The figures for men come from the 2025 Canadian Community Health Survey. The figures for boys aged 12 to 17 come from the 2025 Canadian Health Survey on Children and Youth. Both cover the ten provinces only. All measures are self-reported, and the depression measure is a screening score (10 or more on the PHQ-9), not a diagnosis.
 
@@ -55,7 +58,7 @@ Table 2 alone carries 85 such tests, and 38 are flagged. At the 5% level, about 
 
 The release text names no province. Its tables have a row for each one, and Statistics Canada's public tables give the earlier years.
 
-For men, Table 1 of the release puts British Columbia at 55.8% excellent or very good mental health (52.8% to 58.8%), against 58.6% nationally, and does not flag the difference [2]. The public annual table gives nearly the same 2025 estimates, 55.5% and 58.5%, and does flag British Columbia as significantly lower [7]. It flags the province's men as lower than the national rate in every year from 2020 to 2025, by three to six points. I do not know why the two products differ on the 2025 flag. The longer series is the better guide, because a gap that recurs for six years is unlikely to be noise.
+For men, Table 1 of the release puts British Columbia at 55.8% excellent or very good mental health (52.8% to 58.8%), against 58.6% nationally, and does not flag the difference [2]. The public annual table gives nearly the same 2025 estimates, 55.5% and 58.5%, and does flag British Columbia as significantly lower [7]. It flags the province's men as lower than the national rate in every year from 2020 to 2025, by three to six points. I asked Statistics Canada why the two products differ on the 2025 flag. The release classifies people by gender, and the public table by sex at birth. The agency's p-values for the difference from Canada are 0.057 on the first basis and 0.039 on the second, so two nearly identical estimates fall on either side of the 0.05 line. That is a good example of why a single flag should not be read closely. The longer series is the better guide, because a gap that recurs for six years is unlikely to be noise.
 
 For boys aged 12 to 17, Table 4 of the release puts British Columbia at 62.8% (56.7% to 68.5%), against 71.2% nationally [5]. That is the lowest of the ten provinces and the only one flagged below the national figure. The public table for youth shows that this is not a one-year result [8].
 
@@ -68,7 +71,7 @@ For boys aged 12 to 17, Table 4 of the release puts British Columbia at 62.8% (5
 
 : Boys aged 12 to 17 who rate their mental health as excellent or very good, British Columbia and Canada [8]. {#tbl-boys}
 
-Boys in British Columbia ranked lowest among the provinces in 2024 and 2025, and second lowest in 2019 and 2023. The 2025 figures in the public table differ a little from those in the release. The release does not say whether it classifies by sex or by gender, which may explain the difference.
+Boys in British Columbia ranked lowest among the provinces in 2024 and 2025, and second lowest in 2019 and 2023. The 2025 figures in the public table differ a little from those in the release. For the figures on men, Statistics Canada told me that the release classifies by gender and the public table by sex at birth. The same may apply here.
 
 For Fraser East, the health area that includes Chilliwack and Abbotsford, the most recent public figure combines 2021 and 2022: 64.3% of males aged 12 and older (57.2% to 70.9%), against 61.2% for Canada [9]. The interval is too wide to separate the region from the country, and nothing newer has been published at that level.
 
@@ -99,22 +102,24 @@ The headline numbers are sound as far as they go. Four things sit behind them:
 
 None of this takes a side on what should be done about men's mental health. It is a guide to what the numbers support. The tables are public, and anyone can check the figures above against them.
 
-## Two table entries that look wrong
+## Two table entries that were wrong
 
-Two entries in the published tables appear to be transcription errors. As far as I can tell, neither affects the release text.
+Two entries in the published tables were transcription errors. I reported them to Statistics Canada, which confirmed both and said the tables will be updated. As far as I can tell, neither affects the release text.
 
-- Table 3, young men not in employment, education, or training, unmet need: the estimate is 12.9% and the interval is 4.8% to 5.9% [4]. The estimate lies outside its own interval.
-- Table 1, non-racialized men, sense of belonging: the estimate is 60.9% and the interval is 60.9% to 62.2% [2]. The lower limit equals the estimate.
+- Table 3, young men not in employment, education, or training, unmet need: the estimate is 12.9%, and the interval was published as 4.8% to 5.9% [4]. The correct interval is 5.9% to 19.9%.
+- Table 1, non-racialized men, sense of belonging: the estimate is 60.9%, and the interval was published as 60.9% to 62.2% [2]. The correct interval is 59.6% to 62.2%.
 
-As of December 16, both entries stand as published.
+As of December 18, the published tables still show the earlier values.
 
 ## How I checked this
 
-**Release tables.** On December 14, 2026, I downloaded the CSV file behind each of the five tables in the release [2, 3, 4, 5, 6] and read every figure in this post from those files. I counted the significance tests by script: a test is any published estimate in a row that is not a reference category. I downloaded Tables 1 and 3 again on December 16 and found them unchanged.
+**Release tables.** On December 14, 2026, I downloaded the CSV file behind each of the five tables in the release [2, 3, 4, 5, 6] and read every figure in this post from those files. I counted the significance tests by script: a test is any published estimate in a row that is not a reference category. I downloaded Tables 1 and 3 again on December 16 and December 18 and found them unchanged.
 
 **Public tables.** I downloaded the full files for Tables 13-10-0905-01, 13-10-0948-01, and 13-10-0113-01 on December 14 [7, 8, 9]. The series for men and women, the British Columbia flags, the figures for boys by province, and the Fraser East figures come from those files. The notes on the 2022 redesign and on the 2025 change to the question on diagnosed conditions are in the notes to Table 13-10-0905-01.
 
 **The occupation study.** The suicide rates are from the *Health Reports* article [10]. The comparison with the occupation rows of the release tables is mine.
+
+**Statistics Canada's reply.** I wrote to Statistics Canada about the two table entries and the British Columbia flag. The corrected intervals, the explanation of the flag, and the two p-values are from the agency's emailed reply.
 
 The data are from Statistics Canada. The inferences are mine. The scripts behind every number in this post are available on request. If you find an error, please [tell me](mailto:consulting@rckaruna.ca).
 
