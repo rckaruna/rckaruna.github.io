@@ -17,7 +17,304 @@
 <width>144</width>
 </image>
 <generator>quarto-1.8.27</generator>
-<lastBuildDate>Wed, 16 Dec 2026 08:00:00 GMT</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 08:00:00 GMT</lastBuildDate>
+<item>
+  <title>Reading the new federal tool on substances in toxicity deaths</title>
+  <dc:creator>Ruwan C. Karunanayaka</dc:creator>
+  <link>https://rckaruna.ca/posts/toxicity-deaths-tool/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>On December 18, Health Canada announced a new interactive tool on the substances that contribute to substance-related toxicity deaths in Canada [1]. The tool draws on the national database of deaths investigated by coroners and medical examiners. For each province and each year from 2016 to 2025, it gives the share of these deaths in which a category of substance, or a specific substance, contributed [2].</p>
+<p>This is a useful release. It puts the mix of substances for every reporting province in one place. I downloaded the data file behind the tool and read its technical notes [2, 3]. Three things are worth knowing before quoting it.</p>
+<section id="the-2025-change-compares-different-sets-of-provinces" class="level2">
+<h2 class="anchored" data-anchor-id="the-2025-change-compares-different-sets-of-provinces">1. The 2025 change compares different sets of provinces</h2>
+<p>The tool opens with a summary for Canada in 2025 [2].</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Category</th>
+<th>Share of deaths, 2025</th>
+<th>Change shown</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Opioids</td>
+<td>67%</td>
+<td>Decrease of 9%</td>
+</tr>
+<tr class="even">
+<td>Stimulants</td>
+<td>67%</td>
+<td>Decrease of 1%</td>
+</tr>
+<tr class="odd">
+<td>Sedatives or hypnotics</td>
+<td>30%</td>
+<td>Decrease of 14%</td>
+</tr>
+<tr class="even">
+<td>Alcohol or solvents</td>
+<td>16%</td>
+<td>Decrease of 6%</td>
+</tr>
+</tbody>
+</table>
+<p>The technical notes say that Alberta’s data for 2025 were not available at the time of the update, and the data file marks Alberta’s 2025 entries as not available [2, 3]. Alberta is in the file for 2024. So the 2025 figure leaves Alberta out, and the 2024 figure it is compared with appears to include it. The page does not say otherwise. Manitoba is in neither year, because it is not in the database.</p>
+<p>Whether this matters depends on how far Alberta sits from the rest. In 2024, Alberta was close to the national figure on opioids (78% against 74%) and far from it on sedatives (9% against 35%).</p>
+<p>The tool gives shares and no counts, so Alberta cannot be removed exactly. I estimated its weight from a second federal dataset, which has counts of opioid deaths by province [4]. On that estimate, Alberta had about 18% of the 2024 deaths. The method is under “How I checked this”.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Category</th>
+<th>2024 as published</th>
+<th>2024 without Alberta, my estimate</th>
+<th>2025</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Opioids</td>
+<td>74%</td>
+<td>about 73%</td>
+<td>67%</td>
+</tr>
+<tr class="even">
+<td>Stimulants</td>
+<td>68%</td>
+<td>about 67%</td>
+<td>67%</td>
+</tr>
+<tr class="odd">
+<td>Sedatives or hypnotics</td>
+<td>35%</td>
+<td>about 41%</td>
+<td>30%</td>
+</tr>
+<tr class="even">
+<td>Alcohol or solvents</td>
+<td>17%</td>
+<td>about 16%</td>
+<td>16%</td>
+</tr>
+</tbody>
+</table>
+<p>On the same provinces, the picture changes in three of the four rows. The falls in stimulants and in alcohol disappear. The fall in sedatives is about twice as large, near 11 points and not 5. The fall in opioids is slightly smaller, about 6 points and not 7.</p>
+<p>These are estimates. If Alberta’s weight were anywhere from 12% to 24%, the opioid, stimulant, and alcohol figures would move by half a point or less, and the sedative figure would range from 38% to 43%. The conclusion does not depend on the exact weight.</p>
+<p><img src="https://rckaruna.ca/posts/toxicity-deaths-tool/fig-with-and-without-alberta.png" class="img-fluid" alt="Chart of four substance categories showing, for Canada, the 2024 share of toxicity deaths as published, an estimate of the 2024 share without Alberta, and the 2025 share. Opioids: 74%, about 73%, and 67%. Stimulants: 68%, about 67%, and 67%. Sedatives or hypnotics: 35%, about 41% with a range from 38% to 43%, and 30%. Alcohol or solvents: 17%, about 16%, and 16%."></p>
+</section>
+<section id="decrease-of-9-is-a-change-in-a-share" class="level2">
+<h2 class="anchored" data-anchor-id="decrease-of-9-is-a-change-in-a-share">2. “Decrease of 9%” is a change in a share</h2>
+<p>The summary says opioids contributed to 67% of deaths in 2025, a “decrease of 9%” from the previous year. The 2024 figure is 74%.</p>
+<p>From 74% to 67% is 7 percentage points. It is also 9% of 74%. The tool reports the second. All four changes in the summary are of this kind: a change in a share, expressed as a percentage of last year’s share.</p>
+<p>A reader can easily take “opioids, decrease of 9%” to mean that opioid deaths fell by 9%. The tool cannot say that, because it has no counts of deaths at all. The other federal dataset does. It counts 6,678 apparent opioid toxicity deaths in 2024 and 5,736 in 2025, a fall of 14% [4]. That count is a separate collection that includes Alberta and Manitoba, so it is not the tool’s missing denominator. It does show how far apart the readings are.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>What fell</th>
+<th>By how much</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Share of toxicity deaths involving opioids</td>
+<td>7 points, from 74% to 67%</td>
+</tr>
+<tr class="even">
+<td>The same, as the tool states it</td>
+<td>9%</td>
+</tr>
+<tr class="odd">
+<td>Count of opioid toxicity deaths, other federal dataset</td>
+<td>14%, from 6,678 to 5,736</td>
+</tr>
+</tbody>
+</table>
+<p>A share also depends on everything else in the total. The share of deaths involving opioids can fall because fewer people die with opioids, or because more die without them. The tool cannot separate the two.</p>
+<p>One more limit applies to every figure. The shares are computed only on deaths for which the substances are known, which the notes put at 81% to 97% of deaths depending on the year [3]. The notes do not say which year is which.</p>
+</section>
+<section id="a-blank-is-not-a-zero" class="level2">
+<h2 class="anchored" data-anchor-id="a-blank-is-not-a-zero">3. A blank is not a zero</h2>
+<p>For specific substances, the tool lists the ten that contributed to the most deaths in each province and year [3]. A substance that ranks eleventh is not shown. In the data file it has no row.</p>
+<p>This matters for British Columbia, where the province is ending its prescribed safer supply program, and where the medication most often prescribed has been hydromorphone. Here is hydromorphone in the tool for BC and for Ontario.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Hydromorphone, share of deaths</th>
+<th>2019</th>
+<th>2020</th>
+<th>2021</th>
+<th>2022</th>
+<th>2023</th>
+<th>2024</th>
+<th>2025</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>British Columbia</td>
+<td>not listed</td>
+<td>not listed</td>
+<td>8%</td>
+<td>8%</td>
+<td>7%</td>
+<td>not listed</td>
+<td>not listed</td>
+</tr>
+<tr class="even">
+<td>Ontario</td>
+<td>7%</td>
+<td>5%</td>
+<td>5%</td>
+<td>5%</td>
+<td>6%</td>
+<td>6%</td>
+<td>7%</td>
+</tr>
+</tbody>
+</table>
+<p>In BC, hydromorphone is in the top ten for three years and then leaves the list. That does not mean it fell to zero. The tenth substance on BC’s list stood at 9% in 2024 and at 7% in 2025, so hydromorphone was at or below those levels. The tool says no more than that.</p>
+<p>Three cautions go with this table.</p>
+<ul>
+<li><strong>Source.</strong> The technical notes say the data do not show how a substance was obtained, whether by a person’s own prescription or otherwise [3]. A hydromorphone death in this tool is not evidence about any program.</li>
+<li><strong>Comparison.</strong> Ontario’s figures sit in the same range as BC’s, in years before and after BC’s three. The notes warn against comparing provinces closely, and I would not rank the two. The table shows only that BC’s 7% to 8% is not unusual.</li>
+<li><strong>The list itself.</strong> Two of BC’s ten places in 2024 went to norfentanyl and amphetamine. Each is also what the body produces as it breaks down another drug on the list, fentanyl and methamphetamine. A top-ten list that counts them separately has fewer places for everything else.</li>
+</ul>
+<p>In my earlier post on the end of the program, I wrote that the public data have no information on diversion [5]. This tool does not change that. To follow hydromorphone through the end of the program, it would need to be reported every year, whether or not it makes the top ten.</p>
+</section>
+<section id="what-the-tool-does-show-for-british-columbia" class="level2">
+<h2 class="anchored" data-anchor-id="what-the-tool-does-show-for-british-columbia">4. What the tool does show for British Columbia</h2>
+<p>BC’s own figures are not touched by the Alberta problem, because BC is in the file for every year. Read within the province, they show a mix that is changing.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>British Columbia, share of deaths</th>
+<th>2023</th>
+<th>2024</th>
+<th>2025</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Any opioid</td>
+<td>88%</td>
+<td>86%</td>
+<td>82%</td>
+</tr>
+<tr class="even">
+<td>Any stimulant</td>
+<td>73%</td>
+<td>77%</td>
+<td>76%</td>
+</tr>
+<tr class="odd">
+<td>Any sedative or hypnotic</td>
+<td>47%</td>
+<td>50%</td>
+<td>49%</td>
+</tr>
+<tr class="even">
+<td>Fentanyl</td>
+<td>75%</td>
+<td>71%</td>
+<td>60%</td>
+</tr>
+<tr class="odd">
+<td>Para-fluorofentanyl</td>
+<td>39%</td>
+<td>37%</td>
+<td>40%</td>
+</tr>
+<tr class="even">
+<td>Bromazolam</td>
+<td>37%</td>
+<td>40%</td>
+<td>26%</td>
+</tr>
+<tr class="odd">
+<td>Desalkylgidazepam</td>
+<td>not listed</td>
+<td>9%</td>
+<td>25%</td>
+</tr>
+</tbody>
+</table>
+<p>Fentanyl’s share fell 11 points in a year. Sedatives held at about half of all deaths, where they were 12% in 2016, and the leading sedative changed underneath: bromazolam fell and desalkylgidazepam rose. A category can stay level while the substances inside it turn over.</p>
+<p>Two cautions. The data were extracted on or before October 30, 2026, and the page says later revisions will follow [2]. And these are shares of deaths, in a province where the number of deaths has been falling [5].</p>
+</section>
+<section id="other-limits-in-the-notes" class="level2">
+<h2 class="anchored" data-anchor-id="other-limits-in-the-notes">Other limits in the notes</h2>
+<ul>
+<li>Manitoba is not in the database, so it is in none of the national figures [3].</li>
+<li>Quebec records one substance category for each death, and cannot report fentanyl separately [3].</li>
+<li>Prince Edward Island and Nunavut have no data in the tool, and several smaller jurisdictions have gaps.</li>
+<li>More than one substance can contribute to a death, so the shares add to more than 100% [3].</li>
+</ul>
+</section>
+<section id="what-to-take-from-it" class="level2">
+<h2 class="anchored" data-anchor-id="what-to-take-from-it">What to take from it</h2>
+<p>The tool is worth using, with three habits.</p>
+<ol type="1">
+<li>Compare two years only on the same provinces. For 2025, that means remembering that Alberta is missing.</li>
+<li>Read “decrease of 9%” as a change in a share. It is not a change in the number of deaths.</li>
+<li>Read a blank as “not in the top ten”. It is not a zero.</li>
+</ol>
+<p>Three additions would remove most of the need for these cautions: counts beside the shares, a line under each national figure naming the provinces in it, and a full series for any substance a reader selects, whether or not it ranks in the top ten.</p>
+</section>
+<section id="how-i-checked-this" class="level2">
+<h2 class="anchored" data-anchor-id="how-i-checked-this">How I checked this</h2>
+<p><strong>The tool.</strong> On December 18, 2026, I downloaded the data file behind the tool and read the report page and the technical notes [2, 3]. Every share in this post is read from the file by script. The summary for Canada in 2025 is as the page showed it that day. The page shows the same summary whichever province is selected. In the file, a value of −2 marks a result that is not available. Alberta’s 2025 rows carry it, as do all of Manitoba’s.</p>
+<p><strong>The change in a share.</strong> For each category I divided the change in the share by the 2024 share. The results (9%, 1%, 14%, and 6%) match the changes the page shows, to within the rounding of the published shares.</p>
+<p><strong>Alberta’s weight.</strong> The tool has no counts. I estimated each province’s deaths in 2024 as its count of apparent opioid toxicity deaths [4] divided by the share of its deaths that involved opioids [2]. Alberta comes to 18% of the eight provinces with data. As a check, I rebuilt the national figures for 2023 and 2024 from these estimated weights. With Alberta included, all eight rebuilt figures are within two points of the published ones. Without Alberta, the rebuilt 2024 figure for sedatives is 39% against a published 35%. That is the evidence that the published 2024 figures include Alberta. As a second check, the estimated deaths for British Columbia (2,609 in 2023 and 2,363 in 2024) are within 2% of the BC Coroners Service counts of unregulated drug deaths for those years (2,591 and 2,324) [6]. The two definitions differ, so this is a rough check.</p>
+<p><strong>Removing Alberta.</strong> If the national share is N, Alberta’s share is A, and Alberta’s weight is w, the share without Alberta is (N − wA) / (1 − w). The table uses w = 0.18, and the range uses 0.12 and 0.24.</p>
+<p><strong>Counts of deaths.</strong> The 6,678 and 5,736 are the annual counts of apparent opioid toxicity deaths for Canada in the second dataset, as downloaded on December 18 [4]. The figures for 2025 may be revised.</p>
+<p>The data are from the Public Health Agency of Canada. The inferences are mine. The scripts behind every number in this post are available on request. If you find an error, please <a href="mailto:consulting@rckaruna.ca">tell me</a>.</p>
+</section>
+<section id="references" class="level2">
+<h2 class="anchored" data-anchor-id="references">References</h2>
+<ol type="1">
+<li>Health Canada. <a href="https://www.linkedin.com/posts/communities-across-canada-continue-to-face-share-7539706832014184448-REaA/">LinkedIn post announcing the tool</a>. December 18, 2026.</li>
+<li>Substance-related Overdose and Mortality Surveillance Task Group on behalf of the Council of Chief Medical Officers of Health. <a href="https://health-infobase.canada.ca/substances/harms/leading-substances-toxicity-deaths/"><em>Leading Substances Contributing to Substance-Related Toxicity Deaths in Canada</em></a>. Ottawa: Public Health Agency of Canada; December 2026. Last updated December 15, 2026. Report and data file.</li>
+<li>The same, <a href="https://health-infobase.canada.ca/substances/harms/leading-substances-toxicity-deaths/">technical notes</a>.</li>
+<li>Substance-related Overdose and Mortality Surveillance Task Group on behalf of the Council of Chief Medical Officers of Health. <a href="https://health-infobase.canada.ca/substance-related-harms/opioids-stimulants/"><em>Opioid- and Stimulant-related Harms in Canada</em></a>. Ottawa: Public Health Agency of Canada; December 2026. Last updated December 15, 2026.</li>
+<li>Karunanayaka, R. C. <a href="../../posts/ending-safe-supply/">“Will we be able to tell what ending safe supply did?”</a> rckaruna.ca, November 27, 2026.</li>
+<li>BC Centre for Disease Control. <a href="https://reporting.bccdc.ca/drug_poisoning_dashboard/">Unregulated Drug Poisoning Emergency Dashboard</a>. Data refreshed November 10, 2026, downloaded November 27, 2026.</li>
+</ol>
+
+
+</section>
+
+ ]]></description>
+  <category>public data</category>
+  <category>public health</category>
+  <category>measurement</category>
+  <guid>https://rckaruna.ca/posts/toxicity-deaths-tool/</guid>
+  <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
+  <media:content url="https://rckaruna.ca/posts/toxicity-deaths-tool/fig-with-and-without-alberta.png" medium="image" type="image/png" height="88" width="144"/>
+</item>
 <item>
   <title>What the men’s mental health numbers do and do not show</title>
   <dc:creator>Ruwan C. Karunanayaka</dc:creator>
@@ -4706,55 +5003,6 @@ Table&nbsp;1: PISA reading, Canada. Level 2 is the OECD’s baseline of proficie
   <guid>https://rckaruna.ca/posts/waiting-list-deaths/</guid>
   <pubDate>Wed, 25 Nov 2026 08:00:00 GMT</pubDate>
   <media:content url="https://rckaruna.ca/posts/waiting-list-deaths/fig-rates-as-ages.png" medium="image" type="image/png" height="128" width="144"/>
-</item>
-<item>
-  <title>Is a striker who beats his xG a good finisher?</title>
-  <dc:creator>Ruwan C. Karunanayaka</dc:creator>
-  <link>https://rckaruna.ca/posts/finishing-skill-xg/</link>
-  <description><![CDATA[ 
-
-
-
-
-<p>Expected goals, or xG, gives every shot a probability of becoming a goal, based on where it was taken from and how. Add up those probabilities over a season and you get the number of goals an average finisher would have scored from the same chances. A striker who scores more than that number is said to be finishing well. One who scores fewer is said to be wasteful.</p>
-<p>It is a reasonable idea, and the number is now quoted on every broadcast. The question a statistician asks is how much of the gap between goals and xG could happen by chance.</p>
-<section id="one-season-of-shots" class="level2">
-<h2 class="anchored" data-anchor-id="one-season-of-shots">One season of shots</h2>
-<p>Take a striker who has 80 shots in a season, each worth about 0.12 expected goals. His xG for the season is 9.6.</p>
-<p>Even if he is exactly an average finisher, he will not score exactly 9.6 goals. Each shot either goes in or it does not, and the number of goals varies from season to season around 9.6. For shots like these, the standard deviation of that variation is about 2.9 goals.</p>
-<p>So an average finisher will often finish a season 3 goals above his xG, or 3 below, by luck alone. A gap of that size, which commentators treat as a verdict on a player’s finishing, is about one standard deviation of chance.</p>
-</section>
-<section id="how-long-does-it-take-to-see-real-skill" class="level2">
-<h2 class="anchored" data-anchor-id="how-long-does-it-take-to-see-real-skill">How long does it take to see real skill?</h2>
-<p>Suppose the striker really is better than average, and converts his chances at a rate 10% higher than xG expects: 0.132 per shot instead of 0.12. Over a season of 80 shots, that skill is worth about one extra goal. The chance variation is close to three goals.</p>
-<p>For the skill to stand out clearly, at about two standard deviations of chance, the arithmetic says he needs roughly 2,900 shots. At 80 shots a season, that is more than 35 seasons, which is longer than any career.</p>
-<p>The numbers are illustrative, and real shots differ in quality, which changes the details. The conclusion is hard to escape: over the seasons a player actually plays, a gap between goals and xG is mostly noise, unless the gap is very large.</p>
-</section>
-<section id="what-this-does-and-does-not-mean" class="level2">
-<h2 class="anchored" data-anchor-id="what-this-does-and-does-not-mean">What this does and does not mean</h2>
-<p>It does not mean finishing skill is a myth. Some players almost certainly finish better than others. It means a single season, or even a few seasons, of goals minus xG is too little data to tell who they are.</p>
-<p>It also does not mean xG is a poor tool. Its strength is that it is built from many shots across many players, which makes it far more stable than goals. The trouble starts when a team-level or league-level tool is used to judge one player over one season.</p>
-</section>
-<section id="even-xg-needs-time" class="level2">
-<h2 class="anchored" data-anchor-id="even-xg-needs-time">Even xG needs time</h2>
-<p>The arithmetic above is about goals minus xG. A related question is how many matches a player’s xG itself needs before it can rank players dependably. I have been studying this with event data from five recent men’s international tournaments.</p>
-<p>It takes more than one tournament. Only about one-eighth of the match-to-match variation in a player’s xG reflects stable ability. The rest comes from the match, the opponent, and the circumstances. At that level, ranking attacking players dependably takes roughly 27 matches, or about three tournament cycles. Spreading observations across tournaments helps more than adding matches within one.</p>
-<p>One result surprised me. If you count only the matches in which a player took a shot, defenders look like the most consistent xG producers. Count every match they played, including the many with no shots, and they become the least consistent, while forwards become the most. Which matches you include can reverse the answer, and the same risk applies to any statistic a player records only now and then.</p>
-</section>
-<section id="the-general-lesson" class="level2">
-<h2 class="anchored" data-anchor-id="the-general-lesson">The general lesson</h2>
-<p>This is the same question I have written about for <a href="../../posts/batting-average-reliability/index.html">batting averages</a> and <a href="../../posts/reliability-for-counts/index.html">counts in general</a>: how many observations does a number need before it describes the player rather than the luck? For a rare event like a goal, the answer is usually far more than a season provides.</p>
-<p><em>How many games, shots, or sessions a performance measure needs before it can be trusted is a question I help sports organizations answer. See <a href="../../for/sports-organizations.html">work with sports organizations</a>.</em></p>
-
-
-</section>
-
- ]]></description>
-  <category>sports</category>
-  <category>soccer</category>
-  <category>measurement</category>
-  <guid>https://rckaruna.ca/posts/finishing-skill-xg/</guid>
-  <pubDate>Mon, 23 Nov 2026 08:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>

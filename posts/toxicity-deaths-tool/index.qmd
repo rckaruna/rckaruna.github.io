@@ -1,0 +1,141 @@
+---
+title: "Reading the new federal tool on substances in toxicity deaths"
+description: "A new federal tool shows which substances contribute to toxicity deaths, by province and year. Its headline change for 2025 compares different sets of provinces, it reports shares and no counts, and a blank in its tables does not mean zero."
+author: "Ruwan C. Karunanayaka"
+date: "2026-12-18"
+categories: [public data, public health, measurement]
+image: fig-with-and-without-alberta.png
+image-alt: "Chart of four substance categories showing, for Canada, the 2024 share of toxicity deaths as published, an estimate of the 2024 share without Alberta, and the 2025 share. Opioids: 74%, about 73%, and 67%. Stimulants: 68%, about 67%, and 67%. Sedatives or hypnotics: 35%, about 41%, and 30%. Alcohol or solvents: 17%, about 16%, and 16%."
+draft: false
+---
+
+On December 18, Health Canada announced a new interactive tool on the substances that contribute to substance-related toxicity deaths in Canada [1]. The tool draws on the national database of deaths investigated by coroners and medical examiners. For each province and each year from 2016 to 2025, it gives the share of these deaths in which a category of substance, or a specific substance, contributed [2].
+
+This is a useful release. It puts the mix of substances for every reporting province in one place. I downloaded the data file behind the tool and read its technical notes [2, 3]. Three things are worth knowing before quoting it.
+
+## 1. The 2025 change compares different sets of provinces
+
+The tool opens with a summary for Canada in 2025 [2].
+
+| Category | Share of deaths, 2025 | Change shown |
+|---|---|---|
+| Opioids | 67% | Decrease of 9% |
+| Stimulants | 67% | Decrease of 1% |
+| Sedatives or hypnotics | 30% | Decrease of 14% |
+| Alcohol or solvents | 16% | Decrease of 6% |
+
+The technical notes say that Alberta's data for 2025 were not available at the time of the update, and the data file marks Alberta's 2025 entries as not available [2, 3]. Alberta is in the file for 2024. So the 2025 figure leaves Alberta out, and the 2024 figure it is compared with appears to include it. The page does not say otherwise. Manitoba is in neither year, because it is not in the database.
+
+Whether this matters depends on how far Alberta sits from the rest. In 2024, Alberta was close to the national figure on opioids (78% against 74%) and far from it on sedatives (9% against 35%).
+
+The tool gives shares and no counts, so Alberta cannot be removed exactly. I estimated its weight from a second federal dataset, which has counts of opioid deaths by province [4]. On that estimate, Alberta had about 18% of the 2024 deaths. The method is under "How I checked this".
+
+| Category | 2024 as published | 2024 without Alberta, my estimate | 2025 |
+|---|---|---|---|
+| Opioids | 74% | about 73% | 67% |
+| Stimulants | 68% | about 67% | 67% |
+| Sedatives or hypnotics | 35% | about 41% | 30% |
+| Alcohol or solvents | 17% | about 16% | 16% |
+
+On the same provinces, the picture changes in three of the four rows. The falls in stimulants and in alcohol disappear. The fall in sedatives is about twice as large, near 11 points and not 5. The fall in opioids is slightly smaller, about 6 points and not 7.
+
+These are estimates. If Alberta's weight were anywhere from 12% to 24%, the opioid, stimulant, and alcohol figures would move by half a point or less, and the sedative figure would range from 38% to 43%. The conclusion does not depend on the exact weight.
+
+![](fig-with-and-without-alberta.png){fig-alt="Chart of four substance categories showing, for Canada, the 2024 share of toxicity deaths as published, an estimate of the 2024 share without Alberta, and the 2025 share. Opioids: 74%, about 73%, and 67%. Stimulants: 68%, about 67%, and 67%. Sedatives or hypnotics: 35%, about 41% with a range from 38% to 43%, and 30%. Alcohol or solvents: 17%, about 16%, and 16%."}
+
+## 2. "Decrease of 9%" is a change in a share
+
+The summary says opioids contributed to 67% of deaths in 2025, a "decrease of 9%" from the previous year. The 2024 figure is 74%.
+
+From 74% to 67% is 7 percentage points. It is also 9% of 74%. The tool reports the second. All four changes in the summary are of this kind: a change in a share, expressed as a percentage of last year's share.
+
+A reader can easily take "opioids, decrease of 9%" to mean that opioid deaths fell by 9%. The tool cannot say that, because it has no counts of deaths at all. The other federal dataset does. It counts 6,678 apparent opioid toxicity deaths in 2024 and 5,736 in 2025, a fall of 14% [4]. That count is a separate collection that includes Alberta and Manitoba, so it is not the tool's missing denominator. It does show how far apart the readings are.
+
+| What fell | By how much |
+|---|---|
+| Share of toxicity deaths involving opioids | 7 points, from 74% to 67% |
+| The same, as the tool states it | 9% |
+| Count of opioid toxicity deaths, other federal dataset | 14%, from 6,678 to 5,736 |
+
+A share also depends on everything else in the total. The share of deaths involving opioids can fall because fewer people die with opioids, or because more die without them. The tool cannot separate the two.
+
+One more limit applies to every figure. The shares are computed only on deaths for which the substances are known, which the notes put at 81% to 97% of deaths depending on the year [3]. The notes do not say which year is which.
+
+## 3. A blank is not a zero
+
+For specific substances, the tool lists the ten that contributed to the most deaths in each province and year [3]. A substance that ranks eleventh is not shown. In the data file it has no row.
+
+This matters for British Columbia, where the province is ending its prescribed safer supply program, and where the medication most often prescribed has been hydromorphone. Here is hydromorphone in the tool for BC and for Ontario.
+
+| Hydromorphone, share of deaths | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
+|---|---|---|---|---|---|---|---|
+| British Columbia | not listed | not listed | 8% | 8% | 7% | not listed | not listed |
+| Ontario | 7% | 5% | 5% | 5% | 6% | 6% | 7% |
+
+In BC, hydromorphone is in the top ten for three years and then leaves the list. That does not mean it fell to zero. The tenth substance on BC's list stood at 9% in 2024 and at 7% in 2025, so hydromorphone was at or below those levels. The tool says no more than that.
+
+Three cautions go with this table.
+
+- **Source.** The technical notes say the data do not show how a substance was obtained, whether by a person's own prescription or otherwise [3]. A hydromorphone death in this tool is not evidence about any program.
+- **Comparison.** Ontario's figures sit in the same range as BC's, in years before and after BC's three. The notes warn against comparing provinces closely, and I would not rank the two. The table shows only that BC's 7% to 8% is not unusual.
+- **The list itself.** Two of BC's ten places in 2024 went to norfentanyl and amphetamine. Each is also what the body produces as it breaks down another drug on the list, fentanyl and methamphetamine. A top-ten list that counts them separately has fewer places for everything else.
+
+In my earlier post on the end of the program, I wrote that the public data have no information on diversion [5]. This tool does not change that. To follow hydromorphone through the end of the program, it would need to be reported every year, whether or not it makes the top ten.
+
+## 4. What the tool does show for British Columbia
+
+BC's own figures are not touched by the Alberta problem, because BC is in the file for every year. Read within the province, they show a mix that is changing.
+
+| British Columbia, share of deaths | 2023 | 2024 | 2025 |
+|---|---|---|---|
+| Any opioid | 88% | 86% | 82% |
+| Any stimulant | 73% | 77% | 76% |
+| Any sedative or hypnotic | 47% | 50% | 49% |
+| Fentanyl | 75% | 71% | 60% |
+| Para-fluorofentanyl | 39% | 37% | 40% |
+| Bromazolam | 37% | 40% | 26% |
+| Desalkylgidazepam | not listed | 9% | 25% |
+
+Fentanyl's share fell 11 points in a year. Sedatives held at about half of all deaths, where they were 12% in 2016, and the leading sedative changed underneath: bromazolam fell and desalkylgidazepam rose. A category can stay level while the substances inside it turn over.
+
+Two cautions. The data were extracted on or before October 30, 2026, and the page says later revisions will follow [2]. And these are shares of deaths, in a province where the number of deaths has been falling [5].
+
+## Other limits in the notes
+
+- Manitoba is not in the database, so it is in none of the national figures [3].
+- Quebec records one substance category for each death, and cannot report fentanyl separately [3].
+- Prince Edward Island and Nunavut have no data in the tool, and several smaller jurisdictions have gaps.
+- More than one substance can contribute to a death, so the shares add to more than 100% [3].
+
+## What to take from it
+
+The tool is worth using, with three habits.
+
+1. Compare two years only on the same provinces. For 2025, that means remembering that Alberta is missing.
+2. Read "decrease of 9%" as a change in a share. It is not a change in the number of deaths.
+3. Read a blank as "not in the top ten". It is not a zero.
+
+Three additions would remove most of the need for these cautions: counts beside the shares, a line under each national figure naming the provinces in it, and a full series for any substance a reader selects, whether or not it ranks in the top ten.
+
+## How I checked this
+
+**The tool.** On December 18, 2026, I downloaded the data file behind the tool and read the report page and the technical notes [2, 3]. Every share in this post is read from the file by script. The summary for Canada in 2025 is as the page showed it that day. The page shows the same summary whichever province is selected. In the file, a value of −2 marks a result that is not available. Alberta's 2025 rows carry it, as do all of Manitoba's.
+
+**The change in a share.** For each category I divided the change in the share by the 2024 share. The results (9%, 1%, 14%, and 6%) match the changes the page shows, to within the rounding of the published shares.
+
+**Alberta's weight.** The tool has no counts. I estimated each province's deaths in 2024 as its count of apparent opioid toxicity deaths [4] divided by the share of its deaths that involved opioids [2]. Alberta comes to 18% of the eight provinces with data. As a check, I rebuilt the national figures for 2023 and 2024 from these estimated weights. With Alberta included, all eight rebuilt figures are within two points of the published ones. Without Alberta, the rebuilt 2024 figure for sedatives is 39% against a published 35%. That is the evidence that the published 2024 figures include Alberta. As a second check, the estimated deaths for British Columbia (2,609 in 2023 and 2,363 in 2024) are within 2% of the BC Coroners Service counts of unregulated drug deaths for those years (2,591 and 2,324) [6]. The two definitions differ, so this is a rough check.
+
+**Removing Alberta.** If the national share is N, Alberta's share is A, and Alberta's weight is w, the share without Alberta is (N − wA) / (1 − w). The table uses w = 0.18, and the range uses 0.12 and 0.24.
+
+**Counts of deaths.** The 6,678 and 5,736 are the annual counts of apparent opioid toxicity deaths for Canada in the second dataset, as downloaded on December 18 [4]. The figures for 2025 may be revised.
+
+The data are from the Public Health Agency of Canada. The inferences are mine. The scripts behind every number in this post are available on request. If you find an error, please [tell me](mailto:consulting@rckaruna.ca).
+
+## References
+
+1. Health Canada. [LinkedIn post announcing the tool](https://www.linkedin.com/posts/communities-across-canada-continue-to-face-share-7539706832014184448-REaA/). December 18, 2026.
+2. Substance-related Overdose and Mortality Surveillance Task Group on behalf of the Council of Chief Medical Officers of Health. [*Leading Substances Contributing to Substance-Related Toxicity Deaths in Canada*](https://health-infobase.canada.ca/substances/harms/leading-substances-toxicity-deaths/). Ottawa: Public Health Agency of Canada; December 2026. Last updated December 15, 2026. Report and data file.
+3. The same, [technical notes](https://health-infobase.canada.ca/substances/harms/leading-substances-toxicity-deaths/).
+4. Substance-related Overdose and Mortality Surveillance Task Group on behalf of the Council of Chief Medical Officers of Health. [*Opioid- and Stimulant-related Harms in Canada*](https://health-infobase.canada.ca/substance-related-harms/opioids-stimulants/). Ottawa: Public Health Agency of Canada; December 2026. Last updated December 15, 2026.
+5. Karunanayaka, R. C. ["Will we be able to tell what ending safe supply did?"](/posts/ending-safe-supply/) rckaruna.ca, November 27, 2026.
+6. BC Centre for Disease Control. [Unregulated Drug Poisoning Emergency Dashboard](https://reporting.bccdc.ca/drug_poisoning_dashboard/). Data refreshed November 10, 2026, downloaded November 27, 2026.
