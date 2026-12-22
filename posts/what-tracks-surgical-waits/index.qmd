@@ -8,6 +8,8 @@ image: fig-capacity-per-senior.png
 image-alt: "Bar chart of the 2024 level of thirteen items per person aged 65 and over, with 2015 set to 100. Hip replacements completed 111, knee replacements 105, hospital administration staff 101, hospital spending after inflation 96, all hospital staff 96, operating-room staff 92, cataract surgeries 90, anesthesiologists 88, surgical specialists 85, population 84, orthopaedic surgeons 83, ophthalmologists 81, acute hospital beds 81."
 ---
 
+**Update, December 22, 2026.** The supply model in this post assumed that every Canadian medical degree takes four years. McMaster and Calgary award theirs in three. I corrected this and reran the model. The projected gains rise by no more than 20 specialists in any year, and no conclusion changes. I also added a section on what a three-year degree would do for supply.
+
 In [checking a newspaper column on Canadian wait times](/posts/wsj-column-wait-numbers/), I was left with a question the column does not answer: why did the waits grow? One explanation I hear often is that the population grew faster than the supply of doctors, and that a specialist takes so long to train that supply cannot catch up. I tested that explanation with public data, and then tested others.
 
 In brief:
@@ -16,7 +18,7 @@ In brief:
 - Measured against the population aged 65 and over, every group of doctors lost ground, and acute hospital beds lost the most.
 - Within provinces, the years with more beds and more hospital spending per senior are the years with more surgeries done within benchmark. Surgeon numbers show no such pattern.
 - Hip, knee, and cataract operations per senior fell to between 51% and 61% of the 2019 rate in 2020. Hip and knee replacements did not return to that rate until 2023.
-- Training is slow. Medical school places added since 2022 will not raise the number of specialists before 2031.
+- Training is slow. Medical school places added since 2022 will add almost no specialists before 2031.
 
 These are associations in public data. They sort the explanations by how well the data support them. They do not establish a cause.
 
@@ -100,18 +102,26 @@ First-year places in Canadian medical schools were flat for a decade: 2,902 in 2
 The path to practice is long.
 
 - Of students admitted in 2025/26 at the schools that reported ages, 42% were aged 23 to 26 at admission and 18% were older than 26 [10].
-- About half of Canadian MD graduates (51%) are specialists in practice in Canada. They arrive on average 6.6 years after the MD, which is about 10.6 years after entering medical school.
-- For an entrant aged 23 to 26, that puts the start of specialist practice about 16 to 19 years after high school. The shortest common route takes about 13 years.
+- About half of Canadian MD graduates (51%) are specialists in practice in Canada. They arrive on average 6.6 years after the MD, which is about 10.6 years after entering a four-year medical school.
+- For an entrant aged 23 to 26, that puts the start of specialist practice about 16 to 19 years after high school. The shortest common route takes about 13 years. A three-year school takes about a year off each of these figures.
 - In 2024, 127 of Canada's 50,367 specialists were younger than 30 [1].
 
-To see what this means for supply, I built a small model of the number of specialists. Each year's count is last year's count, plus Canadian graduates arriving 5 to 12 years after the MD, plus a fixed inflow that stands for foreign-trained specialists and anything else, minus exits at the rate seen in CIHI's age bands (1.75% a year from 2019 to 2024). The inflow is the one fitted number: 602 a year on 2008 to 2024. As a check, I fitted it on 2008 to 2019 only and ran the model forward. It gives yearly changes of 1,275, 1,261, 1,258, and 1,243 for 2021 to 2024. The actual changes were 1,294, 1,058, 1,392, and 1,247. It misses 2020, when the count rose by 135.
+To see what this means for supply, I built a small model of the number of specialists. Each year's count is last year's count, plus Canadian graduates arriving 5 to 12 years after the MD, plus a fixed inflow that stands for foreign-trained specialists and anything else, minus exits at the rate seen in CIHI's age bands (1.75% a year from 2019 to 2024). The inflow is the one fitted number: 602 a year on 2008 to 2024. As a check, I fitted it on 2008 to 2019 only and ran the model forward. It gives yearly changes of 1,275, 1,261, 1,258, and 1,243 for 2021 to 2024. The actual changes were 1,294, 1,058, 1,392, and 1,247. It misses 2020, when the count rose by 135. Degrees after 2025 come from students already admitted, counted three years ahead for McMaster and Calgary and four years ahead for the other schools, with places then held at the 2025/26 level.
 
 ![](fig-supply-model.png){fig-alt="Line chart of specialists per 100,000 population in Canada. The actual line rises from about 100 in 2009 to 122 in 2024. Projections to 2040 reach 155 if the population grows 0.5% a year, 145 at 1.0%, 126 at 2.0%, and 113 at 2.8%. Dashed lines without the medical school places added since 2022 separate from the solid lines only after 2031."}
 
-- The places added since 2022 produce no extra specialists by 2030 and 17 by 2031. The model puts the gain at about 470 by 2034, 1,030 by 2036, and 2,300 by 2040.
+- The places added since 2022 produce about one extra specialist by 2030 and 25 by 2031. The model puts the gain at about 490 by 2034, 1,050 by 2036, and 2,300 by 2040. The figure was drawn before the correction of December 22, which moves its lines by less than 0.1 per 100,000.
 - Under current flows the number of specialists grows about 2% a year. So specialists per person rise when the population grows more slowly than that, and fall when it grows faster. With 122.4 specialists per 100,000 in 2024, the model gives 144.8 in 2040 if the population grows 1.0% a year, and 113.0 if it grows 2.8% a year, the pace of 2022 to 2024.
 
 This says how fast supply can respond. It does not explain why waits are long.
+
+### What a three-year degree would change
+
+A shorter degree brings each class forward by a year. It does not add graduates per year. If every place added since 2022 had been in a three-year program, the model's gain would be about 1,340 specialists by 2036 instead of 1,050, and about 2,600 by 2040 instead of 2,300.
+
+Whether three-year graduates are as ready for residency is a separate question. In an American study published this month, program directors rated 4 of 372 of them (1.1%) below expectations in the first six months, against 1,213 of 42,893 four-year graduates (2.8%) [17]. After adjustment the odds ratio was 0.44, with a 95% interval from 0.16 to 1.23. That does not show a difference, and four events are too few to show that the two paths are equal. Ratings were available for 60% of eligible graduates. Selection also matters, because accelerated students are chosen for readiness, and those who struggle can move to the four-year track [18].
+
+The Canadian evidence I found is older and also small. Ratings of 72 Alberta surgeons from a three-year school did not differ significantly from those of matched graduates of four-year schools [19]. Simon Fraser University's three-year program took its first 48 students in August 2026 [20]. That is after the enrolment data used here, so the model leaves it out.
 
 ## Hours and paperwork: large, plausible, and not yet testable
 
@@ -157,10 +167,14 @@ The scripts and tables are available on request.
 7. Royal College of Physicians and Surgeons of Canada. ["Canada's Newly Certified Medical Specialists Struggle to Find Work"](https://news.royalcollege.ca/content/dam/documents/about/health-policy/cnw-employment-study-press-release-embargoed-e.pdf). News release, May 1, 2019.
 8. Wyonch, R. ["Addressing Canada's Bed-Blocker Problem"](https://cdhowe.org/?p=108997). C.D. Howe Institute, July 31, 2024.
 9. Canadian Institute for Health Information. ["Surgeries impacted by COVID-19: An update on volumes and wait times"](https://www.cihi.ca/en/surgeries-impacted-by-covid-19-an-update-on-volumes-and-wait-times). March 23, 2023.
-10. Association of Faculties of Medicine of Canada. [*Canadian Medical Education Statistics 2025*](https://www.afmc.ca/wp-content/uploads/2026/07/CMES-2025-Complete-EN.pdf), Tables F-21, G-10, and H-4i.
+10. Association of Faculties of Medicine of Canada. [*Canadian Medical Education Statistics 2025*](https://www.afmc.ca/wp-content/uploads/2026/07/CMES-2025-Complete-EN.pdf), Tables F-21, G-10, and H-4i, and Section A for program length.
 11. Islam, R., Kralj, B., and Sweetman, A. ["Physician workforce planning in Canada: the importance of accounting for population aging and changing physician hours of work"](https://www.cmaj.ca/content/195/9/E335). *CMAJ* 2023;195:E335-40.
 12. Kralj, B., Islam, R., and Sweetman, A. ["Long-term trends in the work hours of physicians in Canada"](https://www.cmaj.ca/content/196/11/E369). *CMAJ* 2024;196:E369-76.
 13. Canadian Medical Association and Canadian Federation of Independent Business. [*Losing Doctors to Desk Work: Canadian physicians lose 20 million hours each year to red tape*](https://www.cfib-fcei.ca/en/research-economic-analysis/losing-doctors-to-desk-work). January 2026.
 14. Doctors of BC. [Summary of the CMA and CFIB survey on administrative burdens](https://www.doctorsofbc.ca/advocacy/2026/losing-doctors-desk-work-survey-underscores-massive-impact-administrative-burdens). January 26, 2026.
 15. Canadian Institute for Health Information. ["Changes in practice patterns of family physicians in Canada"](https://www.cihi.ca/en/changes-in-practice-patterns-of-family-physicians-in-canada). March 26, 2024.
 16. Canadian Institute for Health Information. *Health Workforce in Canada, 2025: Quick Stats*, vacancy tables from Statistics Canada's Job Vacancy and Wage Survey.
+17. Brenner, J., Grbic, D., Andriole, D. A., et al. ["Accelerated Medical Degree Program Graduates and Residency Readiness Assessment"](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857729). *JAMA Network Open* 2026;9(12):e2646806.
+18. Williamson, J. L., and Lee, H. H. ["Readiness for Residency After Accelerated Medical School"](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857731). *JAMA Network Open* 2026;9(12):e2646813.
+19. Lockyer, J., Violato, C., Wright, B., Fidler, H., and Chan, R. ["Long-term outcomes for surgeons from 3- and 4-year medical school curricula"](https://doi.org/10.1503/cjs.037610). *Canadian Journal of Surgery* 2012;55(4 Suppl 2):S163-S170.
+20. Government of British Columbia. [News release on the first class at the SFU Stephens Family School of Medicine](https://news.gov.bc.ca/34127). August 2026.
