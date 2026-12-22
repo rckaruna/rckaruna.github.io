@@ -1,0 +1,74 @@
+---
+title: "Twain did not say it first, and he was correcting his own numbers"
+description: "\"Lies, damned lies, and statistics\" is usually credited to Mark Twain. He credited Disraeli, and that credit does not hold up either. The passage where Twain used the line is a small lesson in reading a count."
+author: "Ruwan C. Karunanayaka"
+date: "2026-12-22"
+categories: [methodology, measurement]
+image: fig-twain-words.png
+image-alt: "Two charts of Mark Twain's own figures. Words in a day's sitting: 3,000 in 1868 and 1,400 in 1904. Words in an hour: 333 to 429 in 1868 and 280 to 350 in 1904."
+---
+
+A picture has been going around LinkedIn with the line "There are three kinds of lies: lies, damned lies, and statistics" and Mark Twain's name under it. I liked it, as many statisticians would. Then I looked for the source.
+
+Twain did publish those words. He did not claim them. What he was doing when he used them is more useful than the line itself.
+
+## What Twain wrote
+
+The line appears in a chapter of his autobiography printed in the *North American Review* on July 5, 1907 [1]. The passage was dictated in Florence in April 1904 [2].
+
+Twain was comparing how fast he wrote at different ages. In 1868, working on *The Innocents Abroad*, he averaged about 3,000 words a day. In 1897 he averaged 1,800. In 1904 he managed about 1,400 in a sitting. He concluded that he had been slowing down for 36 years.
+
+Then he saw the problem:
+
+> I perceive that my statistics have a defect: three thousand words in the spring of 1868 when I was working seven or eight or nine hours at a sitting has little or no advantage over the sitting of to-day, covering half the time and producing half the output. Figures often beguile me, particularly when I have the arranging of them myself; in which case the remark attributed to Disraeli would often apply with justice and force: "There are three kinds of lies: lies, damned lies, and statistics."
+
+He was not complaining about statisticians. He had compared counts without the hours behind them, and he caught it himself. The statistician Paul Velleman made this point about the passage in 2008 [3].
+
+## Checking his arithmetic
+
+Twain gave enough detail to redo the sum.
+
+![](fig-twain-words.png){fig-alt="Two charts of Mark Twain's own figures. Words in a day's sitting: 3,000 in 1868 and 1,400 in 1904. Words in an hour: 333 to 429 in 1868 and 280 to 350 in 1904."}
+
+*Twain's figures [1]. The words per hour are my calculation from the hours he gives.*
+
+| | Words in a sitting | Hours | Words per hour |
+|---|---|---|---|
+| 1868 | 3,000 | 7 to 9 | 333 to 429 |
+| 1904 | 1,400 | 4 to 5 | 280 to 350 |
+
+By the day, his output fell 53%. By the hour, using the middle of each range, it fell about 17%, and the two ranges overlap. So he was mostly right. Most of the drop was shorter days. His own numbers still leave room for some slowing.
+
+He gave no hours for 1897, so that year cannot be compared at all.
+
+## Who said it first
+
+Nobody knows. Two histories have traced the saying through old newspapers, one from the University of York [4] and one from Quote Investigator [5].
+
+- **An older joke was about witnesses.** In April 1882 *The Times* reported a judge's three classes of liars, the last being scientific witnesses. In November 1885 *Nature* printed "simple liars, damned liars, and experts."
+- **Statistics came in by 1891.** On June 13 that year a letter in the *National Observer* listed a fib, a downright lie, and statistics. It gave no author, and introduced the line as something already said.
+- **The familiar wording was in use by 1892.** Arthur Balfour used it in a speech that June, and called it an old saying.
+- **Disraeli's name arrives late.** The earliest credit to him that either history found is a letter to *The Times* in July 1895. He had died in 1881. The letter says only "I think Lord Beaconsfield said" it. The editors of Twain's papers say the line has not been traced to him with certainty [2].
+- **Twain's name was attached before he used the line in his autobiography.** A letter in the *British Medical Journal* on November 7, 1891 already credited a version to him. That is secondhand, and neither history found an earlier text by Twain.
+
+York's best guess at a well-known originator is Sir Charles Dilke, who was reported using a version in October 1891. Quote Investigator concludes that no one person coined it.
+
+## Why it matters
+
+A count can be accurate and still mislead, because the thing that makes it comparable is missing. For Twain it was hours. For the [count of 29,000 waiting-list deaths](/posts/waiting-list-deaths/) it was ages: without them, nobody can say how many of those deaths would have been expected anyway.
+
+The remedy in both cases is the same, and it is more statistics and not less. Ask what the number should be divided by, or compared with. Twain did, and he printed the correction beside the mistake.
+
+## How I checked this
+
+The Twain passage was checked in the Project Gutenberg text of the *North American Review* chapters and in the Mark Twain Project's edition of the autobiography. A footnote in the original says the 1904 figure is for writing with the pen, so the two years compare like with like.
+
+The newspaper and journal items from 1882 to 1895 come from the two histories and not from the original pages. The two differ on small details, such as the day of Dilke's speech and the spelling of the name on the 1895 letter, so I have left those out. An earlier use may still turn up.
+
+## References
+
+1. Twain, M. ["Chapters from My Autobiography, XX"](https://www.gutenberg.org/ebooks/19987). *North American Review*, July 5, 1907. Project Gutenberg.
+2. Mark Twain Project. ["The Florentine Dictations"](https://www.marktwainproject.org/writings/autobiography3/autobiography/prefatory/florentine-dictations/), in *Autobiography of Mark Twain*, with explanatory notes.
+3. Velleman, P. F. ["Truth, Damn Truth, and Statistics"](https://jse.amstat.org/v16n2/velleman.html). *Journal of Statistics Education*, 16(2), 2008.
+4. University of York, Department of Mathematics. ["Lies, Damned Lies and Statistics"](https://www.york.ac.uk/depts/maths/histstat/lies.htm). Last revised July 19, 2012.
+5. Quote Investigator. ["There Are Three Kinds of Lies: Lies, Damned Lies, and Statistics"](https://quoteinvestigator.com/2022/06/22/lies-statistics/). June 22, 2022.
